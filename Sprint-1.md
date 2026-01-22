@@ -12,7 +12,7 @@ These are the reasons accompanied by the research regarding why we have chosen t
 **EPIC 1 - Feature #1: Explore the campus map**
 As a Concordia student, I want to view both SGW and Loyola campus maps, so that I can distinguish and navigate between the campus buildings using my live location.
 
-User Stories:
+User Stories
 1. **User Story 1.1: View different campus maps (Loyola and SGW)**
 As a user, I want to switch between SGW and Loyola campus maps, so that I can view the correct campus layout.
 
