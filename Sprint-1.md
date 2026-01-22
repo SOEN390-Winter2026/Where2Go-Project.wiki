@@ -19,7 +19,7 @@ As a Concordia student, I want to get outdoor directions between Concordia build
 
 User Stories:	
 1. **User Story 2.1: Manual building selection on the campus plan**
-As a User , I want to select my starting location and destination by typing a name or tapping a building, so that the system can calculate valid routes between them
+As a User, I want to select my starting location and destination by typing a name or tapping a building, so that the system can calculate valid routes between them
 		
 **Acceptance test:**
 - Given I am viewing the map interface
