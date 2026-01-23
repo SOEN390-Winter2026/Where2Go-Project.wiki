@@ -233,7 +233,7 @@ As a user, I want to get directions to a POI, so that I can navigate to it easil
 Overview of the architecture 
 
 # **DOMAIN MODEL**
-<img width="2800" height="1200" alt="DomainModelSoen390 drawio" src="https://github.com/user-attachments/assets/36788b75-b9cc-4efd-94e7-9036e8556ee9" />
+<img width="4000" height="1200" alt="DomainModelSoen390 drawio" src="https://github.com/user-attachments/assets/36788b75-b9cc-4efd-94e7-9036e8556ee9" />
 
 # **COMPONENT DIAGRAM**
 
