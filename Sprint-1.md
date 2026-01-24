@@ -236,10 +236,12 @@ Overview of the architecture
 <img width="4000" height="1200" alt="DomainModelSoen390 drawio" src="https://github.com/user-attachments/assets/36788b75-b9cc-4efd-94e7-9036e8556ee9" />
 
 # **COMPONENT DIAGRAM**
+<img width="1337" height="755" alt="component_diagram" src="https://github.com/user-attachments/assets/a87a7d5f-1157-4ce1-ae1a-03bba101c0ab" />
 
 # **ER DIAGRAM**
 
 # **CLASS DIAGRAM**
+<img width="1362" height="944" alt="Class_Diagram" src="https://github.com/user-attachments/assets/9953be69-1446-433a-972e-77b89c63723d" />
 
 # **DESIGN PATTERNS**
 
