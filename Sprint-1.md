@@ -117,7 +117,7 @@ As a user, I want to have my next event’s location in Concordia registered in 
 - When the system retrieves the next scheduled event
 - Then the system should extract and identify the event’s location if it is within Concordia campuses
 
-### 4. **User Story 3. 4: Save the calendars from Gooogle Calendar**
+### 4. **User Story 3. 4: Save the calendars from Google Calendar**
 As a user, I want to save my calendars so that I don’t have to link again for my next session.
 
 **Acceptance Test:**
@@ -230,7 +230,21 @@ As a user, I want to get directions to a POI, so that I can navigate to it easil
 - Then the system displays the directions to the POI on the map
 
 # **ARCHITECTURE**
-Overview of the architecture 
+We have chosen a hybrid architectural style, mixing both layered and modular to develop the Campus Guide application. There are a few reasons why we decided to settle on this style, one of which is the separation of concerns. By isolating the software into layers, testing will become much easier along with developing since any errors will be encased within the layer, and thus won’t affect other work. Furthermore, since we’ll be working with one codebase, it will be better to organize our code with the following layers:
+
+
+Presentation layer: For UI/visualization to the user
+Application layer: For backend logic
+Data layer: For handling info from and to the database
+
+
+The modular style comes in within each layer, where we plan to organize the code via the modules we will be implementing. Each feature will correspond to a module, and we’re hoping to keep our codebase along with each sprint organized via the usage of this hybrid architecture.
+
+Along with this architecture style, we are planning on mainly using 
+
+
+The details of the architecture and the content of our code and database will be explained in the following section, along with the frameworks and libraries used.
+
 
 # **DOMAIN MODEL**
 <img width="4000" height="1200" alt="DomainModelSoen390 drawio" src="https://github.com/user-attachments/assets/36788b75-b9cc-4efd-94e7-9036e8556ee9" />
