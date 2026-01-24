@@ -233,9 +233,9 @@ As a user, I want to get directions to a POI, so that I can navigate to it easil
 We have chosen a hybrid architectural style, mixing both layered and modular to develop the Campus Guide application. There are a few reasons why we decided to settle on this style, one of which is the separation of concerns. By isolating the software into layers, testing will become much easier along with developing since any errors will be encased within the layer, and thus won’t affect other work. Furthermore, since we’ll be working with one codebase, it will be better to organize our code with the following layers:
 
 
-Presentation layer: For UI/visualization to the user
-Application layer: For backend logic
-Data layer: For handling info from and to the database
+- Presentation layer: For UI/visualization to the user
+- Application layer: For backend logic
+- Data layer: For handling info from and to the database
 
 
 The modular style comes in within each layer, where we plan to organize the code via the modules we will be implementing. Each feature will correspond to a module, and we’re hoping to keep our codebase along with each sprint organized via the usage of this hybrid architecture.
