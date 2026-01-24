@@ -240,8 +240,6 @@ Data layer: For handling info from and to the database
 
 The modular style comes in within each layer, where we plan to organize the code via the modules we will be implementing. Each feature will correspond to a module, and we’re hoping to keep our codebase along with each sprint organized via the usage of this hybrid architecture.
 
-Along with this architecture style, we are planning on mainly using 
-
 
 The details of the architecture and the content of our code and database will be explained in the following section, along with the frameworks and libraries used.
 
