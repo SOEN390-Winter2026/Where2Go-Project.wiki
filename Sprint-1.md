@@ -329,12 +329,14 @@ The details of the architecture and the content of our code and database will be
 <img width="1362" height="944" alt="Class_Diagram" src="https://github.com/user-attachments/assets/9953be69-1446-433a-972e-77b89c63723d" />
 
 # **DESIGN PATTERNS**
-**Strategy Pattern**
+# **Strategy Pattern**
+
 We decided to use Strategy pattern because the application needs to support multiple navigation methods, such as public transportation, walking, driving, shuttle service and indoor & outdoor routings. Although the Google Map API provides routing for these modes, each navigation method still requires different handling within the application.
 By using a strategy pattern, each navigation method is placed in its own class. This helps keep the routing logic well organized and avoids long and complex if-else statements. Although each of these methods uses different logic, they all have the same common method/objective which is finding directions from one place to another. 
 Overall, this design pattern allows the application to easily switch between different navigation methods at runtime, making the system easier to read, understand and maintain.
 
-**Facade Pattern**
+# **Facade Pattern**
+
 We decided to use the Facade pattern because the application relies on multiple services, such as the Google Maps API, Google Calendar API etc. where each has its own methods. By using the Facade pattern, all complex APIs are hidden behind one simple interface (facade class). This allows the application to use external services without needing to know how they work internally, therefore the code becomes easier to read and maintain, since any changes to an API only require updates to the facade class. This also reduces coupling between components, making the system easier to extend. 
 
 # **EXTERNAL LIBRARIES**
