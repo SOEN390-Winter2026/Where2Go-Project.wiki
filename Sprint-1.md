@@ -374,6 +374,8 @@ Personas
 <img width="197" height="426" alt="iPhone 16 - SGW Campus Map(2)" src="https://github.com/user-attachments/assets/0a5cb372-b576-454c-baeb-bd604b42e9cf" />
 
 ## Distinguish SGW and Loyola campus building from local/city buildings
+### Large orange pins are used to emphasize University buildings
+<img width="197" height="426" alt="iPhone 16 - SGW Campus Map" src="https://github.com/user-attachments/assets/4f01636d-1c33-4867-b8c5-90c8592ba283" />
 
 ## Enable current location on the map
 ### Current location disabled (greyed out) / Current location unabled (colored red)
