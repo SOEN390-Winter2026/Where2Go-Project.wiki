@@ -366,3 +366,14 @@ Choosing Google Calendar API also reduces our dependency on Concordia’s Open D
 Personas
 
 # **UI MOCKUPS**
+## Explore the campus map
+<img width="1308" height="426" alt="SOEN390 - MockUps(1)" src="https://github.com/user-attachments/assets/d854995a-e305-4279-b7c1-a50e4e4b97db" />
+
+## Outdoor Directions
+<img width="854" height="426" alt="SOEN390 - MockUps(2)" src="https://github.com/user-attachments/assets/c66796d8-41ee-40fc-abeb-5251f716e1e6" />
+
+## Generate Directions to my next class
+
+## Indoor Directions
+
+##  Outdoor Points of Interest
