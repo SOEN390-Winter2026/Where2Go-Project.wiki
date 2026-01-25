@@ -366,14 +366,19 @@ Choosing Google Calendar API also reduces our dependency on Concordia’s Open D
 Personas
 
 # **UI MOCKUPS**
+## View different campus maps (Loyola and SGW)
+<img width="197" height="426" alt="iPhone 16 - SGW Campus Map(1)" src="https://github.com/user-attachments/assets/7e2a4ff4-2f88-4bf1-abd0-10db5e2a7eca" />
+<img width="197" height="426" alt="iPhone 16 - Loyola Campus Map" src="https://github.com/user-attachments/assets/ab09d281-d41d-4b38-be8c-ee555fe78364" />
+
 ## Explore the campus map
-<img width="1308" height="426" alt="SOEN390 - MockUps(1)" src="https://github.com/user-attachments/assets/d854995a-e305-4279-b7c1-a50e4e4b97db" />
+<img width="197" height="426" alt="iPhone 16 - SGW Campus Map(2)" src="https://github.com/user-attachments/assets/0a5cb372-b576-454c-baeb-bd604b42e9cf" />
 
-## Outdoor Directions
-<img width="854" height="426" alt="SOEN390 - MockUps(2)" src="https://github.com/user-attachments/assets/c66796d8-41ee-40fc-abeb-5251f716e1e6" />
+## Distinguish SGW and Loyola campus building from local/city buildings
 
-## Generate Directions to my next class
+## Enable current location on the map
+### Current location disabled (greyed out) / Current location unabled (colored red)
+<img width="197" height="426" alt="iPhone 16 - SGW Campus Map" src="https://github.com/user-attachments/assets/615e7ce1-9f64-4d18-8055-52bd220a8825" />
+<img width="197" height="426" alt="iPhone 16 - SGW Campus Map(1)" src="https://github.com/user-attachments/assets/30d212c9-8349-4742-84be-14cb797fe3d2" />
 
-## Indoor Directions
-
-##  Outdoor Points of Interest
+##  View detailed building information
+<img width="208" height="426" alt="iPhone 16 - 2" src="https://github.com/user-attachments/assets/8eef13c2-75c7-44d0-aab8-9246bd8808cc" />
