@@ -1,24 +1,22 @@
 # **INTRODUCTION**
-
-
-
-Introduction
 Concordia is a multi-campus university and operates with two different campuses, Loyola and Sir Georges William. Both of these campuses are geographically different and have different building structures. Oftentimes, navigation across these campuses is very challenging and time consuming. New staff members, students, visitors as well as individuals with accessibility needs face difficulties switching between building, locating classrooms and finding transportation services to move from one campus to another. 
+
 The “Where2Go” is a mobile application that serves as a campus guide and a navigation app. It is developed using React Native as a frontend framework and a combination Node.js and Express for the backend development. This app aims to provide an integral solution for both indoor and outdoor navigation across Concordia Campuses. It helps the students, staff, visitors and newly admitted members to navigate around Loyola and Sir Georges William Campus. The integration between outdoor map and indoor floor plan allows the user to transition between streets, buildings and classrooms, while offering a seamless navigation experience across Concordia campuses. 
-Purpose: 
+
+Purpose##  
 This project aims to solve a real problem. There's no single navigation tool that smoothly connects outdoor and indoor campus navigation while also integrating class schedules and transportation like the Concordia Shuttle.
 
-Switch between Loyola and SGW campuses: Users face challenges while toggling and switching between geographically separated Loyola and SGW campuses.
-Building Identification and distinction from city buildings: Once users are on google maps, the distinction between city structures and university building becomes quite difficult, which often leads to confusion and waste of time. 
-Academic calendar integration: Oftentimes, students stress when trying to locate their next class based on their current location and face late arrival due to lack of an automatic schedule notification.
-Indoor Navigation Guide: The outdoor GPS gives direction for any outdoor navigation however indoor navigation is the most challenging requirement of this project. 
-Transportation Services: Students who have classes in different campuses often face challenges finding the proper mode of transport in order to get to their classes on time. Integrating Shuttle services will allow the students to make the optimal choice of transportation. 
+1. Switch between Loyola and SGW campuses: Users face challenges while toggling and switching between geographically separated Loyola and SGW campuses.
+2. Building Identification and distinction from city buildings: Once users are on google maps, the distinction between city structures and university building becomes quite difficult, which often leads to confusion and waste of time. 
+3. Academic calendar integration: Oftentimes, students stress when trying to locate their next class based on their current location and face late arrival due to lack of an automatic schedule notification.
+4. Indoor Navigation Guide: The outdoor GPS gives direction for any outdoor navigation however indoor navigation is the most challenging requirement of this project. 
+5. Transportation Services: Students who have classes in different campuses often face challenges finding the proper mode of transport in order to get to their classes on time. Integrating Shuttle services will allow the students to make the optimal choice of transportation. 
 
-Target Audience: 
-Former and Newly Admitted Students: This app will allow the students to locate between classes according to their academic schedule and navigate between buildings and campuses. 
-Staff Members and Teachers: This app will allow these members to locate their lecture hall, specific office and meeting rooms and different departments. 
-Visitors: This app will allow these members to explore the campus building and their offices/facilities they wish to visit. 
-Individuals with disabilities:  This app will provide specialized indoor routing and help these individuals move easily across the campus, making it more accessible and inclusive. 
+## Target Audience: 
+1. Former and Newly Admitted Students: This app will allow the students to locate between classes according to their academic schedule and navigate between buildings and campuses. 
+2. Staff Members and Teachers: This app will allow these members to locate their lecture hall, specific office and meeting rooms and different departments. 
+3. Visitors: This app will allow these members to explore the campus building and their offices/facilities they wish to visit. 
+4. Individuals with disabilities:  This app will provide specialized indoor routing and help these individuals move easily across the campus, making it more accessible and inclusive. 
 
 # **REQUIREMENTS**
 * Feature Choice 
