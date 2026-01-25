@@ -277,6 +277,36 @@ The details of the architecture and the content of our code and database will be
 
 # **EXTERNAL LIBRARIES**
 
+**Location Services Investigated libraries:**
+
+- react-native-geolocation-service 
+- expo-location https://docs.expo.dev/versions/latest/sdk/location/
+
+
+For location services we opted for **react-native-geolocation-service**
+because it provides more accurate and reliable location tracking than the built-in geolocation API. It is actively maintained and offers better control over permissions and background location updates.
+
+**expo-location** was investigated ,however, it introduces an additional dependency and since our project is based on a standard React Native workflow, using Expo would increase complexity and reduce flexibility. 
+
+
+**Outdoor Directions Investigated libraries:**
+
+- Google Maps API
+- react-native-maps
+
+For outdoor directions, we selected the **Google Maps API** due to its high accuracy, real-time data support, and familiarity. The API provides reliable routing for multiple transportation modes, which aligns with the requirements of the application, since we need to provide navigation guidelines using public transport as well.
+
+**react-native-maps** was investigated as a mapping library, but it does not provide routing logic by itself. Its responsible for map rendering and displaying markers/paths, therefore, it must be paired with an external directions API unlike Google Maps API.
+
+**Calendar Integration Investigated libraries:**
+
+- Concordia Open Data API
+- Google Calendar REST API
+
+Since most students already manage their schedules using Google Calendar , the data retrieved is more likely to be accurate and up to date, which reduces the risk of relying on outdated or incorrect information. In addition, because many students are already familiar with Google Calendar, this choice allows for a smoother transition and a more reliable user experience. 
+Choosing Google Calendar API also reduces our dependency on Concordia’s Open Data API, whose data structure and update frequency are less familiar to us and could introduce uncertainty in data quality. Finally, the Google Calendar API offers more comprehensive documentation, making it easier to implement  compared to Concordia’s Open Data API.
+
+
 # **USER INTERFACE DESIGN**
 Personas
 
