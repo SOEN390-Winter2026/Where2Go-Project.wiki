@@ -363,7 +363,19 @@ Choosing Google Calendar API also reduces our dependency on Concordia’s Open D
 
 
 # **USER INTERFACE DESIGN**
-Personas
+
+## Personas
+
+## Equity & Accessibility
+After researching user needs, we found a few features that would help make our website more accessible for users. They are either audio oriented or visuals oriented, and a few miscellaneous ones.
+
+Visual wise, it’s good practice to have bigger text and button sizes for visibility and clickability. Another one is to have high contrast between the text and the background to increase readability, and to use color combinations that won’t disadvantage colorblindness or similar disabilities. Spacing is also important in order to not crowd the screen. Lastly, there should be some warning or reducing animations, flashing and anything that can cause motion sensitivity.
+
+Audio wise, videos and audio short should have transcript text and adjustable playback speed for more people to be able to access the content. Images and buttons should have descriptions, or “alternate text”, to support screen readers. A more ambitious feature that we likely can’t add would be real time guidance (like map apps reading out “turn left in 50m”), it would have to be adapted to indoors directions, but would be amazing to have. Another one would be to support voice commands, however that one might also be out of the team budget and time (especially if AI is required).
+
+Other miscellaneous features that should be considered are multiple language options for the website to reduce language barriers. Another thing people often struggle with are captchas, and to help the users, they should give feedback or have other verification alternatives to allow access.
+
+In general, for our project, we have opted to ensure the usage of high contrast between text and background color in our UI. It will make the application more accessible for those who struggle with seeing colors, and along with large icons and buttons, it will ensure that even the visually impaired can use our service.
 
 # **UI MOCKUPS**
 ## View different campus maps (Loyola and SGW)
