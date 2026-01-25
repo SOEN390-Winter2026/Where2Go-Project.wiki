@@ -367,20 +367,17 @@ Personas
 
 # **UI MOCKUPS**
 ## View different campus maps (Loyola and SGW)
-<img width="197" height="426" alt="iPhone 16 - SGW Campus Map(1)" src="https://github.com/user-attachments/assets/7e2a4ff4-2f88-4bf1-abd0-10db5e2a7eca" />
-<img width="197" height="426" alt="iPhone 16 - Loyola Campus Map" src="https://github.com/user-attachments/assets/ab09d281-d41d-4b38-be8c-ee555fe78364" />
+<img width="657" height="639" alt="US-1 1 View different campus maps (Loyola and SGW)(1)" src="https://github.com/user-attachments/assets/254f938a-45e2-43c2-87f4-165074e9f48d" />
 
 ## Explore the campus map
-<img width="197" height="426" alt="iPhone 16 - SGW Campus Map(2)" src="https://github.com/user-attachments/assets/0a5cb372-b576-454c-baeb-bd604b42e9cf" />
+<img width="657" height="639" alt="US-1 2 Explore campu" src="https://github.com/user-attachments/assets/da3c4f27-79ac-4df0-8159-bb592d8f9c41" />
 
 ## Distinguish SGW and Loyola campus building from local/city buildings
-### Large orange pins are used to emphasize University buildings
-<img width="197" height="426" alt="iPhone 16 - SGW Campus Map" src="https://github.com/user-attachments/assets/4f01636d-1c33-4867-b8c5-90c8592ba283" />
+<img width="657" height="639" alt="city buildings" src="https://github.com/user-attachments/assets/7ab2f236-0e6e-4602-8643-0e7c9aaa79c2" />
 
 ## Enable current location on the map
-### Current location disabled (greyed out) / Current location unabled (colored red)
-<img width="197" height="426" alt="iPhone 16 - SGW Campus Map" src="https://github.com/user-attachments/assets/615e7ce1-9f64-4d18-8055-52bd220a8825" />
-<img width="197" height="426" alt="iPhone 16 - SGW Campus Map(1)" src="https://github.com/user-attachments/assets/30d212c9-8349-4742-84be-14cb797fe3d2" />
+<img width="657" height="639" alt="US-1 4 Enable current location on the map" src="https://github.com/user-attachments/assets/50f56729-1beb-48ca-b40b-69fb34803dc4" />
 
 ##  View detailed building information
-<img width="208" height="426" alt="iPhone 16 - 2" src="https://github.com/user-attachments/assets/8eef13c2-75c7-44d0-aab8-9246bd8808cc" />
+
+<img width="657" height="639" alt="US-1 5 View detailed building information" src="https://github.com/user-attachments/assets/6467f584-e247-4706-8937-c4caa372724c" />
