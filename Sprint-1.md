@@ -3,7 +3,7 @@ Concordia is a multi-campus university and operates with two different campuses,
 
 The “Where2Go” is a mobile application that serves as a campus guide and a navigation app. It is developed using React Native as a frontend framework and a combination Node.js and Express for the backend development. This app aims to provide an integral solution for both indoor and outdoor navigation across Concordia Campuses. It helps the students, staff, visitors and newly admitted members to navigate around Loyola and Sir Georges William Campus. The integration between outdoor map and indoor floor plan allows the user to transition between streets, buildings and classrooms, while offering a seamless navigation experience across Concordia campuses. 
 
-Purpose##  
+### Purpose  
 This project aims to solve a real problem. There's no single navigation tool that smoothly connects outdoor and indoor campus navigation while also integrating class schedules and transportation like the Concordia Shuttle.
 
 1. Switch between Loyola and SGW campuses: Users face challenges while toggling and switching between geographically separated Loyola and SGW campuses.
@@ -12,7 +12,7 @@ This project aims to solve a real problem. There's no single navigation tool tha
 4. Indoor Navigation Guide: The outdoor GPS gives direction for any outdoor navigation however indoor navigation is the most challenging requirement of this project. 
 5. Transportation Services: Students who have classes in different campuses often face challenges finding the proper mode of transport in order to get to their classes on time. Integrating Shuttle services will allow the students to make the optimal choice of transportation. 
 
-## Target Audience: 
+###  Target Audience: 
 1. Former and Newly Admitted Students: This app will allow the students to locate between classes according to their academic schedule and navigate between buildings and campuses. 
 2. Staff Members and Teachers: This app will allow these members to locate their lecture hall, specific office and meeting rooms and different departments. 
 3. Visitors: This app will allow these members to explore the campus building and their offices/facilities they wish to visit. 
