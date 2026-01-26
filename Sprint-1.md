@@ -405,3 +405,12 @@ In general, for our project, we have opted to ensure the usage of high contrast 
 
 ##  View detailed building information
 <img width="657" height="639" alt="US-1 5 View detailed building information(1)" src="https://github.com/user-attachments/assets/9399743a-cfb8-4662-9bdf-5e09198ab988" />
+
+# Adittional UI mockup ideas
+<img width="197" height="426" alt="Loading" src="https://github.com/user-attachments/assets/ada7902f-af8e-481c-bfa1-eae786455071" />
+<img width="197" height="426" alt="iPhone 16 - 5" src="https://github.com/user-attachments/assets/47a3d352-78f6-4af7-b21c-9b42a064f0d3" />
+<img width="197" height="426" alt="burger-open" src="https://github.com/user-attachments/assets/62a57eca-9fcc-4d1f-a2af-f1536024c574" />
+<img width="197" height="426" alt="Map view 2" src="https://github.com/user-attachments/assets/1a877839-ec93-4a32-a988-442b7d50b557" />
+<img width="197" height="426" alt="Map view 1" src="https://github.com/user-attachments/assets/803ff5ca-26ec-478d-ac24-bb3b35109058" />
+<img width="197" height="426" alt="Option Page" src="https://github.com/user-attachments/assets/71732f29-09c5-41f6-8f31-11068cfce5bc" />
+<img width="197" height="426" alt="Available routes display" src="https://github.com/user-attachments/assets/ae51ecff-2478-47c2-9f7c-22bb76bad21f" />
