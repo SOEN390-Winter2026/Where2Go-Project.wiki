@@ -388,17 +388,20 @@ In general, for our project, we have opted to ensure the usage of high contrast 
 
 # **UI MOCKUPS**
 ## View different campus maps (Loyola and SGW)
-<img width="657" height="639" alt="US-1 1 View different campus maps (Loyola and SGW)(1)" src="https://github.com/user-attachments/assets/254f938a-45e2-43c2-87f4-165074e9f48d" />
+
+<img width="657" height="639" alt="US-1 1 View different campus maps (Loyola and SGW)(2)" src="https://github.com/user-attachments/assets/60cbaec1-d257-4add-9286-a9c3480cd953" />
 
 ## Explore the campus map
-<img width="657" height="639" alt="US-1 2 Explore campu" src="https://github.com/user-attachments/assets/da3c4f27-79ac-4df0-8159-bb592d8f9c41" />
+
+<img width="657" height="639" alt="US-1 2 Explore campu(1)" src="https://github.com/user-attachments/assets/9f430bbc-d7b0-421e-bd0f-212dc408fc29" />
 
 ## Distinguish SGW and Loyola campus building from local/city buildings
-<img width="657" height="639" alt="city buildings" src="https://github.com/user-attachments/assets/7ab2f236-0e6e-4602-8643-0e7c9aaa79c2" />
+<img width="657" height="639" alt="city buildings" src="https://github.com/user-attachments/assets/8e24519e-b4c3-42a4-bcfe-020a8d5b5a52" />
+
 
 ## Enable current location on the map
-<img width="657" height="639" alt="US-1 4 Enable current location on the map" src="https://github.com/user-attachments/assets/50f56729-1beb-48ca-b40b-69fb34803dc4" />
+
+<img width="657" height="639" alt="US-1 4 Enable current location on the map(1)" src="https://github.com/user-attachments/assets/14e4f3c3-9997-40e4-8ed6-026521d940f1" />
 
 ##  View detailed building information
-
-<img width="657" height="639" alt="US-1 5 View detailed building information" src="https://github.com/user-attachments/assets/6467f584-e247-4706-8937-c4caa372724c" />
+<img width="657" height="639" alt="US-1 5 View detailed building information(1)" src="https://github.com/user-attachments/assets/9399743a-cfb8-4662-9bdf-5e09198ab988" />
