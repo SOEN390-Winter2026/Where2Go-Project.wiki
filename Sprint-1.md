@@ -1,4 +1,4 @@
-# **INTRODUCTION**
+![alt](url)# **INTRODUCTION**
 Concordia is a multi-campus university and operates with two different campuses, Loyola and Sir Georges William. Both of these campuses are geographically different and have different building structures. Oftentimes, navigation across these campuses is very challenging and time consuming. New staff members, students, visitors as well as individuals with accessibility needs face difficulties switching between building, locating classrooms and finding transportation services to move from one campus to another. 
 
 The “Where2Go” is a mobile application that serves as a campus guide and a navigation app. It is developed using React Native as a frontend framework and a combination Node.js and Express for the backend development. This app aims to provide an integral solution for both indoor and outdoor navigation across Concordia Campuses. It helps the students, staff, visitors and newly admitted members to navigate around Loyola and Sir Georges William Campus. The integration between outdoor map and indoor floor plan allows the user to transition between streets, buildings and classrooms, while offering a seamless navigation experience across Concordia campuses. 
@@ -374,6 +374,14 @@ Choosing Google Calendar API also reduces our dependency on Concordia’s Open D
 # **USER INTERFACE DESIGN**
 
 ## Personas
+
+<img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/aebd6baf-f0d5-4718-a4ab-ad828f802864" />
+
+<img width="1920" height="1080" alt="2" src="https://github.com/user-attachments/assets/73529258-4d1f-4eab-a9d8-2860fe0a8895" />
+
+<img width="1920" height="1080" alt="3" src="https://github.com/user-attachments/assets/5dfe5320-fbe0-4391-9b22-bdd52e1942df" />
+
+<img width="1920" height="1080" alt="4" src="https://github.com/user-attachments/assets/f54b1dde-f3da-4a24-90a2-82995a53a056" />
 
 ## Equity & Accessibility
 After researching user needs, we found a few features that would help make our website more accessible for users. They are either audio oriented or visuals oriented, and a few miscellaneous ones.
