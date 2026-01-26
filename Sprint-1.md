@@ -97,7 +97,7 @@ As a User, I want to use my device’s live location as the starting point for n
 
 [Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/12)
 
-### 3. **User Story 2.3: Viewing standard transport and Shuttle bus **
+### 3. **User Story 2.3: Viewing standard transport and Shuttle bus**
 As a User, I want to see travel options including Concordia’s shuttle bus and all the other options Google Maps offers, so that I can choose the fastest and most convenient way to go to my destination.
 	
 **Acceptance test:**
