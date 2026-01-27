@@ -81,9 +81,15 @@ Choosing Google Calendar API also reduces our dependency on Concordia’s Open D
 
 <img width="818" height="460" alt="Visitor Persona" src="https://github.com/user-attachments/assets/73529258-4d1f-4eab-a9d8-2860fe0a8895" />
 
+<img width="818" height="460" alt="Staff Persona" src="https://github.com/user-attachments/assets/0190c857-958d-488f-a45b-74c434b385b9" />
+
+
 <img width="818" height="460" alt="Professor Persona" src="https://github.com/user-attachments/assets/5dfe5320-fbe0-4391-9b22-bdd52e1942df" />
 
 <img width="818" height="460" alt="Individual with Disabilities Persona" src="https://github.com/user-attachments/assets/f54b1dde-f3da-4a24-90a2-82995a53a056" />
+
+<img width="818" height="460" alt="Individual with Disabilities Persona" src="https://github.com/user-attachments/assets/a76e8c1c-916e-4e2f-bf7e-067d7e38679e" />
+
 
 ## Equity & Accessibility
 After researching user needs, we found a few features that would help make our website more accessible for users. They are either audio oriented or visuals oriented, and a few miscellaneous ones.
