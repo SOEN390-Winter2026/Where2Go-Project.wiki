@@ -14,15 +14,21 @@ The details of the architecture and the content of our code and database will be
 
 
 # **DOMAIN MODEL**
-<img width="4000" height="1200" alt="DomainModelSoen390 drawio" src="https://github.com/user-attachments/assets/36788b75-b9cc-4efd-94e7-9036e8556ee9" />
+<img width="1280" height="695" alt="DomainModelSoen390 drawio" src="https://github.com/user-attachments/assets/36788b75-b9cc-4efd-94e7-9036e8556ee9" />
+
+[Google Drive Link](https://drive.google.com/file/d/1vW3uTCaMDllhrDIL9nWw2eHq4hCA0ff4/view?usp=sharing)
 
 # **COMPONENT DIAGRAM**
-<img width="1337" height="755" alt="component_diagram" src="https://github.com/user-attachments/assets/a87a7d5f-1157-4ce1-ae1a-03bba101c0ab" />
+<img width="1231" height="695" alt="component_diagram" src="https://github.com/user-attachments/assets/a87a7d5f-1157-4ce1-ae1a-03bba101c0ab" />
+
+[Google Drive Link](https://drive.google.com/file/d/1i5AdrvAC9fuigumzI55XEKIOc5tZ45TM/view?usp=sharing)
 
 # **ER DIAGRAM**
 
 # **CLASS DIAGRAM**
-<img width="1362" height="944" alt="Class_Diagram" src="https://github.com/user-attachments/assets/9953be69-1446-433a-972e-77b89c63723d" />
+<img width="1003" height="695" alt="Class_Diagram" src="https://github.com/user-attachments/assets/9953be69-1446-433a-972e-77b89c63723d" />
+
+[Google Drive Link](https://drive.google.com/file/d/113SzpK1gGjxK1k-83xKIxxEZQaMu7d7t/view?usp=sharing)
 
 # **DESIGN PATTERNS**
 ##  **Strategy Pattern**
@@ -71,13 +77,13 @@ Choosing Google Calendar API also reduces our dependency on Concordia’s Open D
 
 ## Personas
 
-<img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/aebd6baf-f0d5-4718-a4ab-ad828f802864" />
+<img width="818" height="460" alt="Student Persona" src="https://github.com/user-attachments/assets/aebd6baf-f0d5-4718-a4ab-ad828f802864" />
 
-<img width="1920" height="1080" alt="2" src="https://github.com/user-attachments/assets/73529258-4d1f-4eab-a9d8-2860fe0a8895" />
+<img width="818" height="460" alt="Visitor Persona" src="https://github.com/user-attachments/assets/73529258-4d1f-4eab-a9d8-2860fe0a8895" />
 
-<img width="1920" height="1080" alt="3" src="https://github.com/user-attachments/assets/5dfe5320-fbe0-4391-9b22-bdd52e1942df" />
+<img width="818" height="460" alt="Professor Persona" src="https://github.com/user-attachments/assets/5dfe5320-fbe0-4391-9b22-bdd52e1942df" />
 
-<img width="1920" height="1080" alt="4" src="https://github.com/user-attachments/assets/f54b1dde-f3da-4a24-90a2-82995a53a056" />
+<img width="818" height="460" alt="Individual with Disabilities Persona" src="https://github.com/user-attachments/assets/f54b1dde-f3da-4a24-90a2-82995a53a056" />
 
 ## Equity & Accessibility
 After researching user needs, we found a few features that would help make our website more accessible for users. They are either audio oriented or visuals oriented, and a few miscellaneous ones.
