@@ -1,0 +1,91 @@
+# **ARCHITECTURE**
+We have chosen a hybrid architectural style, mixing both layered and modular to develop the Campus Guide application. There are a few reasons why we decided to settle on this style, one of which is the separation of concerns. By isolating the software into layers, testing will become much easier along with developing since any errors will be encased within the layer, and thus won’t affect other work. Furthermore, since we’ll be working with one codebase, it will be better to organize our code with the following layers:
+
+
+- Presentation layer: For UI/visualization to the user
+- Application layer: For backend logic
+- Data layer: For handling info from and to the database
+
+
+The modular style comes in within each layer, where we plan to organize the code via the modules we will be implementing. Each feature will correspond to a module, and we’re hoping to keep our codebase along with each sprint organized via the usage of this hybrid architecture.
+
+
+The details of the architecture and the content of our code and database will be explained in the following section, along with the frameworks and libraries used.
+
+
+# **DOMAIN MODEL**
+<img width="4000" height="1200" alt="DomainModelSoen390 drawio" src="https://github.com/user-attachments/assets/36788b75-b9cc-4efd-94e7-9036e8556ee9" />
+
+# **COMPONENT DIAGRAM**
+<img width="1337" height="755" alt="component_diagram" src="https://github.com/user-attachments/assets/a87a7d5f-1157-4ce1-ae1a-03bba101c0ab" />
+
+# **ER DIAGRAM**
+
+# **CLASS DIAGRAM**
+<img width="1362" height="944" alt="Class_Diagram" src="https://github.com/user-attachments/assets/9953be69-1446-433a-972e-77b89c63723d" />
+
+# **DESIGN PATTERNS**
+##  **Strategy Pattern**
+
+We decided to use Strategy pattern because the application needs to support multiple navigation methods, such as public transportation, walking, driving, shuttle service and indoor & outdoor routings. Although the Google Map API provides routing for these modes, each navigation method still requires different handling within the application.
+By using a strategy pattern, each navigation method is placed in its own class. This helps keep the routing logic well organized and avoids long and complex if-else statements. Although each of these methods uses different logic, they all have the same common method/objective which is finding directions from one place to another. 
+Overall, this design pattern allows the application to easily switch between different navigation methods at runtime, making the system easier to read, understand and maintain.
+
+##  **Facade Pattern**
+
+We decided to use the Facade pattern because the application relies on multiple services, such as the Google Maps API, Google Calendar API etc. where each has its own methods. By using the Facade pattern, all complex APIs are hidden behind one simple interface (facade class). This allows the application to use external services without needing to know how they work internally, therefore the code becomes easier to read and maintain, since any changes to an API only require updates to the facade class. This also reduces coupling between components, making the system easier to extend. 
+
+# **EXTERNAL LIBRARIES**
+
+**Location Services Investigated libraries:**
+
+- react-native-geolocation-service 
+- expo-location https://docs.expo.dev/versions/latest/sdk/location/
+
+
+For location services we opted for **react-native-geolocation-service**
+because it provides more accurate and reliable location tracking than the built-in geolocation API. It is actively maintained and offers better control over permissions and background location updates.
+
+**expo-location** was investigated ,however, it introduces an additional dependency and since our project is based on a standard React Native workflow, using Expo would increase complexity and reduce flexibility. 
+
+
+**Outdoor Directions Investigated libraries:**
+
+- Google Maps API
+- react-native-maps
+
+For outdoor directions, we selected the **Google Maps API** due to its high accuracy, real-time data support, and familiarity. The API provides reliable routing for multiple transportation modes, which aligns with the requirements of the application, since we need to provide navigation guidelines using public transport as well.
+
+**react-native-maps** was investigated as a mapping library, but it does not provide routing logic by itself. Its responsible for map rendering and displaying markers/paths, therefore, it must be paired with an external directions API unlike Google Maps API.
+
+**Calendar Integration Investigated libraries:**
+
+- Concordia Open Data API
+- Google Calendar REST API
+
+Since most students already manage their schedules using Google Calendar , the data retrieved is more likely to be accurate and up to date, which reduces the risk of relying on outdated or incorrect information. In addition, because many students are already familiar with Google Calendar, this choice allows for a smoother transition and a more reliable user experience. 
+Choosing Google Calendar API also reduces our dependency on Concordia’s Open Data API, whose data structure and update frequency are less familiar to us and could introduce uncertainty in data quality. Finally, the Google Calendar API offers more comprehensive documentation, making it easier to implement  compared to Concordia’s Open Data API.
+
+
+# **USER INTERFACE DESIGN**
+
+## Personas
+
+<img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/aebd6baf-f0d5-4718-a4ab-ad828f802864" />
+
+<img width="1920" height="1080" alt="2" src="https://github.com/user-attachments/assets/73529258-4d1f-4eab-a9d8-2860fe0a8895" />
+
+<img width="1920" height="1080" alt="3" src="https://github.com/user-attachments/assets/5dfe5320-fbe0-4391-9b22-bdd52e1942df" />
+
+<img width="1920" height="1080" alt="4" src="https://github.com/user-attachments/assets/f54b1dde-f3da-4a24-90a2-82995a53a056" />
+
+## Equity & Accessibility
+After researching user needs, we found a few features that would help make our website more accessible for users. They are either audio oriented or visuals oriented, and a few miscellaneous ones.
+
+Visual wise, it’s good practice to have bigger text and button sizes for visibility and clickability. Another one is to have high contrast between the text and the background to increase readability, and to use color combinations that won’t disadvantage colorblindness or similar disabilities. Spacing is also important in order to not crowd the screen. Lastly, there should be some warning or reducing animations, flashing and anything that can cause motion sensitivity.
+
+Audio wise, videos and audio short should have transcript text and adjustable playback speed for more people to be able to access the content. Images and buttons should have descriptions, or “alternate text”, to support screen readers. A more ambitious feature that we likely can’t add would be real time guidance (like map apps reading out “turn left in 50m”), it would have to be adapted to indoors directions, but would be amazing to have. Another one would be to support voice commands, however that one might also be out of the team budget and time (especially if AI is required).
+
+Other miscellaneous features that should be considered are multiple language options for the website to reduce language barriers. Another thing people often struggle with are captchas, and to help the users, they should give feedback or have other verification alternatives to allow access.
+
+In general, for our project, we have opted to ensure the usage of high contrast between text and background color in our UI. It will make the application more accessible for those who struggle with seeing colors, and along with large icons and buttons, it will ensure that even the visually impaired can use our service.
