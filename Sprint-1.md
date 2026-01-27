@@ -422,3 +422,7 @@ In general, for our project, we have opted to ensure the usage of high contrast 
 <img width="197" height="426" alt="Map view 1" src="https://github.com/user-attachments/assets/803ff5ca-26ec-478d-ac24-bb3b35109058" />
 <img width="197" height="426" alt="Option Page" src="https://github.com/user-attachments/assets/71732f29-09c5-41f6-8f31-11068cfce5bc" />
 <img width="197" height="426" alt="Available routes display" src="https://github.com/user-attachments/assets/ae51ecff-2478-47c2-9f7c-22bb76bad21f" />
+
+### Sprint Retrospective
+
+[Wiki page Sprint 1 Retro Jan 12 - Jan 25](https://github.com/SOEN390-Winter2026/Where2Go-Project/wiki/Retrospectives#sprint-1-retro-jan-12--jan-25)
