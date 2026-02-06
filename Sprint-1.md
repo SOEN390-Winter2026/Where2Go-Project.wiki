@@ -307,31 +307,31 @@ As a user, I want to get directions to a POI, so that I can navigate to it easil
 # **UI MOCKUPS**
 ## View different campus maps (Loyola and SGW)
 
-<img width="657" height="639" alt="US-1 1 View different campus maps (Loyola and SGW)(2)" src="https://github.com/user-attachments/assets/60cbaec1-d257-4add-9286-a9c3480cd953" />
+<img width="657" height="639" alt="Distinguish SGW and Loyola" src="https://github.com/user-attachments/assets/16dff45c-a779-4a6f-8e38-3ad6349c5ea1" />
+
+<img width="657" height="639" alt="Distinguish SGW and Loyola" src="https://github.com/user-attachments/assets/e21166cc-700d-4a13-b509-43f3cfd90d3a" />
 
 ## Explore the campus map
 
-<img width="657" height="639" alt="US-1 2 Explore campu(1)" src="https://github.com/user-attachments/assets/9f430bbc-d7b0-421e-bd0f-212dc408fc29" />
+<img width="657" height="639" alt="Distinguish SGW and Loyola" src="https://github.com/user-attachments/assets/b41c44c4-c6fe-4763-ba1c-346890ca9d87" />
 
 ## Distinguish SGW and Loyola campus building from local/city buildings
-<img width="657" height="639" alt="city buildings" src="https://github.com/user-attachments/assets/8e24519e-b4c3-42a4-bcfe-020a8d5b5a52" />
 
+<img width="657" height="639" alt="Distinguish SGW and Loyola" src="https://github.com/user-attachments/assets/43c37888-6c27-4476-ad8a-1e6f737969ca" />
 
 ## Enable current location on the map
 
-<img width="657" height="639" alt="US-1 4 Enable current location on the map(1)" src="https://github.com/user-attachments/assets/14e4f3c3-9997-40e4-8ed6-026521d940f1" />
+<img width="657" height="639" alt="Distinguish SGW and Loyola" src="https://github.com/user-attachments/assets/7a449c72-01ca-4528-bcf8-8913fc3b99fa" />
 
 ##  View detailed building information
-<img width="657" height="639" alt="US-1 5 View detailed building information(1)" src="https://github.com/user-attachments/assets/9399743a-cfb8-4662-9bdf-5e09198ab988" />
+
+<img width="657" height="639" alt="US-1 5 View detailed building information(1)" src="https://github.com/user-attachments/assets/abd80bac-5141-462c-81ab-72f2568b550c" />
 
 # Adittional UI mockup ideas
-<img width="197" height="426" alt="Loading" src="https://github.com/user-attachments/assets/ada7902f-af8e-481c-bfa1-eae786455071" />
-<img width="197" height="426" alt="iPhone 16 - 5" src="https://github.com/user-attachments/assets/47a3d352-78f6-4af7-b21c-9b42a064f0d3" />
-<img width="197" height="426" alt="burger-open" src="https://github.com/user-attachments/assets/62a57eca-9fcc-4d1f-a2af-f1536024c574" />
-<img width="197" height="426" alt="Map view 2" src="https://github.com/user-attachments/assets/1a877839-ec93-4a32-a988-442b7d50b557" />
-<img width="197" height="426" alt="Map view 1" src="https://github.com/user-attachments/assets/803ff5ca-26ec-478d-ac24-bb3b35109058" />
-<img width="197" height="426" alt="Option Page" src="https://github.com/user-attachments/assets/71732f29-09c5-41f6-8f31-11068cfce5bc" />
-<img width="197" height="426" alt="Available routes display" src="https://github.com/user-attachments/assets/ae51ecff-2478-47c2-9f7c-22bb76bad21f" />
+
+<img width="657" height="639" alt="Loading" src="https://github.com/user-attachments/assets/7b9d7bc2-1064-42f8-85fe-c4bfc791e295" />
+
+<img width="657" height="639" alt="InitialQuestionnaire" src="https://github.com/user-attachments/assets/9109709c-3bf6-4328-8a62-60a519d0c1fb" />
 
 ### Sprint Retrospective
 
