@@ -24,3 +24,23 @@ Do more of:
 
 Do less of:
 - Nothing to note here.
+
+## Sprint 2 Retro (Jan 26- Feb 8)
+
+
+
+Keep doing:
+
+
+Start doing:
+
+
+Stop doing:
+
+
+Do more of:
+
+
+Do less of:
+
+
