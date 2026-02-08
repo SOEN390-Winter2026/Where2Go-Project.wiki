@@ -1,4 +1,16 @@
 # **ARCHITECTURE**
+
+### **Update (Feb 08 2026)**
+We have **updated the architecture** of the Campus Guide application. While we initially used a hybrid layered-modular style, we have decided to switch to a **microservices-inspired modular approach**, focusing on decoupled modules that communicate through well-defined interfaces. This change was made because of multiple reasons.
+
+First of all, we are using multiple third-party services for our application, such as Google Maps and Google Calendars. We thought that isolating the used APIs based on the services they provide will help in organizing our code, and in increasing maintainability and scalability of the project. This also ensures fault isolation where if a single service fails, we ensure our app is still usable. 
+
+Second of all, we realized that although layered is helpful for isolating UI components and backend logic, there really is only two layers to think about. The key aspect of our project is using APIs to render the necessary services, and our backend logic will mainly be interactions with these microservices. This is why we want to shift the focus of our architecture to a microservices one.
+
+Lastly, because we are also doing heavy testing, we want to keep them organized via the services being tested. This helps with the overall CI/CD testing, in which a layered and modular architecture wouldn't be useful in decoupling these tests. Testing will become even simpler with this architecture since instead of encasing them in a layer, we separate them even further via the service.
+
+---
+
 We have chosen a hybrid architectural style, mixing both layered and modular to develop the Campus Guide application. There are a few reasons why we decided to settle on this style, one of which is the separation of concerns. By isolating the software into layers, testing will become much easier along with developing since any errors will be encased within the layer, and thus won’t affect other work. Furthermore, since we’ll be working with one codebase, it will be better to organize our code with the following layers:
 
 
@@ -8,7 +20,6 @@ We have chosen a hybrid architectural style, mixing both layered and modular to 
 
 
 The modular style comes in within each layer, where we plan to organize the code via the modules we will be implementing. Each feature will correspond to a module, and we’re hoping to keep our codebase along with each sprint organized via the usage of this hybrid architecture.
-
 
 The details of the architecture and the content of our code and database will be explained in the following section, along with the frameworks and libraries used.
 
