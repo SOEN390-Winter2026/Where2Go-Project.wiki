@@ -11,7 +11,7 @@ Lastly, because we are also doing heavy testing, we want to keep them organized 
 
 The following image shows a simplified diagram of our architecture.
 
-<img width="1250" height="505" alt="Microservices Diagram" src="https://github.com/user-attachments/assets/319f88e1-e6af-4af9-84fd-e28e8f22ac72" />
+<img width="900" height="363" alt="Microservices Diagram" src="https://github.com/user-attachments/assets/319f88e1-e6af-4af9-84fd-e28e8f22ac72" />
 
 ---
 
