@@ -9,6 +9,10 @@ Second of all, we realized that although layered is helpful for isolating UI com
 
 Lastly, because we are also doing heavy testing, we want to keep them organized via the services being tested. This helps with the overall CI/CD testing, in which a layered and modular architecture wouldn't be useful in decoupling these tests. Testing will become even simpler with this architecture since instead of encasing them in a layer, we separate them even further via the service.
 
+The following image shows a simplified diagram of our architecture.
+
+<img width="1250" height="505" alt="Microservices Diagram" src="https://github.com/user-attachments/assets/319f88e1-e6af-4af9-84fd-e28e8f22ac72" />
+
 ---
 
 We have chosen a hybrid architectural style, mixing both layered and modular to develop the Campus Guide application. There are a few reasons why we decided to settle on this style, one of which is the separation of concerns. By isolating the software into layers, testing will become much easier along with developing since any errors will be encased within the layer, and thus won’t affect other work. Furthermore, since we’ll be working with one codebase, it will be better to organize our code with the following layers:
