@@ -15,7 +15,7 @@ Sprint 2 consists of implementing the features of the first core requirement, wh
 
 ### General Description
 
-After discussing the need for an architectural change, the team concluded that a Microservices Architecture is better suited for our project. Microservices consist of a collection of small, independent services that together form a large-scale application. Each service is responsible for a specific functionality and can be developed, deployed, and maintained independently.
+After discussing the need for an architectural change, the team concluded that a **Microservices Architecture** is better suited for our project. Microservices consist of a collection of small, independent services that together form a large-scale application. Each service is responsible for a specific functionality and can be developed, deployed, and maintained independently.
 By separating the application into independent services, changes or failures in one service do not directly impact others. This architecture promotes scalability, maintainability, and fault isolation. The primary goal of microservices is to clearly define and enforce the single responsibility of each service while enabling faster and safer development cycles.
 
 ### Implementation
