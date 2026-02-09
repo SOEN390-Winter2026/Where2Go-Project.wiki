@@ -37,6 +37,8 @@ In accordance with the **Single Responsibility Principle (SRP)**, each service m
 
 This approach has already been applied in our project. For example, the left sidebar responsible for displaying map-related features is separated from the menu bar used for navigation between campuses and buildings. By organizing these features into distinct files and components, team members can work on their assigned tasks without disrupting others, resulting in faster development and fewer merge conflicts.
 
+The main changes in the application upon implementation of the architecture is the isolation of the Google Maps API and Google Calendar API in different files.  
+
 This principle should be consistently applied across both the backend and frontend.
 
 On the backend, files should be organized based on purpose. For instance, the map.js file is responsible for retrieving campus and building coordinates used to display markers on the map. In future sprints, a separate file such as googleCalendar.js will be introduced to handle calendar data and event retrieval. This separation ensures that each backend service remains focused and easy to extend.
