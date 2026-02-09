@@ -20,7 +20,7 @@ By separating the application into independent services, changes or failures in 
 
 ### Implementation
 
-In accordance with the Single Responsibility Principle (SRP), each service must have one clear purpose. This principle applies not only to services but also to files, classes, and functions. Each file should focus on a single responsibility, making the system easier to understand, test, and maintain.
+In accordance with the **Single Responsibility Principle (SRP)**, each service must have one clear purpose. This principle applies not only to services but also to files, classes, and functions. Each file should focus on a single responsibility, making the system easier to understand, test, and maintain.
 
 This approach has already been applied in our project. For example, the left sidebar responsible for displaying map-related features is separated from the menu bar used for navigation between campuses and buildings. By organizing these features into distinct files and components, team members can work on their assigned tasks without disrupting others, resulting in faster development and fewer merge conflicts.
 
