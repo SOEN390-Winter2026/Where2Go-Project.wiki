@@ -16,6 +16,7 @@ Sprint 2 consists of implementing the features of the first core requirement, wh
 <img width="657" height="639" alt="US-1 4 Enable current location on the map(1)" src="" />
 
 ##  View detailed building information
+
 <img width="657" height="639" alt="US-1 5 View detailed building information(1)" src="" />
 
 # Adittional UI mockup ideas
