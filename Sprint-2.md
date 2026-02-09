@@ -10,6 +10,20 @@ Sprint 2 consists of implementing the features of the first core requirement, wh
 
 ## Displaying chosen route on map 
 <img width="657" height="639" alt="Frame 9" src="https://github.com/user-attachments/assets/848bde40-6cb0-47fb-9747-29344c6844a2" />
+## Sprint 2 Summary 
+
+Sprint 2 Summary: 
+
+The sprint 2 focused on implementing the core functionalities of our navigation application. These features improved the usability of the application and enhanced the overall user experience. To start off, we updated the UI mockups for epic 1, as per the product owner suggestions and feedback, and designed the initial interfaces of our app. 
+
+The implemented features include Landing page ( connected through user google account and a skip button), a Questionnaire Page to identify the user status (Student, Teacher or Visitor) and the Loading page to improve user experience during data fetching. More complex features such as viewing the Google map, detecting live location and distinguishing the campus vs city building and finally a toggle button were also implemented throughout this sprint.
+
+A major functional enhancement in this sprint was the implementation of distinguishing campus building from city buildings. This feature ensures to visually identify Concordia campuses (both SGW and Loyola) locations on the map. We implemented it by highlighting the buildings in boxes and additionally putting pins on each building. These pins, once you click on them, displays additional information on the building such as name and link to redirect the user to the concordia website. 
+
+Challenges: 
+Testing and test coverage were particularly time-consuming and required significant effort to ensure reliability.
+UI consistency across different pages required extra coordination between team members.
+Some implementation challenges were encountered while integrating map rendering with building highlighting, which required additional debugging and refinement.
 
 ## ARCHITECTURE
 
