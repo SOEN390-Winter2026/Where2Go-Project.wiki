@@ -28,6 +28,14 @@ Sprint 2 consists of implementing the features of the first core requirement, wh
 ## Displaying chosen route on map 
 <img width="657" height="639" alt="Frame 9" src="https://github.com/user-attachments/assets/848bde40-6cb0-47fb-9747-29344c6844a2" />
 
+## ARCHITECTURE
+<<>>
+
+### General Description
+<<>>
+
+### Implementation
+<<>>
 
 ### Sprint Retrospective
 
