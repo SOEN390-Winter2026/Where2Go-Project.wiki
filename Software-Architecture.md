@@ -34,9 +34,9 @@ The details of the architecture and the content of our code and database will be
 [Google Drive Link](https://drive.google.com/file/d/1vW3uTCaMDllhrDIL9nWw2eHq4hCA0ff4/view?usp=sharing)
 
 # **COMPONENT DIAGRAM**
-<img width="1231" height="695" alt="component_diagram" src="https://github.com/user-attachments/assets/a87a7d5f-1157-4ce1-ae1a-03bba101c0ab" />
+<img width="1280" height="695" alt="image" src="https://github.com/user-attachments/assets/f57c1d9c-aa99-40c6-867d-5ebdd9083c2a" />
 
-[Google Drive Link](https://drive.google.com/file/d/1i5AdrvAC9fuigumzI55XEKIOc5tZ45TM/view?usp=sharing)
+[Google Drive Link](https://drive.google.com/file/d/1pnrXVqD318pOYCYwssSscj2A15rhp7HK/view)
 
 # **ER DIAGRAM**
 
