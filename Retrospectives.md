@@ -27,20 +27,26 @@ Do less of:
 
 ## Sprint 2 Retro (Jan 26- Feb 8)
 
-
+Sprint 2 was about implementation the first feature, which was about [adding an outdoor map and highlighting buildings](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/1). This was the first sprint in which we added code, and it was quite a bumpy ride so there are a lot of things that were discussed during the meeting.
 
 Keep doing:
-
+- Helping each other. A good example of this was when we were all figuring out how to set up an emulator on our computers. We did not hesitate to reach out to one another if help was required to  set it up, and we always answer each other when there is a question asked in our Q & A Discord channel. This is something we should keep doing.
+- Communicate on our Discord. We have an updates channel and people are often sending screenshots of their progress. This helps teammates destress because they have knowledge of the current state of tasks they are potentially waiting after for their own tasks. As a team, we want to ensure that communication is at it's highest level and constantly sending updates plays a part in this.
+- Keep using the PRs channel on our Discord. We have this channel specifically for sending and discussing PRs, and it has come in handy when it comes to bringing attention to a PR. We discussed about continuing using this channel.
 
 Start doing:
-
+- More time spent on PRs. Lots of PRs have very simple comments, not keeping track of the back and forth conversations that happened off of Github, if they even happened. We have discussed about starting to add more content into PRs when reviewing them. We also shouldn't just test functionality, but we should also read the code and see if it can be refactored or not. Also, we need to try to use more of Github's PR analysis functionalities, like the one where we can comment on a specific line of code. [This](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/64) PR shows an example of commenting on a line of code, a feature we need to use more. Finally, we also need to add screenshots of any conversation related to the PR that has leaked into Discord on Github to keep all of the history in one place.
+- Initiative on documentation. The same individual had to start every documentation, but it should be a team task to start and continue documentation. Team members should help in keeping track of what is missing in the documentation. Tasks will also be created to help with this since some teammates will require a visual to remember to work on documentation.
+- Test will be done by the person who writes the code. Initially, we were separating the tests from the written code, assigning different people for those tasks. Despite it not necessarily wrong, it was highly recommended for us to make the person who writes the code write their own tests. This is not only because it's often done as an industry standard, but also because it will always be easier for a programmer to write tests for a code they know well, such as their own.
+- Discord messages. Some of our team members use Discord way less than others. There tends to be a lot of conversations on our server, and because most of them are project related, it is recommended that everyone skims through the messages, even if it's a conversation that has nothing to do with them. This is because there might be discussion about a code issue that might end up relating to their own, so it's always good to just skim through messages and have an idea of what is going on with the team.
 
 Stop doing:
-
+- Wait before creating PR. Some of us had finished their code in advance, but for unknown reasons, they waited before doing a PR. This resulted in an accumulation of PRs, and we can't all approve them at once. We need the code to be added to the main branch _as we go_ and not everything at the same time.
+- Leaving tasks last minute. A lot of our work in Sprint 2 was performed last minute, and it's also because some dependent tasks couldn't be started until then. We discussed that code should not be written last minute, and decided to settle on a **3 days grace period**. This is a team deadline where, for the 3 days prior an important deadline, there should not be any new code started. These 3 days before deadline should be reserved only for (1) wrapping up PRs, (2) Documentation, & (3) Refactoring and fixing bugs.
 
 Do more of:
-
-
+- SCRUM Board usage. Team members aren't using the board as often as they should be, resulting in inadequate burndown chart generation and additional stress on other teammates. This is because the board is used to keep track of the progress of each task, and it should be more often so that we know that the tasks are up to date in terms of current state. Looking at the board is definitely faster than 
+ 
 Do less of:
-
+- Managing time badly. This course is important to all of us and we have discussed to have an improved time management until the end of the semester for at least this class. We want to achieve the highest grade possible, and this will mean that we will need to organize ourselves better, starting with the time management.
 
