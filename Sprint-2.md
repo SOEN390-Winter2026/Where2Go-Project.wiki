@@ -24,6 +24,29 @@ Testing and test coverage were particularly time-consuming and required signific
 UI consistency across different pages required extra coordination between team members.
 Some implementation challenges were encountered while integrating map rendering with building highlighting, which required additional debugging and refinement.
 
+### Testing
+Jest : https://docs.expo.dev/develop/unit-testing/
+- frontend - where2go folder contains test
+- In vscode terminal, run
+- `cd frontend/where2go `
+- `npm install supertest --save-dev`
+- `npm test`
+- The terminal should tell you if the tests passed or not
+Current unit test coverage includes:
+
+Maestro
+- workflows - maestro contains test
+- In GIT BASH terminal, cd to Where2Go project
+- `curl -fsSL "https://get.maestro.mobile.dev/" | bash`
+- Follow the instructions on the terminal to install maestro. Make sure 
+- `maestro`
+- Can run/is a valid command. Sometimes you need to make a new terminal
+- Start the app on emulator
+- `cd workflows/maestro`
+- `maestro test example.yml`
+example.yml is as named, an example of how to write the maestro files for end to end testing.
+Current end to end test coverage includes:
+
 ## ARCHITECTURE
 
 ### General Description
