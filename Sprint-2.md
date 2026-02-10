@@ -24,6 +24,61 @@ Testing and test coverage were particularly time-consuming and required signific
 UI consistency across different pages required extra coordination between team members.
 Some implementation challenges were encountered while integrating map rendering with building highlighting, which required additional debugging and refinement.
 
+### US-1.1 View different campus maps (SGW and Loyola)
+As a user, I want to switch between SGW and Loyola campus maps, so that I can view the correct campus layout.
+
+What’s been done:
+- Set a pin located at both campus locations 
+- Created a toggle in the side bar menu allowing fast recentering to either campus
+
+*insert screenshots*
+
+Framework and libraries
+https://github.com/react-native-maps/react-native-maps/blob/master/docs/marker.md
+
+Product owner addition:
+The pin is only used by us to set the location, make it invisible to the user
+
+### US-1.2 Distinguish SGW and Loyola campus buildings from city buildings
+As a user, I want to visually distinguish Concordia buildings from city buildings, so that I can easily identify campus locations.
+
+What’s been done:
+- Visual map highlight for buildings of concordia campus in burgundy red
+- Popup with information on building
+
+![image0](https://github.com/user-attachments/assets/27850101-2715-46a5-86d8-392c16a9a917)
+
+Framework and libraries
+https://github.com/react-native-maps/react-native-maps/blob/master/docs/polygon.md
+
+### US-1.3 Enable current location on map
+As a user, I want to see my live location on the campus map, so that I know where I am relative to nearby buildings.
+
+What’s been done:
+- The side bar menu has a location icon
+- The location icon, after clicking, will prompt the user for location access permission (if not previously agreed), and once permission is given, the map will have a blue marker at the user’s location.
+
+Framework and libraries
+https://github.com/react-native-maps/react-native-maps/blob/master/docs/polygon.md
+
+Product owner addition:
+- If user's current location is in a building, the building's highlight changes color
+
+### US-1.4 Detailed building information
+As a user, I want to access detailed information about a building, so that I can obtain relevant details about it.
+
+What’s been done:
+- Clickable pins with popups over every building, the pop up provides information overview (only works on IOS) 
+- Pop up link allows user to go to the official Concordia site for more information on the building
+
+*insert screenshots of android emulator & ios
+
+Framework and libraries
+https://github.com/GoktuqCan/react-native-maps-touchables
+
+Fixes to do:
+- Make the pop up work in Android
+
 ### Testing
 Jest : https://docs.expo.dev/develop/unit-testing/
 - frontend - where2go folder contains test
