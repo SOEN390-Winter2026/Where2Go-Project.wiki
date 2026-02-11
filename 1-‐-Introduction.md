@@ -19,4 +19,62 @@ This project aims to solve a real problem. There's no single navigation tool tha
 4. Individuals with disabilities:  This app will provide specialized indoor routing and help these individuals move easily across the campus, making it more accessible and inclusive. 
 
 # Professional ethics and accountability
+## 1. Data Privacy and User Consent
 
+We are committed to respecting user privacy throughout the development of the Where2Go application. Our approach includes.
+
+## 2. Transparency and Honesty
+
+We maintain transparency with all stakeholders by:
+
+- Accurately representing app capabilities and limitations
+- Documenting known issues and bugs
+- Providing honest communication about project status
+- Maintaining clear and accessible documentation
+
+## 3. Accessibility and Inclusivity
+
+The application aims to be accessible to all users by:
+
+- Ensuring cross-platform compatibility
+- Supporting diverse user needs
+- Avoiding discriminatory practices in design and implementation
+
+## 4. Security Best Practices
+
+We prioritize security through:
+
+- Following secure coding standards
+- Regular code reviews
+- Dependency vulnerability monitoring
+
+## 5. Intellectual Property Rights
+
+We respect intellectual property by:
+
+- Properly attributing third-party libraries and APIs
+- Complying with all licensing agreements
+- Maintaining clear documentation of dependencies
+- Ensuring original work in code and documentation
+
+## 6. Team Accountability
+
+Our team maintains accountability through:
+
+- Code review processes for quality assurance
+- Clear role definitions and responsibilities
+- Collaborative decision-making
+- Regular team communication and retrospectives
+
+## 7. Professional Conduct
+
+We adhere to professional standards by:
+
+- Following software engineering codes of ethics (IEEE-CS)
+- Maintaining respectful collaboration
+- Committing to continuous learning and improvement
+- Taking responsibility for mistakes and learning from them
+
+## Commitment
+
+The Where2Go project team is committed to upholding these ethical standards throughout the development lifecycle. All team members are expected to integrate these principles into their work.
