@@ -84,9 +84,6 @@ What’s been done:
 - The side bar menu has a location icon
 - The location icon, after clicking, will prompt the user for location access permission (if not previously agreed), and once permission is given, the map will have a blue marker at the user’s location.
 
-Framework and libraries
-https://github.com/react-native-maps/react-native-maps/blob/master/docs/polygon.md
-
 Product owner addition:
 - If user's current location is in a building, the building's highlight changes color
 
@@ -102,29 +99,6 @@ https://github.com/GoktuqCan/react-native-maps-touchables
 
 Fixes to do:
 - Make the pop up work in Android
-
-** Testing**
-Jest : https://docs.expo.dev/develop/unit-testing/
-- frontend - where2go folder contains test
-- In vscode terminal, run
-- `cd frontend/where2go `
-- `npm install supertest --save-dev`
-- `npm test`
-- The terminal should tell you if the tests passed or not
-Current unit test coverage includes:
-
-**Maestro**
-- workflows - maestro contains test
-- In GIT BASH terminal, cd to Where2Go project
-- `curl -fsSL "https://get.maestro.mobile.dev/" | bash`
-- Follow the instructions on the terminal to install maestro. Make sure 
-- `maestro`
-- Can run/is a valid command. Sometimes you need to make a new terminal
-- Start the app on emulator
-- `cd workflows/maestro`
-- `maestro test example.yml`
-example.yml is as named, an example of how to write the maestro files for end to end testing.
-Current end to end test coverage includes:
 
 ### Sprint 2 Retro (Jan 26- Feb 8)
 
@@ -150,9 +124,6 @@ Do more of:
  
 Do less of:
 - Managing time badly. This course is important to all of us and we have discussed to have an improved time management until the end of the semester for at least this class. We want to achieve the highest grade possible, and this will mean that we will need to organize ourselves better, starting with the time management.
-
-
-
 
 
 # Sprint 3 Summary
