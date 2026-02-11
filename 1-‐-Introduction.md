@@ -17,3 +17,6 @@ This project aims to solve a real problem. There's no single navigation tool tha
 2. Staff Members and Teachers: This app will allow these members to locate their lecture hall, specific office and meeting rooms and different departments. 
 3. Visitors: This app will allow these members to explore the campus building and their offices/facilities they wish to visit. 
 4. Individuals with disabilities:  This app will provide specialized indoor routing and help these individuals move easily across the campus, making it more accessible and inclusive. 
+
+# Professional ethics and accountability
+
