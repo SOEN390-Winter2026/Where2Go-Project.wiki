@@ -47,3 +47,11 @@ In general, for our project, we have opted to ensure the usage of high contrast 
 ##  View detailed building information
 
 <img width="657" height="639" alt="US-1 5 View detailed building information(1)" src="https://github.com/user-attachments/assets/abd80bac-5141-462c-81ab-72f2568b550c" />
+
+# Additional UI mockup ideas
+
+<img width="657" height="639" alt="Loading" src="https://github.com/user-attachments/assets/7b9d7bc2-1064-42f8-85fe-c4bfc791e295" />
+
+<img width="657" height="639" alt="InitialQuestionnaire" src="https://github.com/user-attachments/assets/9109709c-3bf6-4328-8a62-60a519d0c1fb" />
+
+### Sprint Retrospective
