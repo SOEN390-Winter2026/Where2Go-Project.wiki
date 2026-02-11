@@ -13,6 +13,8 @@ The following image shows a simplified diagram of our architecture.
 
 <img width="900" height="363" alt="Microservices Diagram" src="https://github.com/user-attachments/assets/319f88e1-e6af-4af9-84fd-e28e8f22ac72" />
 
+Additional info can be found at the bottom of the page.
+
 ---
 
 We have chosen a hybrid architectural style, mixing both layered and modular to develop the Campus Guide application. There are a few reasons why we decided to settle on this style, one of which is the separation of concerns. By isolating the software into layers, testing will become much easier along with developing since any errors will be encased within the layer, and thus won’t affect other work. Furthermore, since we’ll be working with one codebase, it will be better to organize our code with the following layers:
@@ -86,4 +88,28 @@ For outdoor directions, we selected the **Google Maps API** due to its high accu
 
 Since most students already manage their schedules using Google Calendar , the data retrieved is more likely to be accurate and up to date, which reduces the risk of relying on outdated or incorrect information. In addition, because many students are already familiar with Google Calendar, this choice allows for a smoother transition and a more reliable user experience. 
 Choosing Google Calendar API also reduces our dependency on Concordia’s Open Data API, whose data structure and update frequency are less familiar to us and could introduce uncertainty in data quality. Finally, the Google Calendar API offers more comprehensive documentation, making it easier to implement  compared to Concordia’s Open Data API.
+
+## NEW ARCHITECTURE
+
+### General Description
+
+After discussing the need for an architectural change, the team concluded that a **Microservices Architecture** is better suited for our project. Microservices consist of a collection of small, independent services that together form a large-scale application. Each service is responsible for a specific functionality and can be developed, deployed, and maintained independently.
+By separating the application into independent services, changes or failures in one service do not directly impact others. This architecture promotes scalability, maintainability, and fault isolation. The primary goal of microservices is to clearly define and enforce the single responsibility of each service while enabling faster and safer development cycles.
+
+### Implementation
+
+In accordance with the **Single Responsibility Principle (SRP)**, each service must have one clear purpose. This principle applies not only to services but also to files, classes, and functions. Each file should focus on a single responsibility, making the system easier to understand, test, and maintain.
+
+This approach has already been applied in our project. For example, the left sidebar responsible for displaying map-related features is separated from the menu bar used for navigation between campuses and buildings. By organizing these features into distinct files and components, team members can work on their assigned tasks without disrupting others, resulting in faster development and fewer merge conflicts.
+
+The main changes in the application upon implementation of the architecture is the isolation of the Google Maps API and Google Calendar API in different files.  
+
+This principle should be consistently applied across both the backend and frontend.
+
+On the backend, files should be organized based on purpose. For instance, the map.js file is responsible for retrieving campus and building coordinates used to display markers on the map. In future sprints, a separate file such as googleCalendar.js will be introduced to handle calendar data and event retrieval. This separation ensures that each backend service remains focused and easy to extend.
+Similarly, the frontend should follow the same organizational structure. Since frontend components are often tightly integrated, careful separation is essential to avoid confusion and unintended side effects. Currently, the project already follows this practice by separating test files from source code and grouping functionalities into appropriate folders. This structure improves readability and makes the codebase easier to navigate.
+
+From a coding perspective, code within each file should also be well-organized and readable. Related logic should be written in consecutive blocks rather than scattered throughout the file. Proper commenting further clarifies the purpose of each section of code, making debugging and future modifications easier.
+
+Adopting a Microservices Architecture will significantly support our development throughout all sprints. It enables CI/CD integration, promotes agile development, and reduces the risk of failures spreading across features. By isolating responsibilities at both the service and code level, the team can build a more scalable, maintainable, and resilient application.
 
