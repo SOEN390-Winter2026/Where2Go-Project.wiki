@@ -48,6 +48,15 @@ In general, for our project, we have opted to ensure the usage of high contrast 
 
 <img width="657" height="639" alt="US-1 5 View detailed building information(1)" src="https://github.com/user-attachments/assets/abd80bac-5141-462c-81ab-72f2568b550c" />
 
+##  Manual building selection on the campus plan 
+<img width="657" height="639" alt="Frame 7" src="https://github.com/user-attachments/assets/648eb720-5726-4fe2-8498-af1f16596023" />
+
+## Viewing standard transport and Suttle bus
+<img width="657" height="639" alt="Frame 8" src="https://github.com/user-attachments/assets/be34632b-6b48-428b-9d86-cb56a09b2093" />
+
+## Displaying chosen route on map 
+<img width="657" height="639" alt="Frame 9" src="https://github.com/user-attachments/assets/848bde40-6cb0-47fb-9747-29344c6844a2" />
+
 # Additional UI mockup ideas
 
 <img width="657" height="639" alt="Loading" src="https://github.com/user-attachments/assets/7b9d7bc2-1064-42f8-85fe-c4bfc791e295" />
