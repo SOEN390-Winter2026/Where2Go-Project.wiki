@@ -1,6 +1,282 @@
-* Feature Choice 
+# Feature Choice 
 These are the reasons accompanied by the research regarding why we have chosen the usage of Google Calendar over the usage of Concordia’s Open Data API.
 1. Higher accuracy: Since most students maintain their own Google Calendar, it's more likely to be more accurate and reduces the risk or outdated/incorrect data
 2. Easier transition/more reliable : Lots of students already use Google calendar, so this will make for an easier setup
 3. Less dependency on Concordia Open Data API: We are unfamiliar with the institutional data and its quality which could affect UX
 4. Better Documentation for Google Calendar API
+
+# **BACKLOG** 
+## **EPIC 1 - Feature #1: Explore the campus map**
+As a Concordia student, I want to view both SGW and Loyola campus maps, so that I can distinguish and navigate between the campus buildings using my live location.
+[Epic on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/1)
+
+**User Stories**:
+### 1. **User Story 1.1: View different campus maps (Loyola and SGW)**
+As a user, I want to switch between SGW and Loyola campus maps, so that I can view the correct campus layout.
+
+**Acceptance test:**
+- Given I am viewing the map interface
+- When I toggle between SGW and Loyola using the campus switch button
+- Then the system should display only the selected campus map
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/8)
+
+### 2. **User Story 1.2: Distinguish SGW and Loyola campus building from local/city buildings**
+As a user, I want to visually distinguish Concordia buildings from city buildings, so that I can easily identify campus locations.
+
+**Acceptance test:**
+- Given the map displays both Concordia and city buildings
+- When I view or select a Concordia building (color coded by highlighted edges and labels on the buildings)
+- Then the system will allow you to view the name and department of that building found alongside the city building
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/9)
+
+### 3. **User Story 1.3: Enable current location on the map**
+As a user, I want to see my live location on the campus map, so that I know where I am relative to nearby buildings.
+
+**Acceptance test:**
+- Given location permissions are enabled
+- When I activate live location
+- Then the system should display my current location and nearby buildings on the map
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/10)
+
+### 4. **User Story 1.4: View detailed building information**
+As a user, I want to access detailed information about a building, so that I can obtain relevant details about it.
+
+**Acceptance test:**
+- Given campus buildings are displayed on the map
+- When I select a building
+- Then the system should redirect me to the building information page
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/11)
+
+## **EPIC 2 - Feature #2: Outdoor Directions**
+As a Concordia student, I want to get outdoor directions between Concordia buildings, so that I can navigate between campuses using my preferred transportation method.
+[Epic on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/2)
+
+**User Stories**:	
+### 1. **User Story 2.1: Manual building selection on the campus plan**
+As a User, I want to select my starting location and destination by typing a name or tapping a building in SGW or Loyola campus, so that the system can calculate valid routes between them.
+		
+**Acceptance test:**
+- Given I am viewing the map interface
+- When I select “Starting Location” and “Destination”, and type in the name of the      building or tap the building on the map
+- Then the system should use these coordinates to find all the possible routes
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/6)
+
+### 2. **User Story 2.2: Using current location as starting point**
+As a User, I want to use my device’s live location as the starting point for navigation, so that I don’t have to manually type in where I am as a starting location.
+
+**Acceptance test:**
+- Given I am currently on campus with location service enabled
+- When I choose to use my current location as a starting point and set my destination
+- Then the system should use the coordinates of my current location as a starting point for the routes
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/12)
+
+### 3. **User Story 2.3: Viewing standard transport and Shuttle bus**
+As a User, I want to see travel options including Concordia’s shuttle bus and all the other options Google Maps offers, so that I can choose the fastest and most convenient way to go to my destination.
+	
+**Acceptance test:**
+- Given I selected a start and destination building
+- When I request direction to my destination
+- Then the system should display the real-time possible ways to get to my destination using Google Directions service and Concordia Shuttle
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/13)
+
+### 4. **User Story 2.4: Displaying chosen route on map**
+As a User, I want the system to highlight my selected route on the map overlay, so that I can visually follow the way to my destination.
+
+**Acceptance Test:**
+- Given the possible routes are displayed
+- When a user selects one route
+- Then the system should update the map overlay and show the chosen route to the destination
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/14)
+
+### 5. **User Story 2.5: Handling unavailable routes**
+As a User, I want the system to notify me when a route cannot be calculated, so that I am not left confused by a blank route list when navigation is impossible.
+		
+**Acceptance Test:**
+- Given I have selected a start and destination building
+- When there are no available or valid routes generated
+- Then the system should display a clear error message
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/15)
+
+## **EPIC 3 - Feature #3: Generate Directions to my next class**
+As a Concordia student, I want to access my Google Calendar and retrieve information for my courses, so that the application can generate directions to my next class.
+[Epic on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/3)
+
+**User Stories**:
+### 1. **User Story 3.1: Generate Directions to my next class**
+As a user, I want to link my Google Calendar to the app, so that the system can access my events.
+
+**Acceptance Test:**
+- Given I am a user of the navigation app
+- When I choose to link my Google Calendar account
+- Then the system should connect to google calendar and retrieve the events
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/16)
+
+### 2. **User Story 3.2: View upcoming events from multiple calendars**
+As a user, I want to be able to access multiple calendars so that I can access all the events on each calendar.
+
+**Acceptance Test:**
+- Given my Google calendar is linked
+- When I access “upcoming events” feature
+- Then the system should display all relevant events from the selected calendar
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/17)
+
+### 3. **User Story 3.3: Identify the location of my upcoming event**
+As a user, I want to have my next event’s location in Concordia registered in the system so that I know where to go.
+
+**Acceptance Test:**
+- Given my Google Calendar is linked and an upcoming class exists
+- When the system retrieves the next scheduled event
+- Then the system should extract and identify the event’s location if it is within Concordia campuses
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/18)
+
+### 4. **User Story 3.4: Save the calendars from Google Calendar**
+As a user, I want to save my calendars so that I don’t have to link again for my next session.
+
+**Acceptance Test:**
+- Given my Google Calendar is linked and multiple calendars exist
+- When the system retrieves the desired calendars 
+- Then the user has an option to save the calendars in order to facilitate the navigation
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/19)
+
+### 5. **User Story 3.5: Generate the directions to my next event**
+As a user, I want to get the directions to the location of my next event so that I can reach it without getting lost.
+
+**Acceptance Test:**
+- Given I have an upcoming event within Concordia Campuses
+- When I select “Generate directions”
+- Then the system will generate a mix of outdoors and indoors navigation guidelines to my destination
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/20)
+
+## **EPIC 5 - Feature # 5: Indoor Directions**
+As a User, I want to be able to get directions between buildings on the same campus, so that I can navigate between rooms of the same building or rooms between different buildings.
+[Epic on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/4)
+
+**User Stories**:
+### 1. **User Story 5.1: Locate rooms from both campuses (Loyola and SGW)**
+As a User, I want to find a specific room from either Concordia campus so that I can select those locations as departure or destination points.
+
+**Acceptance Test:**
+- Given the navigation app supports both Loyola and SGW indoor campus maps
+- When I either (1) use the search bar or (2) press on a specific classroom at indicated floor
+- Then the system will display an option to select the room as a start or destination point
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/21)
+
+### 2. **User Story 5.2: Generate the shortest path directions**
+As a User, I want to view the quickest access to my destination point so that I can get to it in the shortest amount of time possible.
+
+**Acceptance Test:**
+- Given I have selected a start point and destination point
+- When I select “Generate directions”
+- Then the system will generate indoors, and outdoors if necessary, navigation guidelines to my destination
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/22)
+
+### 3. **User Story 5.3: Display specialized directions for students with disabilities**
+As an Individual with a disability, I want to view the most accessible path to my destination point so that I can get the necessary support or accommodation for my journey.
+
+**Acceptance Test:**
+- Given I am a student that requires additional support or accommodations to get to my destination
+- When I activate a toggle
+- Then all future directions will be generated with the necessary support or accommodations in mind
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/23)
+
+### 4. **User Story 5.4: Highlight indoor points of interest**
+As a user, I want to see highlighted indoor points of interest, such as washrooms, water fountains, stairs and elevators, so that I can easily locate facilities while navigating.
+
+**Acceptance Test:**
+- Given I am viewing the indoor map of a building
+- When the map is displayed
+- Then the system will highlight facilities such as washrooms, water fountains, stairs and elevators within the building
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/24)
+
+### 5. **User Story 5.5: Display directions between rooms in different floors**
+As a user, I want to view directions between rooms in different floors, so that I can easily navigate multi-floor buildings.
+
+**Acceptance Test:**
+- Given I have selected a starting room and a destination room on another floor
+- When I select “Generate directions”
+- Then the system will generate indoor navigation instructions, including stairs or elevators, to reach the desired destination
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/25)
+
+### 6. **User Story 5.6: Display indoor directions between buildings on the same campus**
+As a user , I want to view indoor directions from one building to another within the same campus so that I can easily navigate from one building to another.
+
+**Acceptance Test:**
+- Given I have selected a starting building and a destination building within the same campus
+- When I select “Generate Directions”
+- Then the system will display indoor directions, and will include outdoor directions only if necessary, to reach the desired destination
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/26)
+
+## **EPIC 6 - Feature #6: Outdoor Points of Interest**
+As a user, I want to view nearby outdoor points of interest around my current campus, so that I can easily discover places such as restaurants or coffee shops close to me.
+[Epic on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/5)
+
+**User Stories**:
+### 1. **User Story 6.1: View Outdoor POIs on Campus Switch**
+As a user, I want outdoor points of interest to update when I switch campuses, so that I only see POIs relevant to the selected campus.
+
+**Acceptance Test:**
+- Given the system displays outdoor POIs and the app supports both SGW and Loyola campuses
+- When I switch between the SGW and Loyola campus maps
+- Then the outdoor Points of Interest (POIs) displayed on the map will update to show POIs near the selected campus
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/27)
+
+### 2. **User Story 6.2: Distinguish POIs from Campus Buildings**
+As a user, I want outdoor POIs to be visually distinct from campus buildings, so that I can easily tell them apart on the map.
+
+**Acceptance Test:**
+- Given the map displays both outdoor POIs and campus buildings
+- When I view the map overlay
+- Then the outdoor POIs are visually distinguishable from the campus buildings
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/28)
+
+### 3. **User Story 6.3: Search POIs by Distance Range**
+As a user, I want to filter outdoor POIs by distance, so that I can find locations close to my current position or a selected building.
+
+**Acceptance Test:**
+- Given the distance to POIs is calculated from my current location or a selected building
+- When I specify a distance range for the search (e.g., nearest, within X meters)
+- Then the system displays only the POIs located within the selected distance range
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/29)
+
+### 4. **User Story 6.4: View POI Details**
+As a user, I want to view basic information about a POI, so that I can decide whether to visit it.
+
+**Acceptance Test:**
+- Given the system displays outdoor POIs on the map
+- When I click on a Point of Interest (POI)
+- Then a pop-up or info panel opens, displaying at least the name and location of the POI, and I can close the pop-up easily
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/30)
+
+### 5. **User Story 6.5: Get Directions to a Selected POI**
+As a user, I want to get directions to a POI, so that I can navigate to it easily.
+
+**Acceptance Test:**
+- Given my starting point for directions defaults to my current location
+- When I select a Point of Interest (POI) as my destination
+- Then the system displays the directions to the POI on the map
+
+[Story on Github](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/31)
