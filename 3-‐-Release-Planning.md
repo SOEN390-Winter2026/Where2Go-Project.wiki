@@ -37,6 +37,7 @@ Do less of:
 
 # Sprint 2 Summary
 
+Sprint 2 consists of implementing the features of the first core requirement, which is [Explore the campus map](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/1). Some documentation has been refactored and edited in order to properly align with our work and the project theme. All of it will be explained in this section below.
 
 ### Challenges & Adjustments 
 
