@@ -87,32 +87,3 @@ For outdoor directions, we selected the **Google Maps API** due to its high accu
 Since most students already manage their schedules using Google Calendar , the data retrieved is more likely to be accurate and up to date, which reduces the risk of relying on outdated or incorrect information. In addition, because many students are already familiar with Google Calendar, this choice allows for a smoother transition and a more reliable user experience. 
 Choosing Google Calendar API also reduces our dependency on Concordia’s Open Data API, whose data structure and update frequency are less familiar to us and could introduce uncertainty in data quality. Finally, the Google Calendar API offers more comprehensive documentation, making it easier to implement  compared to Concordia’s Open Data API.
 
-
-# **USER INTERFACE DESIGN**
-
-## Personas
-
-<img width="818" height="460" alt="Student Persona" src="https://github.com/user-attachments/assets/aebd6baf-f0d5-4718-a4ab-ad828f802864" />
-
-<img width="818" height="460" alt="Visitor Persona" src="https://github.com/user-attachments/assets/73529258-4d1f-4eab-a9d8-2860fe0a8895" />
-
-<img width="818" height="460" alt="Staff Persona" src="https://github.com/user-attachments/assets/0190c857-958d-488f-a45b-74c434b385b9" />
-
-
-<img width="818" height="460" alt="Professor Persona" src="https://github.com/user-attachments/assets/5dfe5320-fbe0-4391-9b22-bdd52e1942df" />
-
-<img width="818" height="460" alt="Individual with Disabilities Persona" src="https://github.com/user-attachments/assets/f54b1dde-f3da-4a24-90a2-82995a53a056" />
-
-<img width="818" height="460" alt="Individual with Disabilities Persona" src="https://github.com/user-attachments/assets/a76e8c1c-916e-4e2f-bf7e-067d7e38679e" />
-
-
-## Equity & Accessibility
-After researching user needs, we found a few features that would help make our website more accessible for users. They are either audio oriented or visuals oriented, and a few miscellaneous ones.
-
-Visual wise, it’s good practice to have bigger text and button sizes for visibility and clickability. Another one is to have high contrast between the text and the background to increase readability, and to use color combinations that won’t disadvantage colorblindness or similar disabilities. Spacing is also important in order to not crowd the screen. Lastly, there should be some warning or reducing animations, flashing and anything that can cause motion sensitivity.
-
-Audio wise, videos and audio short should have transcript text and adjustable playback speed for more people to be able to access the content. Images and buttons should have descriptions, or “alternate text”, to support screen readers. A more ambitious feature that we likely can’t add would be real time guidance (like map apps reading out “turn left in 50m”), it would have to be adapted to indoors directions, but would be amazing to have. Another one would be to support voice commands, however that one might also be out of the team budget and time (especially if AI is required).
-
-Other miscellaneous features that should be considered are multiple language options for the website to reduce language barriers. Another thing people often struggle with are captchas, and to help the users, they should give feedback or have other verification alternatives to allow access.
-
-In general, for our project, we have opted to ensure the usage of high contrast between text and background color in our UI. It will make the application more accessible for those who struggle with seeing colors, and along with large icons and buttons, it will ensure that even the visually impaired can use our service.
