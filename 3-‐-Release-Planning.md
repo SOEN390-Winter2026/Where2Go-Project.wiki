@@ -106,6 +106,10 @@ https://github.com/GoktuqCan/react-native-maps-touchables
 Fixes to do:
 - Make the pop up work in Android
 
+## Burndown
+
+<img width="691" height="365" alt="image" src="https://github.com/user-attachments/assets/aef759a0-1aef-41c2-b870-5b16d8302e97" />
+
 ### Sprint 2 Retro (Jan 26- Feb 8)
 
 Sprint 2 was about implementation the first feature, which was about [adding an outdoor map and highlighting buildings](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/1). This was the first sprint in which we added code, and it was quite a bumpy ride so there are a lot of things that were discussed during the meeting.
