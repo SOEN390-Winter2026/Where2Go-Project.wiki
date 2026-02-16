@@ -93,7 +93,7 @@ Do less of:
 
 # Sprint 3 Summary
 
-Goal: Implement the entirety of feature 2 which is about _Outdoor Directions_.
+Goal: Implement the entirety of feature 2 which is about _Outdoor Directions_. We also want to implement most of the Outdoors POIs into our project, along with finishing all required tests and missing documentations from previous sprints.
 
 | Story ID | Title | Status | Estimate | Link |
 | :---    | :---: |  :---: | :---:  |  ---: |
@@ -105,4 +105,24 @@ Goal: Implement the entirety of feature 2 which is about _Outdoor Directions_.
 | US-2.5  |  Handling unavailable routes. |   Ongoing | | [US-2.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/15) |
 | US-6.1  |  Search POIs by Distance Range |   Ongoing | | [US-6.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/29) |
 | US-6.2  |  Get Directions to a Selected POI. |   Ongoing | | [US-6.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/31) |
+
+## Burndown
+
+### Sprint 3 Retro (Feb 8 - Feb 22)
+
+
+Keep doing:
+
+
+Start doing:
+
+
+Stop doing:
+
+
+Do more of:
+
+ 
+Do less of:
+
 
