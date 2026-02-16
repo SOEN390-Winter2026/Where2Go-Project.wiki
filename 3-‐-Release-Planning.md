@@ -52,59 +52,14 @@ Testing and test coverage were particularly time-consuming and required signific
 UI consistency across different pages required extra coordination between team members.
 Some implementation challenges were encountered while integrating map rendering with building highlighting, which required additional debugging and refinement.
 
-**US-1.1 View different campus maps (SGW and Loyola).**
-As a user, I want to switch between SGW and Loyola campus maps, so that I can view the correct campus layout.
-
-What’s been done:
-- Set a pin located at both campus locations 
-- Created a toggle in the side bar menu allowing fast recentering to either campus
-
-![Maps with centering pins](https://github.com/user-attachments/assets/289ef646-a83a-4d6b-ab38-4e11ccd4cdff)
-
-Framework and libraries
-https://github.com/react-native-maps/react-native-maps/blob/master/docs/marker.md
-
-Product owner addition:
-The pin is only used by us to set the location, make it invisible to the user
-
-**US-1.2 Distinguish SGW and Loyola campus buildings from city buildings.**
-As a user, I want to visually distinguish Concordia buildings from city buildings, so that I can easily identify campus locations.
-
-What’s been done:
-- Visual map highlight for buildings of concordia campus in burgundy red
-- Popup with information on building
-
-![pin with popups](https://github.com/user-attachments/assets/27850101-2715-46a5-86d8-392c16a9a917)
-
-Framework and libraries
-https://github.com/react-native-maps/react-native-maps/blob/master/docs/polygon.md
-
-**US-1.3 Enable current location on map.**
-As a user, I want to see my live location on the campus map, so that I know where I am relative to nearby buildings.
-
-What’s been done:
-- The side bar menu has a location icon
-- The location icon, after clicking, will prompt the user for location access permission (if not previously agreed), and once permission is given, the map will have a blue marker at the user’s location.
-
-![user location function](https://github.com/user-attachments/assets/aee38067-7335-4615-ba4f-762c0109a3f7)
-
-Product owner addition:
-- If user's current location is in a building, the building's highlight changes color
-
-**US-1.4 Detailed building information.**
-As a user, I want to access detailed information about a building, so that I can obtain relevant details about it.
-
-What’s been done:
-- Clickable pins with popups over every building, the pop up provides information overview (only works on IOS) 
-- Pop up link allows user to go to the official Concordia site for more information on the building
-
-![three pop ups of building info](https://github.com/user-attachments/assets/b7abec9d-9e77-4a54-8297-a4f88702de68)
-
-Framework and libraries
-https://github.com/GoktuqCan/react-native-maps-touchables
-
-Fixes to do:
-- Make the pop up work in Android
+| Story ID | Title | Status | Link |
+| :---     |    :---: |  :---: | ---: |
+| US-1.1  |  View Different Campus Maps (SGW & Loyola) |   Done* | [US-1.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/8) |
+| US-1.2  |  US-1.2 Distinguish SGW and Loyola campus buildings from city buildings. |   Done | [US-1.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/9) |
+| US-1.3  |  Enable current location on map. |   Done* | [US-1.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/10) |
+| US-1.4  |  Detailed building information. |   Pushed to Sprint 3 | [US-1.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/11) |
+*Although the features were completed, the tests were delayed and finished with a 1-2 days delay. The pipeline only started officially running at the end of the sprint.
+**Total estimate: 80 points
 
 ## Burndown
 
@@ -137,3 +92,15 @@ Do less of:
 
 
 # Sprint 3 Summary
+
+Goal: Implement the entirety of feature 2 which is about _Outdoor Directions_.
+
+| Story ID | Title | Status | Estimate | Link |
+| :---    | :---: |  :---: | :---:  |  ---: |
+| US-1.4  |  Detailed building information. |   Ongoing | [US-1.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/11) |
+| US-2.1  |  Manual building selection on the campus plan. |   Ongoing | [US-2.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/6) |
+| US-2.2  |  Using current location as starting point. |   Ongoing | [US-2.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/12) |
+| US-2.3  |  Viewing standard transport and Shuttle bus. |   Ongoing | [US-2.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/13) |
+| US-2.4  |  Displaying chosen route on map. |   Ongoing | [US-2.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/14) |
+| US-2.5  |  Handling unavailable routes. |   Ongoing | [US-2.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/15) |
+
