@@ -37,7 +37,7 @@ Features that depended on real GPS, device permissions or Google Maps rendering 
 ## 6.5.1 Metrics
 To evaluate the usability of our campus navigation app, we will use the following metrics:
 
-*  ###  **Completion rate**
+###  **Completion rate**
 Completion rate measures the percentage of users who successfully complete a task.
 The rate can be calculated by using the following formula:
 > Completion rate = (Number of successful users / Total number of users) x 100
@@ -46,7 +46,7 @@ We want the completion rate to be as high as possible
 Example:
 "How many users successfully found a building?"
 
-* ### **Number of errors**
+### **Number of errors**
 These errors are different from bugs or technical errors. This metric refers to the number of errors a user makes while performing the given tasks. 
 These errors we can be categorize into two types: 
 1. Slips - small errors that happen by accident, such as typing the wrong letter or pressing the wrong button.
@@ -55,11 +55,11 @@ The number of errors can be calculated by counting all mistakes a user makes whi
 Example:
 "Pressing the wrong button or failing to find the campus toggle"
 
-* ###  **Duration metric**
+###  **Duration metric**
 Measures how long it takes a user to complete a task. A shorter task time indicates a more efficient design. Duration metric can be calculated by using the following formula:
 > Task time = End time - Start time
 
-* ###  **Satisfaction metric**
+###  **Satisfaction metric**
 This metric measures how satisfied users are with their overall experience while using the product. It is usually collected using short survey. A commonly used method is the System Usability Scale (SUS), where users answer 10 simple questions and rate them from 1 to 5 point scale. 
 
 
