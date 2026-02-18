@@ -1,5 +1,19 @@
 # Unit Testing
 
+We use Jest to conduct unit testing for the Expo/React Native frontend of our campus navigation app. The unit tests are located in the frontend/where2go folder and can be executed in the VS Code terminal. To run the tests, navigate to the frontend directory, install the required dev dependency, and run the test command:
+* cd frontend/where2go
+* npm install supertest --save-dev
+* npm test
+The terminal will display whether the tests passed or failed. 
+For our campus navigation app, the relevant units to test are small, independent parts of the application that contain core logic and UI components. These includes:
+* Building data validation - making sure that each building has a name, address, code, latitude and longitude
+* Error Modals - testing error handling component, to make sure that error modals appear when something goes wrong   
+* Live location handling -  testing permission and location logic using unit tests with mocking. This is implemented using Jest and React Native Testing Library, where the expo-location module is mocked so that no real GPS or device permissions are required.
+etc.
+Features that depended on real GPS, device permissions or Google Maps rendering cannot be fully tested with unit tests. They are instead tested using end-to-end testing using Maestro.
+
+### Unit Test Results [Sprint 2]
+
 # Test Code Coverage
 
 # Acceptance Testing
