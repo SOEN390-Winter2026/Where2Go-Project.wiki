@@ -2,6 +2,8 @@
 
 We use Jest to conduct unit testing for the Expo/React Native frontend of our campus navigation app. The unit tests are located in the frontend/where2go folder and can be executed in the VS Code terminal. To run the tests, navigate to the frontend directory, install the required dev dependency, and run the test command:
 
+Jest : https://docs.expo.dev/develop/unit-testing/
+
 * cd frontend/where2go
 * npm install supertest --save-dev
 * npm test
