@@ -43,6 +43,7 @@ The rate can be calculated by using the following formula:
 > Completion rate = (Number of successful users / Total number of users) x 100
 
 We want the completion rate to be as high as possible
+
 Example:
 "How many users successfully found a building?"
 
@@ -52,6 +53,7 @@ These errors we can be categorize into two types:
 1. Slips - small errors that happen by accident, such as typing the wrong letter or pressing the wrong button.
 2. Mistakes - when users misunderstand how the app works, because the design is confusing
 The number of errors can be calculated by counting all mistakes a user makes while completing a task. A lower number of errors indicates better usability.
+
 Example:
 "Pressing the wrong button or failing to find the campus toggle"
 
