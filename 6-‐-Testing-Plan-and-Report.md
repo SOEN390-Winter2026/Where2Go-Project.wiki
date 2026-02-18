@@ -23,7 +23,7 @@ Features that depended on real GPS, device permissions or Google Maps rendering 
 
 ### Test Code Coverage Results [Sprint 2]
 
-<img width="1254" height="506" alt="Code Coverage" src="https://github.com/user-attachments/assets/e35bbe1d-8be7-4bf7-95df-ed4dd9761ada" />
+<img width="1280" height="695" alt="Code Coverage" src="https://github.com/user-attachments/assets/e35bbe1d-8be7-4bf7-95df-ed4dd9761ada" />
 
 # Acceptance Testing
 
