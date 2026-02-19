@@ -21,9 +21,6 @@ Features that depended on real GPS, device permissions or Google Maps rendering 
 
 ### Unit Test Results [Sprint #]
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/a869f32b-d368-4bc1-8e6f-f5dc69cf181c" width="900" alt="Unit test"/>
-</p>
 
 
 # Test Code Coverage
