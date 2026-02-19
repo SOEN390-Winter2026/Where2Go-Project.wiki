@@ -97,9 +97,9 @@ Goal: Implement the entirety of feature 2 which is about _Outdoor Directions_. W
 
 | Story ID | Title | Status | Estimate | Link |
 | :---    | :---: |  :---: | :---:  |  ---: |
-| US-1.4  |  Detailed building information. |   Ongoing | | [US-1.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/11) |
+| US-1.4  |  Detailed building information. |   Done | | [US-1.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/11) |
 | US-2.1  |  Manual building selection on the campus plan. |   Ongoing |  | [US-2.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/6) |
-| US-2.2  |  Using current location as starting point. |   Ongoing | |  [US-2.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/12) |
+| US-2.2  |  Using current location as starting point. |   Done | |  [US-2.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/12) |
 | US-2.3  |  Viewing standard transport and Shuttle bus. |   Ongoing | | [US-2.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/13) |
 | US-2.4  |  Displaying chosen route on map. |   Ongoing | | [US-2.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/14) |
 | US-2.5  |  Handling unavailable routes. |   Ongoing | | [US-2.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/15) |
