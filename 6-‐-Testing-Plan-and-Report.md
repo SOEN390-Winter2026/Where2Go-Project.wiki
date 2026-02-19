@@ -20,9 +20,8 @@ etc.
 Features that depended on real GPS, device permissions or Google Maps rendering cannot be fully tested with unit tests. They are instead tested using end-to-end testing using Maestro.
 
 ### Unit Test Results [Sprint #]
-
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/57033714-52db-49db-b565-d95a8d3eb227" width="900" alt="Unit test" />
+  <img src="https://github.com/user-attachments/assets/fc8dabcb-0685-4c12-90c8-b5fe2d8ce127" width="900" alt="Unit test" />
 </p>
 
 To access the complete report, click the file below:
