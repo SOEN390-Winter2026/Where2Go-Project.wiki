@@ -37,6 +37,8 @@ To access the complete report, click the file below:
   <img src="https://github.com/user-attachments/assets/e35bbe1d-8be7-4bf7-95df-ed4dd9761ada" width="900" alt="Code Coverage"/>
 </p>
 
+This coverage report indicates the percentage of tests that are implemented to cover all features and functions. These tests have covered all parts of each page, which most of them are at 100%. The ones that are not, some tags are not fully functional and its feature is not yet implemented.
+
 # Acceptance Testing
 
 # System/End-2-End Tests
