@@ -25,6 +25,10 @@ Features that depended on real GPS, device permissions or Google Maps rendering 
   <img src="https://github.com/user-attachments/assets/57033714-52db-49db-b565-d95a8d3eb227" width="900" alt="Unit test" />
 </p>
 
+To access the complete report, click the file below:
+
+[Where2Go Test Report.pdf](https://github.com/user-attachments/files/25403224/Where2Go.Test.Report.pdf)
+
 
 # Test Code Coverage
 
