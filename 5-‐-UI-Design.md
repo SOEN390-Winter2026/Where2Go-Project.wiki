@@ -63,4 +63,3 @@ In general, for our project, we have opted to ensure the usage of high contrast 
 
 <img width="657" height="639" alt="InitialQuestionnaire" src="https://github.com/user-attachments/assets/9109709c-3bf6-4328-8a62-60a519d0c1fb" />
 
-### Sprint Retrospective
