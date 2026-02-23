@@ -75,10 +75,10 @@ Measures how long it takes a user to complete a task. A shorter task time indica
 This metric measures how satisfied users are with their overall experience while using the product. It is usually collected using short survey. A commonly used method is the System Usability Scale (SUS), where users answer 10 simple questions and rate them from 1 to 5 point scale. 
 
 ## 6.5.2 Tools/Methodology
-1. The team will conduct moderated remote usability testing sessions. Participants will be given predefined tasks to complete using the application while their interactions are observed and recorded. Testing sessions will be conducted via video conferencing tools (discord, teams, zoom, e.t.c).
+The team will conduct moderated remote usability testing sessions. Participants will be given predefined tasks to complete using the application while their interactions are observed and recorded. Testing sessions will be conducted via video conferencing tools (discord, teams, zoom, e.t.c).
 The application will be distributed using Expo Go in tunnel mode, allowing participants to access the application on their personal devices without requiring app store deployment.
 
-##6.5.3 User Group Characteristics
+## 6.5.3 User Group Characteristics
 Participants will primarily consist of Concordia University students, as they represent the main target audience of the Campus Guide application. The study will include 5–7 participants with a mix of technical and non-technical backgrounds to ensure diverse usability feedback.
 
 
