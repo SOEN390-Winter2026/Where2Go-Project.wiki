@@ -98,15 +98,17 @@ Goal: Implement the entirety of feature 2 which is about _Outdoor Directions_. W
 | Story ID | Title | Status | Estimate | Link |
 | :---    | :---: |  :---: | :---:  |  ---: |
 | US-1.4  |  Detailed building information. |   Done | | [US-1.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/11) |
-| US-2.1  |  Manual building selection on the campus plan. |   Ongoing |  | [US-2.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/6) |
+| US-2.1  |  Manual building selection on the campus plan. |   To be merged |  | [US-2.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/6) |
 | US-2.2  |  Using current location as starting point. |   Done | |  [US-2.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/12) |
-| US-2.3  |  Viewing standard transport and Shuttle bus. |   Ongoing | | [US-2.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/13) |
-| US-2.4  |  Displaying chosen route on map. |   Ongoing | | [US-2.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/14) |
-| US-2.5  |  Handling unavailable routes. |   Ongoing | | [US-2.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/15) |
-| US-6.1  |  Search POIs by Distance Range |   Ongoing | | [US-6.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/29) |
-| US-6.2  |  Get Directions to a Selected POI. |   Ongoing | | [US-6.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/31) |
+| US-2.3  |  Viewing standard transport and Shuttle bus. |   To be merged | | [US-2.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/13) |
+| US-2.4  |  Displaying chosen route on map. |   To be merged | | [US-2.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/14) |
+| US-2.5  |  Handling unavailable routes. |   Pushed to Sprint 4 | | [US-2.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/15) |
+| US-6.1  |  Search POIs by Distance Range |   To be merged | | [US-6.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/29) |
+| US-6.2  |  Get Directions to a Selected POI. |   Pushed to Sprint 4 | | [US-6.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/31) |
 
 ## Burndown
+
+<img width="691" height="365" alt="image" src="https://github.com/user-attachments/assets/9c0f4a2c-6669-4d48-8e12-5ad65741d636" />
 
 ### Sprint 3 Retro (Feb 8 - Feb 22)
 
@@ -125,4 +127,19 @@ Do more of:
  
 Do less of:
 
+
+# Sprint 4 Summary
+
+Goal: Have all resources ready for implementation of indoors mapping and directions along with the implementation of Google Calendars feature. We also wish to finish any non-finished work from Sprint 3.
+
+| Story ID | Title | Status | Estimate | Link |
+| :---    | :---: |  :---: | :---:  |  ---: |
+| US-2.5  |  Handling unavailable routes. |   Ongoing | | [US-2.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/15) |
+| US-6.2  |  Get Directions to a Selected POI. |   Ongoing | | [US-6.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/31) |
+| US-3.1  |  Generate Directions to my Next Class|   Not Started | | [US-3.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/16) |
+| US-3.2  |  View Upcoming Events From Multiple Calendars |   Not Started | | [US-3.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/17) |
+| US-3.3  |  Identify the location of my upcoming event |   Not Started | | [US-3.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/18) |
+| US-3.4  |  Save Calendars from Google Calendars |   Not Started | | [US-3.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/19) |
+| US-3.5  |  Generate the Directions to my Next Event |   Not Started | | [US-3.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/20) |
+| 151  |  Collect Floor Maps |   Not Started | | [Issue 151](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/151) |
 
