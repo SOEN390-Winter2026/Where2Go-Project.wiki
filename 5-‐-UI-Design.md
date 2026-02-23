@@ -57,6 +57,18 @@ In general, for our project, we have opted to ensure the usage of high contrast 
 ## Displaying chosen route on map 
 <img width="657" height="639" alt="Frame 9" src="https://github.com/user-attachments/assets/848bde40-6cb0-47fb-9747-29344c6844a2" />
 
+## Link Google Calendar account
+<img width="657" height="639" alt="Frame 19" src="https://github.com/user-attachments/assets/31696438-dbc1-43c6-8076-7653cb964531" />
+
+## View upcoming events from multiple calendars
+<img width="657" height="639" alt="Frame 21" src="https://github.com/user-attachments/assets/bbffe4d7-7845-4aa4-86a5-29329c257e99" />
+
+## Identify the location of my upcoming event
+<img width="657" height="639" alt="Frame 20" src="https://github.com/user-attachments/assets/12e7a09b-07c5-466c-b0ef-51eeb3e805e5" />
+
+## Generate the directions to my next event
+<img width="657" height="639" alt="Frame 23" src="https://github.com/user-attachments/assets/a6c4b3d8-111d-48b8-8b81-b481d9c8309d" />
+
 # Additional UI mockup ideas
 
 <img width="657" height="639" alt="Loading" src="https://github.com/user-attachments/assets/7b9d7bc2-1064-42f8-85fe-c4bfc791e295" />
