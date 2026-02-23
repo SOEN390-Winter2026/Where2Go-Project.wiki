@@ -60,6 +60,9 @@ In general, for our project, we have opted to ensure the usage of high contrast 
 ## View upcoming events from multiple calendars
 <img width="657" height="639" alt="Frame 21" src="https://github.com/user-attachments/assets/bbffe4d7-7845-4aa4-86a5-29329c257e99" />
 
+<img width="1313" height="1278" alt="Frame 24 (1)" src="https://github.com/user-attachments/assets/95afa0fe-5df3-4ef8-96cc-2a67046c5dc7" />
+
+
 ## Identify the location of my upcoming event
 <img width="657" height="639" alt="Frame 20" src="https://github.com/user-attachments/assets/12e7a09b-07c5-466c-b0ef-51eeb3e805e5" />
 
