@@ -31,9 +31,10 @@ The details of the architecture and the content of our code and database will be
 
 
 # **DOMAIN MODEL**
-<img width="1280" height="695" alt="DomainModelSoen390 drawio" src="https://github.com/user-attachments/assets/36788b75-b9cc-4efd-94e7-9036e8556ee9" />
+<img width="2522" height="1372" alt="Soen390DomainModel drawio (1)" src="https://github.com/user-attachments/assets/26dbbbcc-2def-4495-b107-f055d3f192a8" />
 
-[Google Drive Link](https://drive.google.com/file/d/1vW3uTCaMDllhrDIL9nWw2eHq4hCA0ff4/view?usp=sharing)
+
+[Soen390DomainModel.pdf](https://github.com/user-attachments/files/25476737/Soen390DomainModel.pdf)
 
 # **COMPONENT DIAGRAM**
 <img width="1280" height="695" alt="image" src="https://github.com/user-attachments/assets/f57c1d9c-aa99-40c6-867d-5ebdd9083c2a" />
