@@ -106,26 +106,50 @@ Goal: Implement the entirety of feature 2 which is about _Outdoor Directions_. W
 | US-6.1  |  Search POIs by Distance Range |   To be merged | | [US-6.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/29) |
 | US-6.2  |  Get Directions to a Selected POI. |   Pushed to Sprint 4 | | [US-6.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/31) |
 
+**Additional Tasks (Tracked on an Excel Sheet)**
+
+| Task | Responsible | Status | Description |
+|---|---|---|---|
+| Update Story Points | Yuna | Done | Assign story points to user stories to be implemented in Sprint 3 |
+| Track Pull Request Reviews | Adriana | Done | Track quality of PR reviews and ensure teammates give relevant comments |
+| Track Documentation | Oceane | Done | Ensure documentation is covered and assign teammates to documentation tasks fairly |
+| Investigate Potential Design Patterns | Khujista | To do | Decide which design patterns to implement for Sprint 4, including why and where |
+| Track Agile Planning | Jenna | Done | Ensure teammates stay on track, prioritize dependency-heavy stories, and close PRs quickly |
+| Plan Sprint 4 | Jammie | Done  | Break down Sprint 4 user stories into tasks, assign teammates, and plan sprint work |
+| Track UI Mockups | Aidana | Done  | Ensure UI mockups match current and upcoming sprint user stories; update or assign fixes if needed |
+| Investigate Usability Testing | Ibti & Ella | Done | For Sprint 4: determine how usability testing will be conducted and set up required tools/infrastructure |
+| Track System/UI Tests / Bug Reports | Steven | Done | Ensure manual system testing is performed, bug reports are documented on GitHub, and regressions are tracked before fixes |
+| Investigate Indoor Navigation Options | Samuel | To do | Decide mapping/navigation options for Sprint 4 or 5 |
+
+
+
 ## Burndown
 
 <img width="691" height="365" alt="image" src="https://github.com/user-attachments/assets/9c0f4a2c-6669-4d48-8e12-5ad65741d636" />
 
 ### Sprint 3 Retro (Feb 8 - Feb 22)
 
-
 Keep doing:
-
+- Co-work: We have been helping each other a lot, especially when people reached out to ask for help. This helps with the flow of work, keeping things on track.
+- Sharing screen when code reviews: This has been done quite a bit during the sprint. Essentially, we discussed some of the written code by sharing our screens. This is something that we should keep doing because it helps with discussions and learning, and it shouldn't be reserved only for code reviews on Sundays. Whenever someone needs feedback on their code, the best way to communicate is via discord and screen sharing.
 
 Start doing:
-
+- 2 day PR limit: The moment you create a PR, your responsibility would be to make sure it gets into main within 2 days. This is because some PRs have been sitting unattended for a while because their owners have not been maintaining or keeping track of the progress of their PR. This slows down workflow and is inconvenient. Thus, we have decided on setting a rule where PRs can only be open for 2 days. The PR owner must be responsible for the reviewer's comments and approvals.
+- When you miss a meeting, send an update to discord. We have three weekly meetings, and sometimes, things happen that prevent someone from attending one of them. However, because we also do standups in most of those meetings, we need to know everyone's progress, regardless of whether they attended the meeting or not. This is why individuals who miss a meeting should send an update to discord, informing the team about their tasks' status.
+- The moment your branch hits main, let everyone know. This has not been done, and it's a very mundane yet important thing to do. Once a PR goes through, the owner of the PR should go on the #updates channel on the team's discord server and ping @everyone to inform them about the new update to main.
+- Generate burndown before each meeting (3x week). This is to help the team keep track of how we are currently doing. Before each meeting, the team lead will generate the current burndown chart so the team can visualize how well or how bad we are doing. This is in hopes it will help team members start and finish their tasks earlier.
 
 Stop doing:
-
+- STOP WRITING NEW CODE NEAR END OF SPRINTS. 3 days before an important deadline such as end of sprint or end or release, no new code should be written. We want to reserve this area for refactoring, tests writing and wrapping up PRs. This was mentioned during the previous sprint's retrospective, but it wasn't respected. It has to be changed for the next sprint.
+- Last minute work. This has to be repeated since it was not respected. Some of the work has been initiated last minute, and it was hard to merge onto main because of the time constraint. **This should be avoided at all costs for the next sprints**.
 
 Do more of:
-
+- Comment on PRs. The comments on PRs have increased, but they are still not enough. We need to see more interactions on the pull requests. We also need to move every vocal conversation into a PR comment format to display what was being talked about.
+- SCRUM BOARD UPDATED MORE OFTEN. This affects the burndown chart and if a task is completed and in main, but not displayed on the SCRUM board, then it means that the burndown chart will be problematic. We have to have an accurate chart, and that is achieved by keeping the SCRUM board updated at all times.
+- Keep better track of sprint subtasks. Initially, we had assigned sub-tasks for sprint 3 (view subtask table). We want to make sure that those are being done, so we are asking the team members to keep track of the new ones that will come out for the next sprint.
  
 Do less of:
+- Writing Junit tests for other people. Some individuals have been writing Junit tests for others. Although it is nice and helpful if someone doesn't have a lot of time, we wanted to keep the unit test writing to the owner of the code. Thus, we should avoid this more for the next sprints.
 
 
 # Sprint 4 Summary
