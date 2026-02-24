@@ -121,11 +121,20 @@ Goal: Implement the entirety of feature 2 which is about _Outdoor Directions_. W
 | Track System/UI Tests / Bug Reports | Steven | Done | Ensure manual system testing is performed, bug reports are documented on GitHub, and regressions are tracked before fixes |
 | Investigate Indoor Navigation Options | Samuel | To do | Decide mapping/navigation options for Sprint 4 or 5 |
 
-
-
 ## Burndown
 
 <img width="691" height="365" alt="image" src="https://github.com/user-attachments/assets/9c0f4a2c-6669-4d48-8e12-5ad65741d636" />
+
+- Total Story Points: 127.0
+- Completed Points (Sprint Velocity): 62.0
+- Remaining Points: 65.0
+- Progress: 49% by story points
+
+Team Review:
+After finishing Sprint 3, as a team, we have discussed about performing some refactoring for the next sprint along with the feature-related tasks. This is because we realized that in our files, it became rather hard to navigate because of the lack of folders and organization. We have also discussed about getting a better burndown chart by performing tasks earlier.
+
+The formal discussions of the sprint is in the retrospective below.
+
 
 ### Sprint 3 Retro (Feb 8 - Feb 22)
 
