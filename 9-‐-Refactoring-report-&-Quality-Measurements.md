@@ -28,4 +28,5 @@ Below is the overall conclusion of the report.
 
 |Refactoring Type|Commit|Reasons|
 |------|----|-----|
-|Extract Component| https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/1f7c69fc6a25b3032d53d9670492d855a726ff29#diff-aba4ea778fd26cdb6a910d348851858bbffa726734e86e19e090db141e47a6f6 | App.js class was bloated by the map rendering logic |
+|Extract Component| https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/1f7c69fc6a25b3032d53d9670492d855a726ff29#diff-aba4ea778fd26cdb6a910d348851858bbffa726734e86e19e090db141e47a6f6 | App.js class was bloated by the map rendering logic. Moved Map rendering logic to a separate Map.js class |
+|Rename Variable | https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/0c50fe12dcf57d0624c522afd8d248f68eda145d | Sonarqube checks didn't pass because of a variable named "Map". Changed "Map" to "CampusMap"
