@@ -24,6 +24,17 @@ Below is the overall conclusion of the report.
 
 ### Codecov
 
+For all implementations of features in Sprint 3, unit tests are done and CodeCov has constantly been analyzing test cases for every pull request. Unit tests are implemented upon implementing each user story. Therefore, each code files have designated test files. As seen in the image below, 
+
+<img width="1799" height="688" alt="image" src="https://github.com/user-attachments/assets/0f7968c6-215d-49f2-b288-e88eb2c0ab30" />
+
+
+<img width="1788" height="794" alt="image" src="https://github.com/user-attachments/assets/872c08b3-c944-465d-bb9f-1255e27f5f69" />
+
+<img width="1648" height="756" alt="image" src="https://github.com/user-attachments/assets/b736018f-1fcf-40af-9f02-81239d2bf9c7" />
+
+
+
 # Sprint 4
 
 |Refactoring Type|Commit|Reasons|
