@@ -66,6 +66,7 @@ Integration behavior – ensuring that UI components, map views, and panels work
 
 Features that depend on real GPS signals, device permissions, or Google Maps rendering are difficult to fully test with unit tests. These are instead validated through Maestro E2E tests, where real user-like behavior is simulated on an emulator or simulator.
 
+
 # Usability Testing
 ## 6.5.1 Metrics
 To evaluate the usability of our campus navigation app, we will use the following metrics:
