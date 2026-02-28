@@ -54,6 +54,18 @@ To run the tests locally:
 * Navigate to .workflows/maestro
 * Run this command : maestro test [file name].yml
 
+When the test is executed, Maestro performs the actions defined in the YAML flow file (such as tapping UI elements and swiping panels) and reports whether the flow passed or failed in the terminal. These tests are mainly used for features that cannot be reliably validated with unit tests, such as those that depend on real device behavior, navigation, and user interaction timing.
+
+For our campus navigation app, the main features tested with Maestro include:
+
+Navigation flows – verifying that users can move between screens correctly (e.g., opening and closing panels).
+
+UI interactions – testing gestures such as swiping the POI panel and pressing control buttons.
+
+Integration behavior – ensuring that UI components, map views, and panels work together as expected.
+
+Features that depend on real GPS signals, device permissions, or Google Maps rendering are difficult to fully test with unit tests. These are instead validated through Maestro E2E tests, where real user-like behavior is simulated on an emulator or simulator.
+
 # Usability Testing
 ## 6.5.1 Metrics
 To evaluate the usability of our campus navigation app, we will use the following metrics:
