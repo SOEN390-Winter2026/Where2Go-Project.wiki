@@ -24,12 +24,18 @@ Below is the overall conclusion of the report.
 
 ### Codecov
 
-For all implementations of features in Sprint 3, unit tests are done and CodeCov has constantly been analyzing test cases for every pull request. Unit tests are implemented upon implementing each user story. Therefore, each code files have designated test files. As seen in the image below, 
+For all implementations of features in Sprint 3, unit tests are done and CodeCov has been constantly analyzing test cases for every pull request. Unit tests are implemented upon implementing each user story. Therefore, each code file has designated test files. As shown in the dashboard, we hit an overall coverage of 98.13%, which is a huge win for the team. If you look at the trend graph, there’s a massive spike around mid-February where we finally integrated all our test cases into the PR workflow. We made it a rule that every user story had to have a matching test file before merging, and the data shows we actually stuck to it.
 
 <img width="1799" height="688" alt="image" src="https://github.com/user-attachments/assets/0f7968c6-215d-49f2-b288-e88eb2c0ab30" />
 
+Looking at the commit history, most of our recent hits like the "Cunardie Page" and the UI updates are sitting at a perfect 100% coverage. There are a couple of spots, like the "Filtering and models" task, that are slightly lower at 97.4%, but that’s still way above the threshold we set for the project. It’s pretty clear that the "test-as-you-go" approach worked well here, as almost every single implementation in this sprint was analyzed and verified by Codecov immediately after the pull request was made.
+
+Detailed File Analysis
+
 
 <img width="1788" height="794" alt="image" src="https://github.com/user-attachments/assets/872c08b3-c944-465d-bb9f-1255e27f5f69" />
+
+The sunburst chart and the file breakdown at the bottom show that we’ve basically covered every line of logic in our core files. Most of our .jsp files, like booking.jsp and service.jsp, are at 100%, which means we don't have any dead code or untested edge cases hanging around. There are a few files like index.jsp and main.jsp that are just under 100%, mostly due to one or two missed hits, but overall the codebase is looking really solid heading into the next sprint.
 
 <img width="1648" height="756" alt="image" src="https://github.com/user-attachments/assets/b736018f-1fcf-40af-9f02-81239d2bf9c7" />
 
