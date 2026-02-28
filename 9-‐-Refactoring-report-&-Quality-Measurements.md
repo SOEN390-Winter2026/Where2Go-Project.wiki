@@ -30,11 +30,11 @@ For all implementations of features in Sprint 3, unit tests are done and CodeCov
 
 Looking at the commit history, most of our recent hits like the "Calendar Page" and the UI updates are sitting at a perfect 100% coverage. There are a couple of spots, like the "Filtering and modals" task, that are slightly lower at 97.4%, but that’s still way above the threshold we set for the project. The "test-as-you-go" approach worked well here, as almost every single implementation in this sprint was analyzed and verified by Codecov immediately after the pull request was made.
 
-<img width="1788" height="794" alt="image" src="https://github.com/user-attachments/assets/872c08b3-c944-465d-bb9f-1255e27f5f69" />
+<img width="808" height="500" alt="image" src="https://github.com/user-attachments/assets/872c08b3-c944-465d-bb9f-1255e27f5f69" />
 
 The sunburst chart and the file breakdown at the bottom show that we’ve basically covered every line of logic in our core files. Most of our .js files are at 100%, which means we don't have any dead code or untested edge cases hanging around. There are a few files like index.js and main.js that are just under 100%, mostly due to one or two missed hits, but overall, the codebase is looking really solid heading into the next sprint. The file breakdown also shows the number of tracked, covered, partial and missing lines required to test. This allows us to estimate allocated time to make the unit tests based on the number of tracked lines for each file.
 
-<img width="1648" height="756" alt="image" src="https://github.com/user-attachments/assets/b736018f-1fcf-40af-9f02-81239d2bf9c7" />
+<img width="808" height="500" alt="image" src="https://github.com/user-attachments/assets/b736018f-1fcf-40af-9f02-81239d2bf9c7" />
 
 
 
