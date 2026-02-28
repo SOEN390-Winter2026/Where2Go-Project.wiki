@@ -49,10 +49,10 @@ Maestro docs: https://maestro.mobile.dev/
 
 To run the tests locally:
 
-Run this command in git bash : curl -fsSL "https://get.maestro.mobile.dev/" | bash
-Run the app on emulator
-Navigate to .workflows/maestro
-Run this command : maestro test [file name].yml
+* Run this command in git bash : curl -fsSL "https://get.maestro.mobile.dev/" | bash
+* Run the app on emulator
+* Navigate to .workflows/maestro
+* Run this command : maestro test [file name].yml
 
 # Usability Testing
 ## 6.5.1 Metrics
