@@ -26,7 +26,7 @@ Below is the overall conclusion of the report.
 
 For all implementations of features in Sprint 3, unit tests are done and CodeCov has been constantly analyzing test cases for every pull request. Unit tests are implemented upon implementing each user story. Therefore, each code file has designated test files. As shown in the dashboard, we hit an overall coverage of 98.13%, which is a huge win for the team. If you look at the trend graph, there’s a massive spike around mid-February where we finally integrated all our test cases into the PR workflow. We made it a rule that every user story had to have a matching test file before merging, and the data shows we actually stuck to it.
 
-<img width="445" height="1000" alt="image" src="https://github.com/user-attachments/assets/0f7968c6-215d-49f2-b288-e88eb2c0ab30" />
+<img width="300" height="1000" alt="image" src="https://github.com/user-attachments/assets/0f7968c6-215d-49f2-b288-e88eb2c0ab30" />
 
 Looking at the commit history, most of our recent hits like the "Calendar Page" and the UI updates are sitting at a perfect 100% coverage. There are a couple of spots, like the "Filtering and modals" task, that are slightly lower at 97.4%, but that’s still way above the threshold we set for the project. The "test-as-you-go" approach worked well here, as almost every single implementation in this sprint was analyzed and verified by Codecov immediately after the pull request was made.
 
