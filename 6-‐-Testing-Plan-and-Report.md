@@ -43,6 +43,17 @@ This coverage report indicates the percentage of tests that are implemented to c
 
 # System/End-2-End Tests
 
+We use Maestro to conduct end-to-end (E2E) testing for the Expo/React Native frontend of our campus navigation app. Maestro simulates real user interactions (taps, swipes, navigation) on an emulator or simulator. The E2E test flows are stored in the .github/workflows/maestro directory and can be executed from the terminal.
+
+Maestro docs: https://maestro.mobile.dev/
+
+To run the tests locally:
+
+Run this command in git bash : curl -fsSL "https://get.maestro.mobile.dev/" | bash
+Run the app on emulator
+Navigate to .workflows/maestro
+Run this command : maestro test [file name].yml
+
 # Usability Testing
 ## 6.5.1 Metrics
 To evaluate the usability of our campus navigation app, we will use the following metrics:
