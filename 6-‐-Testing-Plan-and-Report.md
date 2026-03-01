@@ -43,6 +43,24 @@ To access the complete report, click the file below:
 This coverage report indicates the percentage of tests that are implemented to cover all features and functions. These tests have covered all parts of each page, which most of them are at 100%. The ones that are not, some tags are not fully functional and its feature is not yet implemented.
 
 # Acceptance Testing
+## Release 1
+### Sprint 3
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/60
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/61
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/62
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/63
+
+## Release 2
+
+### Sprint 3
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/152
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/153
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/154
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/155
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/156
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/158
+
+### Sprint 4
 
 # System/End-2-End Tests
 
