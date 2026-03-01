@@ -44,21 +44,21 @@ This coverage report indicates the percentage of tests that are implemented to c
 
 # Acceptance Testing
 ## Release 1
-### Sprint 3
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/60
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/61
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/62
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/63
+### Sprint 2
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/60 <br>
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/61 <br>
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/62 <br>
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/63 <br>
 
 ## Release 2
 
 ### Sprint 3
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/152
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/153
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/154
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/155
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/156
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/158
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/152 <br>
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/153 <br>
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/154 <br>
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/155 <br>
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/156 <br>
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/158 <br>
 
 ### Sprint 4
 
