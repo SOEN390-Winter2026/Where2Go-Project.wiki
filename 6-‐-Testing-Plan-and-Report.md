@@ -19,7 +19,9 @@ etc.
 
 Features that depended on real GPS, device permissions or Google Maps rendering cannot be fully tested with unit tests. They are instead tested using end-to-end testing using Maestro.
 
-### Unit Test Results [Sprint #]
+### Unit Test Results 
+
+[Sprint 3]
 <p align="center">
   <img src="https://github.com/user-attachments/assets/fc8dabcb-0685-4c12-90c8-b5fe2d8ce127" width="900" alt="Unit test" />
 </p>
@@ -31,8 +33,9 @@ To access the complete report, click the file below:
 
 # Test Code Coverage
 
-### Test Code Coverage Results [Sprint #]
+### Test Code Coverage Results 
 
+[Sprint 3]
 <p align="center">
   <img src="https://github.com/user-attachments/assets/e35bbe1d-8be7-4bf7-95df-ed4dd9761ada" width="900" alt="Code Coverage"/>
 </p>
