@@ -111,7 +111,10 @@ These errors we can be categorize into two types:
 The number of errors can be calculated by counting all mistakes a user makes while completing a task. A lower number of errors indicates better usability.
 
 Example:
-"Pressing the wrong button or failing to find the campus toggle"
+"Choosing a route and"
+
+![ScreenRecording2026-02-27155335-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/61ac2101-803b-497f-b4b6-fad88b240d8c)
+
 
 ###  **Duration metric**
 Measures how long it takes a user to complete a task. A shorter task time indicates a more efficient design. Duration metric can be calculated by using the following formula:
