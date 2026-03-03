@@ -26,64 +26,53 @@ In general, for our project, we have opted to ensure the usage of high contrast 
 
 # **UI MOCKUPS**
 
-## 1.1 View different campus maps (Loyola and SGW)
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/8
+## 1.1 View different campus maps (Loyola and SGW) [US-1.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/8)
 <img width="657" height="639" alt="Loyola" src="https://github.com/user-attachments/assets/d151b5fc-5334-4bb0-9f6a-9fdd1c99018f" />
 
-## 1.2 Distinguish SGW and Loyola campus building from local/city buildings
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/9
+## 1.2 Distinguish SGW and Loyola campus building from local/city buildings [US-1.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/9)
 <img width="657" height="639" alt="buildings" src="https://github.com/user-attachments/assets/2f5b1f74-487a-4d1d-9eea-d1fde8a7dca4" />
 
-## 1.3 Enable current location on the map
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/10
+## 1.3 Enable current location on the map [US-1.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/10)
 <img width="657" height="639" alt="location" src="https://github.com/user-attachments/assets/364d7964-810f-4f42-9be7-f7b5029f66d2" />
 
-## 1.4 View detailed building information
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/11
+## 1.4 View detailed building information [US-1.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/11)
 <img width="657" height="639" alt="Info" src="https://github.com/user-attachments/assets/0240fcec-9638-4fec-bfae-2a1d8cf1459f" />
 <img width="657" height="639" alt="US-1 5 View detailed building information" src="https://github.com/user-attachments/assets/acc1d0e1-8187-4d2c-ac5d-b7846dedc603" />
 
 
-## 2.1 Manual building selection on the campus plan
+## 2.1 Manual building selection on the campus plan [US-2.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/6)
 <img width="657" height="639" alt="Info" src="https://github.com/user-attachments/assets/0240fcec-9638-4fec-bfae-2a1d8cf1459f" />
 
-## 2.2 Using Current location as starting point 
+## 2.2 Using Current location as starting point [US-2.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/12)
 <img width="657" height="639" alt="Frame 31" src="https://github.com/user-attachments/assets/86016f79-dfc6-4a90-b87f-117a0f72a7fd" />
 <img width="657" height="639" alt="Frame 30" src="https://github.com/user-attachments/assets/5f53576d-3ae1-431d-af5d-b3ca06de5673" />
 
-## 2.3 Viewing standard transport and Shuttle bus
+## 2.3 Viewing standard transport and Shuttle bus [US-2.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/13)
 <img width="657" height="639" alt="Frame 7" src="https://github.com/user-attachments/assets/66e579c5-69bc-42c3-a31c-1fcc3488ba2d" />
 
-## 2.4 Displaying chosen route on map
+## 2.4 Displaying chosen route on map [US-2.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/14)
 <img width="657" height="639" alt="Frame 11" src="https://github.com/user-attachments/assets/fac57ee9-af6d-4c77-bab1-c384d8b0eab8" />
 
-## 2.5 Handling unavailable routes
+## 2.5 Handling unavailable routes [US-2.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/15)
 <img width="657" height="639" alt="Frame 29" src="https://github.com/user-attachments/assets/13a47b6e-c425-44eb-b716-1c4405b5e1de" />
  
 
+## 3.2 View upcoming events from multiple calendars [US-3.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/17)
 
-
-
-
-
-
-## Link Google Calendar account
-<img width="657" height="639" alt="Frame 19" src="https://github.com/user-attachments/assets/31696438-dbc1-43c6-8076-7653cb964531" />
-
-## View upcoming events from multiple calendars
 <img width="657" height="639" alt="Frame 21" src="https://github.com/user-attachments/assets/bbffe4d7-7845-4aa4-86a5-29329c257e99" />
 
 <img width="657" height="639" alt="Frame 24 (1)" src="https://github.com/user-attachments/assets/95afa0fe-5df3-4ef8-96cc-2a67046c5dc7" />
 
-
-## Identify the location of my upcoming event
+## 3.3 Identify the location of my upcoming event [US-3.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/18)
 <img width="657" height="639" alt="Frame 20" src="https://github.com/user-attachments/assets/12e7a09b-07c5-466c-b0ef-51eeb3e805e5" />
 
-## Generate the directions to my next event
+## 3.4 Link Google Calendar account [US-3.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/19)
+<img width="657" height="639" alt="Frame 19" src="https://github.com/user-attachments/assets/31696438-dbc1-43c6-8076-7653cb964531" />
+
+## Generate the directions to my next event [US-3.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/20)
 <img width="657" height="639" alt="Frame 23" src="https://github.com/user-attachments/assets/a6c4b3d8-111d-48b8-8b81-b481d9c8309d" />
 
 # Additional UI mockup ideas
-
 <img width="657" height="639" alt="Loading" src="https://github.com/user-attachments/assets/7b9d7bc2-1064-42f8-85fe-c4bfc791e295" />
 
 <img width="657" height="639" alt="InitialQuestionnaire" src="https://github.com/user-attachments/assets/9109709c-3bf6-4328-8a62-60a519d0c1fb" />
