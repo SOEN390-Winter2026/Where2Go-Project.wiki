@@ -40,6 +40,7 @@ https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/10
 
 ##  View detailed building information
 https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/11
+<img width="1313" height="1278" alt="Info" src="https://github.com/user-attachments/assets/0240fcec-9638-4fec-bfae-2a1d8cf1459f" />
 <img width="657" height="639" alt="US-1 5 View detailed building information" src="https://github.com/user-attachments/assets/acc1d0e1-8187-4d2c-ac5d-b7846dedc603" />
 
 
