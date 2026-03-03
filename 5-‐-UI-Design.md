@@ -28,7 +28,7 @@ In general, for our project, we have opted to ensure the usage of high contrast 
 
 ## View different campus maps (Loyola and SGW)
 
-<img width="657" height="639" alt="Distinguish SGW and Loyola" src="https://github.com/user-attachments/assets/16dff45c-a779-4a6f-8e38-3ad6349c5ea1" />
+
 
 <img width="657" height="639" alt="Distinguish SGW and Loyola" src="https://github.com/user-attachments/assets/e21166cc-700d-4a13-b509-43f3cfd90d3a" />
 
