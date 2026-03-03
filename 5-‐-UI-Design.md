@@ -27,26 +27,21 @@ In general, for our project, we have opted to ensure the usage of high contrast 
 # **UI MOCKUPS**
 
 ## View different campus maps (Loyola and SGW)
-
-
-
-<img width="657" height="639" alt="Distinguish SGW and Loyola" src="https://github.com/user-attachments/assets/e21166cc-700d-4a13-b509-43f3cfd90d3a" />
-
-## Explore the campus map
-
-<img width="657" height="639" alt="Distinguish SGW and Loyola" src="https://github.com/user-attachments/assets/b41c44c4-c6fe-4763-ba1c-346890ca9d87" />
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/8
+<img width="657" height="639" alt="Loyola" src="https://github.com/user-attachments/assets/d151b5fc-5334-4bb0-9f6a-9fdd1c99018f" />
 
 ## Distinguish SGW and Loyola campus building from local/city buildings
-
-<img width="657" height="639" alt="Distinguish SGW and Loyola" src="https://github.com/user-attachments/assets/43c37888-6c27-4476-ad8a-1e6f737969ca" />
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/9
+<img width="657" height="639" alt="buildings" src="https://github.com/user-attachments/assets/2f5b1f74-487a-4d1d-9eea-d1fde8a7dca4" />
 
 ## Enable current location on the map
-
-<img width="657" height="639" alt="Distinguish SGW and Loyola" src="https://github.com/user-attachments/assets/7a449c72-01ca-4528-bcf8-8913fc3b99fa" />
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/10
+<img width="657" height="639" alt="location" src="https://github.com/user-attachments/assets/364d7964-810f-4f42-9be7-f7b5029f66d2" />
 
 ##  View detailed building information
+https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/11
+<img width="657" height="639" alt="US-1 5 View detailed building information" src="https://github.com/user-attachments/assets/acc1d0e1-8187-4d2c-ac5d-b7846dedc603" />
 
-<img width="657" height="639" alt="US-1 5 View detailed building information(1)" src="https://github.com/user-attachments/assets/abd80bac-5141-462c-81ab-72f2568b550c" />
 
 ##  Manual building selection on the campus plan 
 <img width="657" height="639" alt="Frame 7" src="https://github.com/user-attachments/assets/648eb720-5726-4fe2-8498-af1f16596023" />
