@@ -41,12 +41,10 @@ The details of the architecture and the content of our code and database will be
 
 [Google Drive Link](https://drive.google.com/file/d/1pnrXVqD318pOYCYwssSscj2A15rhp7HK/view)
 
-# **ER DIAGRAM**
-
 # **CLASS DIAGRAM**
-<img width="1003" height="695" alt="Class_Diagram" src="https://github.com/user-attachments/assets/9953be69-1446-433a-972e-77b89c63723d" />
+<img width="1361" height="944" alt="CD-Page-4 drawio" src="https://github.com/user-attachments/assets/5d1a52e1-9e8d-4184-a731-d7a0f397a686" />
 
-[Google Drive Link](https://drive.google.com/file/d/113SzpK1gGjxK1k-83xKIxxEZQaMu7d7t/view?usp=sharing)
+[Class Diagram.pdf](https://github.com/user-attachments/files/25704144/Untitled.Diagram.pdf)
 
 # **DESIGN PATTERNS**
 ##  **Strategy Pattern**
