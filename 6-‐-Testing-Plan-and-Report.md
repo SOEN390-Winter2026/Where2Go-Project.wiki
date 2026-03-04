@@ -91,6 +91,16 @@ Features that depend on real GPS signals, device permissions, or Google Maps ren
 
 ![ScreenRecording2026-02-27155335-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/61ac2101-803b-497f-b4b6-fad88b240d8c)
 
+### User Story 1.1: View different campus maps and User Story 1.2: Distinguish campus buildings from city buildings
+![distinguish-capus-buildings-and-campuses-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/f58f1ee6-3faa-47e1-affb-17bf24e6ea1f)
+
+### User Story 1.4: View detailed building information
+![view-building-info-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/e0e897d3-377a-4016-a371-8222c8ded300)
+
+### User Story 2.2: Using current location as starting point
+![set-current-location-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/e8cdc8c3-e6ad-4bc0-aba0-4668b3e32217)
+
+
 
 # Usability Testing
 ## 6.5.1 Metrics
