@@ -127,7 +127,9 @@ Goal: Implement the entirety of feature 2 which is about _Outdoor Directions_. W
 
 ### Challenges & Adjustments 
 
+After finishing Sprint 3, as a team, we have discussed about performing some refactoring for the next sprint along with the feature-related tasks. This is because we realized that in our files, it became rather hard to navigate because of the lack of folders and organization. We have also discussed about getting a better burndown chart by performing tasks earlier. Additionally, there was a struggled with getting PRs through. Some of them lasted way too long without getting to main, so we are looking into making that avoidable (view retrospective below).
 
+For other remarks, we have started using an outside Excel sheet for tracking documentation tasks which will be important for future sprints. We are attempting to write down every relevant information and linking it to the Wiki in order to leave a trace of everything. We also discussed about the indoor mapping, where we want to stay organized and make sure all preparations are ready to be done for the next Sprint.
 
 ### Burndown
 
@@ -137,14 +139,6 @@ Goal: Implement the entirety of feature 2 which is about _Outdoor Directions_. W
 - Completed Points (Sprint Velocity): 62.0
 - Remaining Points: 65.0
 - Progress: 49% by story points
-
-### Challenges & Adjustments 
-After finishing Sprint 3, as a team, we have discussed about performing some refactoring for the next sprint along with the feature-related tasks. This is because we realized that in our files, it became rather hard to navigate because of the lack of folders and organization. We have also discussed about getting a better burndown chart by performing tasks earlier. Additionally, there was a struggled with getting PRs through. Some of them lasted way too long without getting to main, so we are looking into making that avoidable (view retrospective below).
-
-For other remarks, we have started using an outside Excel sheet for tracking documentation tasks which will be important for future sprints. We are attempting to write down every relevant information and linking it to the Wiki in order to leave a trace of everything. We also discussed about the indoor mapping, where we want to stay organized and make sure all preparations are ready to be done for the next Sprint.
-
-The formal discussions of the sprint is in the retrospective below.
-
 
 ### Retrospective
 
@@ -186,3 +180,25 @@ Goal: Have all resources ready for implementation of indoors mapping and directi
 | US-3.5  |  Generate the Directions to my Next Event |   Not Started | | [US-3.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/20) |
 | 151  |  Collect Floor Maps |   Not Started | | [Issue 151](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/151) |
 
+### Challenges & Adjustments 
+
+### Burndown
+
+### Retrospective 
+
+
+# Sprint 5 Summary
+
+### Challenges & Adjustments 
+
+### Burndown
+
+### Retrospective 
+
+# Sprint 6 Summary
+
+### Challenges & Adjustments 
+
+### Burndown
+
+### Retrospective 
