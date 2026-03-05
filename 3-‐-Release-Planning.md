@@ -9,7 +9,11 @@ A major part of the sprint was creating UI mockups using Figma, which helped us 
 ### Challenges & Adjustments 
 We spent more time than expected deciding framework and architecture, which pushed back some implementation-related stories and because of this, the coding part was moved to the next sprint. 
 
-### Sprint 1 Retro (Jan 12- Jan 25)
+### Burndown
+
+No burndown chart has been created for this sprint as no documentation tasks had been created at the time.
+
+### Retrospective
 
 Sprint 1 was all about doing preparation work. Diagrams, explanations, and mockups were drawn, written, and designed. No user stories have been created to describe the sprint since we associated them more to technical components of the project, such as writing code. However, because this is our first sprint and our first work as a team, there are comments explained below of how things went.
 
@@ -39,6 +43,15 @@ Do less of:
 
 Sprint 2 consists of implementing the features of the first core requirement, which is [Explore the campus map](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/1). Some documentation has been refactored and edited in order to properly align with our work and the project theme. All of it will be explained in this section below.
 
+| Story ID | Title | Status | Link |
+| :---     |    :---: |  :---: | ---: |
+| US-1.1  |  View Different Campus Maps (SGW & Loyola) |   Done* | [US-1.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/8) |
+| US-1.2  |  US-1.2 Distinguish SGW and Loyola campus buildings from city buildings. |   Done | [US-1.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/9) |
+| US-1.3  |  Enable current location on map. |   Done* | [US-1.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/10) |
+| US-1.4  |  Detailed building information. |   Pushed to Sprint 3 | [US-1.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/11) |
+*Although the features were completed, the tests were delayed and finished with a 1-2 days delay. The pipeline only started officially running at the end of the sprint.
+**Total estimate: 80 points
+
 ### Challenges & Adjustments 
 
 The sprint 2 focused on implementing the core functionalities of our navigation application. These features improved the usability of the application and enhanced the overall user experience. To start off, we updated the UI mockups for epic 1, as per the product owner suggestions and feedback, and designed the initial interfaces of our app. 
@@ -52,20 +65,11 @@ Testing and test coverage were particularly time-consuming and required signific
 UI consistency across different pages required extra coordination between team members.
 Some implementation challenges were encountered while integrating map rendering with building highlighting, which required additional debugging and refinement.
 
-| Story ID | Title | Status | Link |
-| :---     |    :---: |  :---: | ---: |
-| US-1.1  |  View Different Campus Maps (SGW & Loyola) |   Done* | [US-1.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/8) |
-| US-1.2  |  US-1.2 Distinguish SGW and Loyola campus buildings from city buildings. |   Done | [US-1.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/9) |
-| US-1.3  |  Enable current location on map. |   Done* | [US-1.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/10) |
-| US-1.4  |  Detailed building information. |   Pushed to Sprint 3 | [US-1.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/11) |
-*Although the features were completed, the tests were delayed and finished with a 1-2 days delay. The pipeline only started officially running at the end of the sprint.
-**Total estimate: 80 points
-
-## Burndown
+### Burndown
 
 <img width="691" height="365" alt="image" src="https://github.com/user-attachments/assets/aef759a0-1aef-41c2-b870-5b16d8302e97" />
 
-### Sprint 2 Retro (Jan 26- Feb 8)
+### Retrospective
 
 Sprint 2 was about implementation the first feature, which was about [adding an outdoor map and highlighting buildings](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/1). This was the first sprint in which we added code, and it was quite a bumpy ride so there are a lot of things that were discussed during the meeting.
 
@@ -121,7 +125,11 @@ Goal: Implement the entirety of feature 2 which is about _Outdoor Directions_. W
 | Track System/UI Tests / Bug Reports | Steven | Done | Ensure manual system testing is performed, bug reports are documented on GitHub, and regressions are tracked before fixes |
 | Investigate Indoor Navigation Options | Samuel | To do | Decide mapping/navigation options for Sprint 4 or 5 |
 
-## Burndown
+### Challenges & Adjustments 
+
+
+
+### Burndown
 
 <img width="691" height="365" alt="image" src="https://github.com/user-attachments/assets/9c0f4a2c-6669-4d48-8e12-5ad65741d636" />
 
@@ -138,7 +146,7 @@ For other remarks, we have started using an outside Excel sheet for tracking doc
 The formal discussions of the sprint is in the retrospective below.
 
 
-### Sprint 3 Retro (Feb 8 - Feb 22)
+### Retrospective
 
 Keep doing:
 - Co-work: We have been helping each other a lot, especially when people reached out to ask for help. This helps with the flow of work, keeping things on track.
