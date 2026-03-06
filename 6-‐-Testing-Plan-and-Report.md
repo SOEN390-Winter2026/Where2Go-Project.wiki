@@ -100,7 +100,11 @@ Features that depend on real GPS signals, device permissions, or Google Maps ren
 ### User Story 2.2: Using current location as starting point
 ![set-current-location-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/e8cdc8c3-e6ad-4bc0-aba0-4668b3e32217)
 
+### User Story 6.1: Search POI by distance range
+![poipanel-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/afc697f2-2336-4dad-9fe8-8f6efdf7c1e4)
 
+### User Story 6.2: View POI details & get directions to selected POI
+![poidirections-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/bf2edf8d-5374-4a72-b2ae-e21b875172c4)
 
 # Usability Testing
 ## 6.5.1 Metrics
