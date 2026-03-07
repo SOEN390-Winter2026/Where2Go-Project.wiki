@@ -97,6 +97,9 @@ Features that depend on real GPS signals, device permissions, or Google Maps ren
 ### User Story 1.4: View detailed building information
 ![view-building-info-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/e0e897d3-377a-4016-a371-8222c8ded300)
 
+### User Story 2.1: Manual building selection on the campus plan
+![manual-building-selection-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/fba6d622-32bd-4b25-958b-55035e550553)
+
 ### User Story 2.2: Using current location as starting point
 ![set-current-location-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/e8cdc8c3-e6ad-4bc0-aba0-4668b3e32217)
 
