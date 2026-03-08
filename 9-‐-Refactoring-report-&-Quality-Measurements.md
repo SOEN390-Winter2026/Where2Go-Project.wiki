@@ -153,6 +153,12 @@ The sunburst chart and the file breakdown at the bottom show that we've basicall
 
 ### Codecov
 
+<img width="1657" height="544" alt="image" src="https://github.com/user-attachments/assets/f459c54d-673d-4422-818f-c56628915762" />
+
+<img width="1546" height="844" alt="image" src="https://github.com/user-attachments/assets/e36777d0-f121-4f39-a538-e4fc835cbd22" />
+
+<img width="1539" height="867" alt="image" src="https://github.com/user-attachments/assets/499e0e2c-4737-47aa-8320-266de0fb63df" />
+
 
 # Sprint 5
 
