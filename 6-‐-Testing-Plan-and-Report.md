@@ -32,6 +32,8 @@ To access the complete report, click the file below:
 
 [Sprint 4]
 
+All unit tests have been implemented, including features, functions, logics, etc.
+
 <img width="576" height="228" alt="image" src="https://github.com/user-attachments/assets/a78e8946-cb41-490d-ab03-1049510b2b18" />
 
 To access the complete report, click the file below:
@@ -63,7 +65,7 @@ This coverage report indicates the percentage of tests that are implemented to c
 <img width="1894" height="189" alt="image" src="https://github.com/user-attachments/assets/e3703562-49df-4c0a-a2b6-530267546948" />
 <img width="1896" height="191" alt="image" src="https://github.com/user-attachments/assets/22a14987-4ef3-4a65-9338-c1154d650fa3" />
 
-**Required Explanation**
+As Strategy and Facade design patterns have been implemented, unit tests have been organized by features, which makes it easier to navigate through the files. The team also had to do a lot of unit tests as the files for the strategies contain more methods and functions. These unit tests covered all required testings for all implementations, which is why the percentage is close to a 100%.
 
 # Acceptance Testing
 ## Release 1
