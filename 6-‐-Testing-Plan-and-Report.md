@@ -42,6 +42,17 @@ To access the complete report, click the file below:
 
 This coverage report indicates the percentage of tests that are implemented to cover all features and functions. These tests have covered all parts of each page, which most of them are at 100%. The ones that are not, some tags are not fully functional and its feature is not yet implemented.
 
+[Sprint 4]
+
+<img width="1898" height="455" alt="image" src="https://github.com/user-attachments/assets/2e755601-59cd-4978-8936-0422f9bf4b35" />
+<img width="1896" height="561" alt="image" src="https://github.com/user-attachments/assets/cd1caf19-0137-4050-9b83-4fa5be468702" />
+<img width="1895" height="42" alt="image" src="https://github.com/user-attachments/assets/62fe6c3e-0fe2-4ee6-a8e0-d6f1517d0242" />
+<img width="1897" height="41" alt="image" src="https://github.com/user-attachments/assets/4b03a95b-d2d7-40e1-ba49-bd58888e461c" />
+<img width="1894" height="189" alt="image" src="https://github.com/user-attachments/assets/e3703562-49df-4c0a-a2b6-530267546948" />
+<img width="1896" height="191" alt="image" src="https://github.com/user-attachments/assets/22a14987-4ef3-4a65-9338-c1154d650fa3" />
+
+**Required Explanation**
+
 # Acceptance Testing
 ## Release 1
 ### Sprint 2
