@@ -63,6 +63,12 @@ U.S.6.2: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/158 <br>
 
 ### Sprint 4
 
+U.S.3.1: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/204
+U.S.3.2: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/205
+U.S.3.3: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/206
+U.S.3.4: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/207
+U.S.3.5: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/208
+
 # System/End-2-End Tests
 
 We use Maestro to conduct end-to-end (E2E) testing for the Expo/React Native frontend of our campus navigation app. Maestro simulates real user interactions (taps, swipes, navigation) on an emulator or simulator. The E2E test flows are stored in the .github/workflows/maestro directory and can be executed from the terminal.
