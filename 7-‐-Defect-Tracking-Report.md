@@ -1,44 +1,25 @@
-*** Please note that all Bug reports are kept in this parent issue : https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/182
+> **Note:** All bug reports are tracked under the parent issue: [#182](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/182)
 
 # Release 1
 
-Throughout the first release, no bug reports have been made. This is mainly due to the initial sprint being about documentation and repo setup. Throughout the second sprint, we were still learning the process and since the development was in its first phases, we fixed the bugs immediately, thus not creating a bug report for them.
+No formal bug reports were filed during Release 1. The initial sprint focused on documentation and repository setup. In the second sprint, bugs were caught and fixed immediately during early development before a reporting process was established.
 
 # Release 2
 
-[Solved] Inverted POIs button
-- The POIs button for outdoors maps gets inverted if you view another page with POIs still enabled
+- [Sprint 3 – Closed Bugs](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues?q=label%3Abug+is%3Aclosed+milestone%3A%22Sprint+3%22)
+- [Sprint 3 – Open Bugs](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues?q=label%3Abug+is%3Aopen+milestone%3A%22Sprint+3%22)
+- [Sprint 4 – Closed Bugs](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues?q=label%3Abug+is%3Aclosed+milestone%3A%22Sprint+4%22)
 
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/183
+### Bug Summary
 
-[Solved] Campus marker bug
-- On the map view, there are 2 extra markers being used to mark campus locations
-
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/159
-
-[x] Live Location Bug/Glitch
-- Upon pressing the button for live location, other uses of features such toggle button for campuses are ineffective as right after pressing the toggle button, the view will be redirected immediately to the current location, which should not happen.
-
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/146
-
-[Solved] Selecting Routes as Direction or Departure
-- When selecting either a building or POI as destination or departure point, it doesn't instantly "input" in the search bar. You have to click again on the input field to select the building and then it will register as an input for the affected field. Only then will it generate the routes.
-
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/184
-
-[Solved] POIs loading strangely on the map
-- POIs don't load properly when playing with the slider or load button too much.
-
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/185
-
-[Solved] POIs not showing on Android
-- On IOS, POIs display neatly. However, on the android emulator or a real android device, the POIs don't appear
-
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/193
-
-[In progress] Calendar event date mismatch
-- In the Calendar page, the events appear a day after the actual date.
-
-https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/195
+| Issue | Description | Status |
+|-------|-------------|--------|
+| [#183](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/183) | Inverted POIs button – POIs button for outdoor maps gets inverted when viewing another page with POIs enabled | Solved |
+| [#159](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/159) | Campus marker bug – 2 extra markers appearing to mark campus locations on map view | Solved |
+| [#146](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/146) | Live Location bug – Toggling campuses while live location is active causes the view to snap back to current location | In Progress |
+| [#184](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/184) | Route selection bug – Selecting a building/POI as destination or departure doesn't register until clicking the input field again | Solved |
+| [#185](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/185) | POIs loading strangely – POIs fail to load properly when interacting with the slider or load button repeatedly | Solved |
+| [#193](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/193) | POIs not showing on Android – POIs display correctly on iOS but do not appear on Android devices or emulators | Solved |
+| [#195](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/195) | Calendar event date mismatch – Events in the Calendar page appear one day after their actual date | In Progress |
 
 # Release 3
