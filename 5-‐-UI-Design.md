@@ -41,11 +41,11 @@ In general, for our project, we have opted to ensure the usage of high contrast 
 <img width="657" height="639" alt="US-1 5 View detailed building information" src="https://github.com/user-attachments/assets/7f18222a-09d5-4333-8955-d0f3e43f07a1" />
 
 ## 2.1 Manual building selection on the campus plan [US-2.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/6)
-<img width="657" height="639" alt="Info" src="https://github.com/user-attachments/assets/0240fcec-9638-4fec-bfae-2a1d8cf1459f" />
+<img width="657" height="639" alt="Frame 27" src="https://github.com/user-attachments/assets/ae23b3da-1160-4a7b-82a0-4bec50c2ff0f" />
 
 ## 2.2 Using Current location as starting point [US-2.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/12)
-<img width="657" height="639" alt="Frame 31" src="https://github.com/user-attachments/assets/86016f79-dfc6-4a90-b87f-117a0f72a7fd" />
-<img width="657" height="639" alt="Frame 30" src="https://github.com/user-attachments/assets/5f53576d-3ae1-431d-af5d-b3ca06de5673" />
+<img width="657" height="639" alt="Frame 31" src="https://github.com/user-attachments/assets/bfa28ba9-d3c6-4314-87b9-03f0b23120a0" />
+<img width="657" height="639" alt="Frame 30" src="https://github.com/user-attachments/assets/fc6a90e5-8eae-4bcc-bbf3-1e47a688c75f" />
 
 ## 2.3 Viewing standard transport and Shuttle bus [US-2.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/13)
 <img width="657" height="639" alt="Frame 7" src="https://github.com/user-attachments/assets/eaa9a539-e494-4add-8457-4dcefb54476a" />
