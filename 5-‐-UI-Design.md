@@ -26,19 +26,18 @@ In general, for our project, we have opted to ensure the usage of high contrast 
 
 # **UI MOCKUPS**
 
+
 ## 1.1 View different campus maps (Loyola and SGW) [US-1.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/8)
-<img width="657" height="639" alt="Loyola" src="https://github.com/user-attachments/assets/d151b5fc-5334-4bb0-9f6a-9fdd1c99018f" />
+<img width="657" height="693" alt="Frame 28" src="https://github.com/user-attachments/assets/3baeb09e-d4f1-494f-a612-5ade824f6192" />
 
 ## 1.2 Distinguish SGW and Loyola campus building from local/city buildings [US-1.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/9)
-<img width="657" height="639" alt="buildings" src="https://github.com/user-attachments/assets/2f5b1f74-487a-4d1d-9eea-d1fde8a7dca4" />
+<img width="657" height="693" alt="Frame 26" src="https://github.com/user-attachments/assets/00dcf029-aebf-455c-a012-6df3d258b997" />
 
 ## 1.3 Enable current location on the map [US-1.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/10)
 <img width="657" height="639" alt="location" src="https://github.com/user-attachments/assets/364d7964-810f-4f42-9be7-f7b5029f66d2" />
 
 ## 1.4 View detailed building information [US-1.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/11)
-<img width="657" height="639" alt="Info" src="https://github.com/user-attachments/assets/0240fcec-9638-4fec-bfae-2a1d8cf1459f" />
-<img width="657" height="639" alt="US-1 5 View detailed building information" src="https://github.com/user-attachments/assets/acc1d0e1-8187-4d2c-ac5d-b7846dedc603" />
-
+<img width="657" height="639" alt="Frame 27" src="https://github.com/user-attachments/assets/cf863bba-7b47-4060-bc1f-206ca18f619d" />
 
 ## 2.1 Manual building selection on the campus plan [US-2.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/6)
 <img width="657" height="639" alt="Info" src="https://github.com/user-attachments/assets/0240fcec-9638-4fec-bfae-2a1d8cf1459f" />
@@ -48,14 +47,13 @@ In general, for our project, we have opted to ensure the usage of high contrast 
 <img width="657" height="639" alt="Frame 30" src="https://github.com/user-attachments/assets/5f53576d-3ae1-431d-af5d-b3ca06de5673" />
 
 ## 2.3 Viewing standard transport and Shuttle bus [US-2.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/13)
-<img width="657" height="639" alt="Frame 7" src="https://github.com/user-attachments/assets/66e579c5-69bc-42c3-a31c-1fcc3488ba2d" />
+<img width="657" height="639" alt="Frame 7" src="https://github.com/user-attachments/assets/eaa9a539-e494-4add-8457-4dcefb54476a" />
 
 ## 2.4 Displaying chosen route on map [US-2.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/14)
-<img width="657" height="639" alt="Frame 11" src="https://github.com/user-attachments/assets/fac57ee9-af6d-4c77-bab1-c384d8b0eab8" />
+<img width="657" height="693" alt="Frame 11" src="https://github.com/user-attachments/assets/78b94895-80bb-4d73-a5f6-75cf694d58e3" />
 
 ## 2.5 Handling unavailable routes [US-2.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/15)
-<img width="657" height="639" alt="Frame 29" src="https://github.com/user-attachments/assets/13a47b6e-c425-44eb-b716-1c4405b5e1de" />
- 
+<img width="657" height="639" alt="Frame 29" src="https://github.com/user-attachments/assets/0444d084-4436-4157-b52e-e73e32a60438" />
 
 ## 3.2 View upcoming events from multiple calendars [US-3.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/17)
 
