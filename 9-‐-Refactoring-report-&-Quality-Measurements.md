@@ -105,8 +105,6 @@ The sunburst chart and the file breakdown at the bottom show that we’ve basica
 |Extract Method | https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/4c636041ecc463dc78fff963453d97e1578b7eef | parseEventLocation had high cognitive complexity (20 vs SonarQube limit 15). Logic was moved into three helpers: lookupBuildingByNameOrCode, lookupBuildingInChunks, and lookupBuildingByAddress. This simplifies the main function and makes each step clearer. |
 | Extract Method | https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/747b34712a2099483ad06c0d680f83edf98cf69d | `CalendarPage.js` restore logic exceeded 4 levels of nesting. Extracted `getValidCalendarIds` and `fetchCalendarsIfPermitted` as module-level helpers to flatten the structure and satisfy the max-depth lint rule. |
 
-> The Extract Method refactoring above directly reduced the cognitive complexity issue flagged in Sprint 3's SonarQube report. See the [Sprint 3 Quality Measurements](#quality-measurements) section for the baseline complexity values.
-
 ## Quality Measurements
 
 ### SonarQube
