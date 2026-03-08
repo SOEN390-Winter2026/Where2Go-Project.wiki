@@ -178,7 +178,6 @@ The number of errors can be calculated by counting all mistakes a user makes whi
 Example:
 "Choosing a route and"
 
-![ScreenRecording2026-02-27155335-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/61ac2101-803b-497f-b4b6-fad88b240d8c)
 
 
 ###  **Duration metric**
