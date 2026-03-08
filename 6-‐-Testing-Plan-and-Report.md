@@ -133,7 +133,7 @@ Features that depend on real GPS signals, device permissions, or Google Maps ren
 ### User Story 2.2: Using current location as starting point
 ![set-current-location-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/e8cdc8c3-e6ad-4bc0-aba0-4668b3e32217)
 
-### US-2.3 : Viewing standard transport and Shuttle bus
+### User Story 2.3 : Viewing standard transport and Shuttle bus
 ![ScreenRecording2026-02-27155335-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/61ac2101-803b-497f-b4b6-fad88b240d8c)
 
 ### User Story 3.1 : Generate Directions to my next class
