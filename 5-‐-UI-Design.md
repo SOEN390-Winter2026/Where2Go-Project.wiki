@@ -71,6 +71,21 @@ In general, for our project, we have opted to ensure the usage of high contrast 
 ## Generate the directions to my next event [US-3.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/20)
 <img width="657" height="639" alt="Frame 23" src="https://github.com/user-attachments/assets/a6c4b3d8-111d-48b8-8b81-b481d9c8309d" />
 
+## 5.1 Locate rooms from both campuses (Loyola and SGW) [US-5.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/21)
+<img width="657" height="639" alt="5.1" src="https://github.com/user-attachments/assets/31acd559-13bf-4be2-af0a-4411656ef954" />
+
+## 5.2 Generate the shortest path directions [US-5.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/22)
+<img width="657" height="639" alt="5.2" src="https://github.com/user-attachments/assets/7402e5e6-f5bd-43ad-971d-98f99e7cdfcf" />
+
+## 5.3 Display specialized directions for students with disabilities[US-5.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/23)
+<img width="657" height="639" alt="5.3" src="https://github.com/user-attachments/assets/23b1584e-ec9a-4407-9376-c1f977b67094" />
+
+## 5.4 Highlight indoor points of interest[US-5.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/24)
+<img width="657" height="639" alt="5 4" src="https://github.com/user-attachments/assets/b5be0530-3578-4567-a8a3-13afb79ba3de" />
+
+## 5.5: Display directions between rooms in different floors[US-5.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/25)
+<img width="657" height="639" alt="5 5" src="https://github.com/user-attachments/assets/a9a94f8e-bdc2-4e85-946f-f852f7fb0159" />
+
 # Additional UI mockup ideas
 <img width="657" height="639" alt="Loading" src="https://github.com/user-attachments/assets/7b9d7bc2-1064-42f8-85fe-c4bfc791e295" />
 
