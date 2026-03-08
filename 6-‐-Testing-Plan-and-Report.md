@@ -140,8 +140,10 @@ Features that depend on real GPS signals, device permissions, or Google Maps ren
 ![3 1maestro](https://github.com/user-attachments/assets/03833dae-369f-41c9-906a-562d150fa548)
 
 ### User Story 3.2 : View upcoming events from multiple calendars
+![maestro3 2](https://github.com/user-attachments/assets/e6a104fb-ef82-4b0f-89c8-0a780dabe963)
 
 ### User Story 3.3 : Identify the location of my upcoming event
+![maestro3 3](https://github.com/user-attachments/assets/980ff04c-00c7-45e0-b2d2-973e0f9c8d3d)
 
 ### User Story 3.4 : Save the calendars from Google Calendar
 ![3 4maestro](https://github.com/user-attachments/assets/e72e614f-d3f3-43fc-9764-71535c7d91ad)
