@@ -34,10 +34,11 @@ In general, for our project, we have opted to ensure the usage of high contrast 
 <img width="657" height="693" alt="Frame 26" src="https://github.com/user-attachments/assets/00dcf029-aebf-455c-a012-6df3d258b997" />
 
 ## 1.3 Enable current location on the map [US-1.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/10)
-<img width="657" height="639" alt="location" src="https://github.com/user-attachments/assets/364d7964-810f-4f42-9be7-f7b5029f66d2" />
+<img width="657" height="693" alt="Frame 26" src="https://github.com/user-attachments/assets/11cc25ad-d565-4b11-a1b2-5003213223ef" />
 
 ## 1.4 View detailed building information [US-1.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/11)
 <img width="657" height="639" alt="Frame 27" src="https://github.com/user-attachments/assets/cf863bba-7b47-4060-bc1f-206ca18f619d" />
+<img width="657" height="639" alt="US-1 5 View detailed building information" src="https://github.com/user-attachments/assets/7f18222a-09d5-4333-8955-d0f3e43f07a1" />
 
 ## 2.1 Manual building selection on the campus plan [US-2.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/6)
 <img width="657" height="639" alt="Info" src="https://github.com/user-attachments/assets/0240fcec-9638-4fec-bfae-2a1d8cf1459f" />
