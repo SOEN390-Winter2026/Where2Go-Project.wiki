@@ -177,30 +177,35 @@ Goal: Have all resources ready for implementation of indoors mapping and directi
 | US-6.2  |  Get Directions to a Selected POI. |   Done | | [US-6.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/31) |
 | US-3.1  |  Generate Directions to my Next Class |  Ongoing  | | [US-3.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/16) |
 | US-3.2  |  View Upcoming Events From Multiple Calendars |  Done | | [US-3.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/17) |
-| US-3.3  |  Identify the location of my upcoming event |   Ongoing | | [US-3.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/18) |
+| US-3.3  |  Identify the location of my upcoming event |   Moved to Sprint 5 | | [US-3.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/18) |
 | US-3.4  |  Save Calendars from Google Calendars | Done | | [US-3.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/19) |
-| US-3.5  |  Generate the Directions to my Next Event |   Ongoing  | | [US-3.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/20) |
-| 151  |  Collect Floor Maps |   Ongoing | | [Issue 151](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/151) |
+| US-3.5  |  Generate the Directions to my Next Event |   Done | | [US-3.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/20) |
+| 151  |  Collect Floor Maps |   Moved to Sprint 5 | | [Issue 151](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/151) |
 
 **Additional Tasks (Tracked on an Excel Sheet)**
 | Task | Responsible | Status | Description |
 |------|------------|--------|------------|
-| Update Story Points | Samuel | ASAP | Assign story points to user stories to be implemented in Sprint 4. |
-| Track Pull Request Reviews | Adriana | Ongoing | Track quality of PR reviews and ensure teammates provide meaningful and constructive feedback on pull requests. |
-| Track Documentation | Oceane | Due March 1st | Ensure all documentation is completed. Fairly assign documentation tasks, including Release 2 PowerPoint sections and additional wiki updates. |
-| Implement Design Patterns | ~~Khujista~~ Steven | ASAP | Decide where selected design patterns will be implemented and guide teammates assigned to related issues. |
-| Track Agile Planning | Jenna | Ongoing | Ensure teammates stay on track, prioritize dependency-heavy stories, close PRs efficiently, and maintain a proper burndown chart. |
-| User Stories Sprint 5 | Jammie | Due March 8th | Break down Sprint 5 user stories into smaller tasks, identify dependencies, and add UI mockups when necessary. |
-| Track UI Mockups | Aidana | Due March 8th | Ensure UI mockups align with user stories and are properly linked in GitHub issues for the current sprint and Release 3. Update or reassign if needed. |
-| Implement Usability Testing | Ella | ASAP | Ensure usability testing aligns with feedback, recruit volunteers, select a testing tool, and assign responsibilities as needed. |
-| Track System/UI Tests & Bug Reports | Steven | Ongoing | Ensure required tests are implemented and that bug reports are treated as regular tasks with assigned story points. |
-| Acceptance Tests | Ibti | Due March 8th | Write detailed acceptance tests and ensure proper validation and approval. |
-| Refactoring Setup/Tracking | Yuna & Samuel | Ongoing | Track refactoring needs, coordinate assignments, and ensure dedicated refactoring pull requests are created. |
-| Plan TODO Sprint 5 | Ella & Adriana | Due March 8th | Plan Sprint 5 tasks in GitHub Projects with proper breakdown, prioritization, and assignment. |
+| Update Story Points | Samuel | Done| Assign story points to user stories to be implemented in Sprint 4. |
+| Track Pull Request Reviews | Adriana | Done| Track quality of PR reviews and ensure teammates provide meaningful and constructive feedback on pull requests. |
+| Track Documentation | Oceane | Done | Ensure all documentation is completed. Fairly assign documentation tasks, including Release 2 PowerPoint sections and additional wiki updates. |
+| Implement Design Patterns | ~~Khujista~~ Steven | Done | Decide where selected design patterns will be implemented and guide teammates assigned to related issues. |
+| Track Agile Planning | Jenna | Done | Ensure teammates stay on track, prioritize dependency-heavy stories, close PRs efficiently, and maintain a proper burndown chart. |
+| User Stories Sprint 5 | Jammie | Done | Break down Sprint 5 user stories into smaller tasks, identify dependencies, and add UI mockups when necessary. |
+| Track UI Mockups | Aidana | Done | Ensure UI mockups align with user stories and are properly linked in GitHub issues for the current sprint and Release 3. Update or reassign if needed. |
+| Implement Usability Testing | Ella | Done | Ensure usability testing aligns with feedback, recruit volunteers, select a testing tool, and assign responsibilities as needed. |
+| Track System/UI Tests & Bug Reports | Steven | Done | Ensure required tests are implemented and that bug reports are treated as regular tasks with assigned story points. |
+| Acceptance Tests | Ibti | Done | Write detailed acceptance tests and ensure proper validation and approval. |
+| Refactoring Setup/Tracking | Yuna & Samuel | Done | Track refactoring needs, coordinate assignments, and ensure dedicated refactoring pull requests are created. |
+| Plan TODO Sprint 5 | Ella & Adriana | Done | Plan Sprint 5 tasks in GitHub Projects with proper breakdown, prioritization, and assignment. |
 
 ### Challenges & Adjustments 
 
+
+
 ### Burndown
+
+<img width="695" height="349" alt="image" src="https://github.com/user-attachments/assets/97a06ea6-7f10-4050-a4a6-556a4feb3188" />
+
 
 ### Retrospective 
 
@@ -214,12 +219,12 @@ Goal: Focus on implementing everything that is related to the indoors mapping. A
 | US-3.3  |  Identify the location of my upcoming event |   Ongoing | | [US-3.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/18) |
 | US-3.5  |  Generate the Directions to my Next Event |   Ongoing  | | [US-3.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/20) |
 | 151  |  Collect Floor Maps |   Ongoing | | [Issue 151](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/151) |
-| US-5.1 | Locate rooms from both campuses (Loyola and SGW) |  |  | [US-5.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/21) |
-| US-5.2 | Generate the shortest path directions |  |  | [US-5.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/22) |
-| US-5.3 | Display specialized directions for students with disabilities |  |  | [US-5.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/23) |
-| US-5.4 | Highlight indoor points of interest |  |  | [US-5.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/24) |
-| US-5.5 | Display directions between rooms in different floors |  |  | [US-5.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/25) |
-| US-5.6 | Display indoor directions between buildings on the same campus |  |  | [US-5.6](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/26) |
+| US-5.1 | Locate rooms from both campuses (Loyola and SGW) | Not Started  |  | [US-5.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/21) |
+| US-5.2 | Generate the shortest path directions | Not Started |  | [US-5.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/22) |
+| US-5.3 | Display specialized directions for students with disabilities | Not Started |  | [US-5.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/23) |
+| US-5.4 | Highlight indoor points of interest | Not Started |  | [US-5.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/24) |
+| US-5.5 | Display directions between rooms in different floors | Not Started |  | [US-5.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/25) |
+| US-5.6 | Display indoor directions between buildings on the same campus | Not Started |  | [US-5.6](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/26) |
 
 ### Challenges & Adjustments 
 
