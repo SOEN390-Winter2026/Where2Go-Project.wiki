@@ -111,27 +111,38 @@ The sunburst chart and the file breakdown at the bottom show that we’ve basica
 
 ### SonarQube
 
+The codebase grew by a lot in Sprint 4, more than doubling in lines of code (from 2,554 to 5,528) and files (from 15 to 37), reflecting the significant feature work completed during this release. Security and reliability remain strong, with 0 vulnerabilities, 0 bugs, and an A rating across both categories. One unreviewed security hotspot exists in the overall codebase, which will be addressed in a future sprint.
+Complexity has scaled proportionally with the codebase size, where the cyclomatic complexity increased from 220 to 714 and cognitive complexity from 116 to 373. Technical debt rose from 2h 7min to 6h 8min, driven by an increase in code smells (55 to 82), most of which are convention-level issues. This is because the features we added were more advanced than previous ones, and with more code arrives more code smells despite having addressed previous ones. Maintainability remains rated A with zero effort needed to maintain that rating, and duplication stays at 0.0% throughout.
+Test coverage dipped slightly from 97.58% to 94.6%, still a good result given the significant volume of new code added. The comment ratio also decreased (6.0% to 3.5%), which is worth keeping an eye on as the codebase continues to grow.
+
+<img width="635" height="349" alt="image" src="https://github.com/user-attachments/assets/ec8d151e-753a-4a77-a084-c96645528b0d" />
+
+<img width="663" height="443" alt="image" src="https://github.com/user-attachments/assets/8fdc70ea-a1cd-4b3a-9ff6-79482c304ad9" />
+
+<img width="542" height="321" alt="image" src="https://github.com/user-attachments/assets/46dc02bc-b025-4d1a-81c6-381725cf151b" />
+
+
 | Metric | Value |
 |---|---|
-| Lines of Code |  |
-| Total Lines |  |
-| Files |  |
-| Functions |  |
-| Statements |  |
-| Comment Lines |  |
-| Documentation (Comments %) |  |
-| Duplication Density |  |
-| Duplicated Lines |  |
-| Cyclomatic Complexity |  |
-| Cognitive Complexity |  |
-| Technical Debt |  |
-| Security Vulnerabilities |  |
-| Security Hotspots |  |
-| Bugs |  |
-| Code Smells (Convention Violations) |  |
-| Reliability Rating |  |
-| Security Rating | |
-| Maintainability Rating |  |
+| Lines of Code | 5,528 |
+| Total Lines | 6,093 |
+| Files | 37 |
+| Functions | 278 |
+| Statements | 979 |
+| Comment Lines | 199 |
+| Documentation (Comments %) | 3.5% |
+| Duplication Density | 0.0% |
+| Duplicated Lines | 0 |
+| Cyclomatic Complexity | 714 |
+| Cognitive Complexity | 373 |
+| Technical Debt | 6h 8min |
+| Security Vulnerabilities | 0 |
+| Security Hotspots | 1 |
+| Bugs | 0 |
+| Code Smells (Convention Violations) | 82 |
+| Reliability Rating | A |
+| Security Rating | A |
+| Maintainability Rating | A |
 
 ### Addressing Technical Debt, Code Convention Violations & Security Vulnerabilities
 
@@ -162,16 +173,16 @@ The sunburst chart and the file breakdown at the bottom show that we’ve basica
 
 The table below tracks the evolution of key SonarQube metrics across all sprints. Sprints 1 and 2 had no data as the tools were not yet configured.
 
-| Metric | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 |
-|---|---|---|---|---|
-| Lines of Code | N/A | N/A | 2,554 |  |
-| Files | N/A | N/A | 15 |  |
-| Documentation (Comments %) | N/A | N/A | 6.0% |  |
-| Duplication Density | N/A | N/A | 0.0% |  |
-| Cyclomatic Complexity | N/A | N/A | 220 |  |
-| Cognitive Complexity | N/A | N/A | 116 |  |
-| Technical Debt | N/A | N/A | 2h 7min |  |
-| Security Vulnerabilities | N/A | N/A | 0 |  |
-| Code Smells | N/A | N/A | 55 |  |
-| Bugs | N/A | N/A | 0 |  |
-| Test Coverage (Codecov) | N/A | N/A | 97.58% |  |
+| Metric | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 |
+|---|---|---|---|---|---| 
+| Lines of Code | N/A | N/A | 2,554 | 5,528 | |
+| Files | N/A | N/A | 15 | 37 | |
+| Documentation (Comments %) | N/A | N/A | 6.0% | 3.5% | |
+| Duplication Density | N/A | N/A | 0.0% | 0.0% | |
+| Cyclomatic Complexity | N/A | N/A | 220 | 714 | |
+| Cognitive Complexity | N/A | N/A | 116 | 373 | |
+| Technical Debt | N/A | N/A | 2h 7min | 6h 8min | |
+| Security Vulnerabilities | N/A | N/A | 0 | 0 | |
+| Code Smells | N/A | N/A | 55 | 82 | | 
+| Bugs | N/A | N/A | 0 | 0 | |
+| Test Coverage (Codecov) | N/A | N/A | 97.58% | 94.6% | |
