@@ -86,7 +86,7 @@ In general, for our project, we have opted to ensure the usage of high contrast 
 ## 5.5 Display directions between rooms in different floors [US-5.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/25)
 <img width="657" height="639" alt="5 5" src="https://github.com/user-attachments/assets/a9a94f8e-bdc2-4e85-946f-f852f7fb0159" />
 
-## 6.2 Distinguish POIs from Campus Buildings [US- 6.2] (https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/30)
+## 6.2 Distinguish POIs from Campus Buildings [US- 6.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/30)
 <img width="657" height="639" alt="Frame 25" src="https://github.com/user-attachments/assets/5d17c05c-eef6-40bb-9fb9-e85d457d6393" />
 
 # Additional UI mockup ideas
