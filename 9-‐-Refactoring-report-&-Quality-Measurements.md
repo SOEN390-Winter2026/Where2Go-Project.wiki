@@ -153,11 +153,16 @@ The sunburst chart and the file breakdown at the bottom show that we've basicall
 
 ### Codecov
 
-<img width="1657" height="544" alt="image" src="https://github.com/user-attachments/assets/f459c54d-673d-4422-818f-c56628915762" />
+Overall Coverage Result: 
+<img width="773" height="365" alt="image" src="https://github.com/user-attachments/assets/472709a0-974a-4249-a933-d63fea332447" />
 
-<img width="1546" height="844" alt="image" src="https://github.com/user-attachments/assets/e36777d0-f121-4f39-a538-e4fc835cbd22" />
+Coverage Result per File:
+<img width="757" height="783" alt="image" src="https://github.com/user-attachments/assets/b700b2cb-6c15-4751-95ab-bcaddca4303a" />
 
-<img width="1539" height="867" alt="image" src="https://github.com/user-attachments/assets/499e0e2c-4737-47aa-8320-266de0fb63df" />
+Pull Request Coverage Percentage:
+<img width="770" height="867" alt="image" src="https://github.com/user-attachments/assets/ca2a8770-ba19-4dda-9f87-4e88f2cd7670" />
+
+
 
 
 # Sprint 5
