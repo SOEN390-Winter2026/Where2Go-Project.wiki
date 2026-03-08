@@ -1,8 +1,24 @@
 # Sprint 1
-N/A
+SonarQube and CodeCov had not been set up at this point. This sprint was about documentation, and basic repo set up, so there was no refactoring involved.
+
+| Refactoring Type | Commit | Reasons |
+|---|---|---|
+| N/A | N/A | N/A |
 # Sprint 2
-N/A
+SonarQube and CodeCov had been set up at the end of the sprint. Thus, no data had been collected. There was also no refactoring done due to tasks being accomplished extremely late and being moved to the next sprint.
+
+| Refactoring Type | Commit | Reasons |
+|---|---|---|
+| N/A | N/A | N/A |
 # Sprint 3
+## Refactoring
+
+| Refactoring Type | Commit | Reasons |
+|---|---|---|
+| Refactor Slider to fetch with Pressable | [GitHubCommitLink](https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/92c3fd11ab8d43ba529161930cf17dcca57639f8) | The slider for POIs was struggling to properly fetch them, sometimes fetching while sliding instead of when it comes to a stop. A button has been added to have better control of the POIs loading. |
+
+
+## Quality Measurements
 
 ### SonarQube
 
@@ -22,6 +38,47 @@ Below is the overall conclusion of the report.
 
 <img width="664" height="329" alt="image" src="https://github.com/user-attachments/assets/091d5ac7-d24c-4c7c-870b-704f0c23c471" />
 
+The following table summarizes the key metrics recorded at the end of Sprint 3, as reported by SonarQube:
+
+| Metric | Value |
+|---|---|
+| Lines of Code | 2,554 |
+| Total Lines | 2,859 |
+| Files | 15 |
+| Functions | 93 |
+| Statements | 342 |
+| Comment Lines | 163 |
+| Documentation (Comments %) | 6.0% |
+| Duplication Density | 0.0% |
+| Duplicated Lines | 0 |
+| Cyclomatic Complexity | 220 |
+| Cognitive Complexity | 116 |
+| Technical Debt | 2h 7min (0.2% ratio) |
+| Security Vulnerabilities | 0 |
+| Security Hotspots | 1 |
+| Bugs | 0 |
+| Code Smells (Convention Violations) | 55 (4 Medium, 52 Low) |
+| Reliability Rating | A |
+| Security Rating | A |
+| Maintainability Rating | A |
+
+### Addressing Technical Debt, Code Convention Violations & Security Vulnerabilities
+
+#### Technical Debt & Code Violation
+| PR / Commit | Description |
+|---|---|
+| [GithubLink](https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/cf7ade94db908b925bc0332e959ef76e877e38c5) | Props Validation to SideLeftBar.js |
+| [GithubLink](https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/aa2e3ec439e149a794624017d8be822108e9d3ef) | Removing Dead Code in App.js |
+| [GithubLink](https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/30789db70710ba4628022819860a76b2838bed2e) | Remove Duplicate Code in OutdoorDirection.js |
+| [GithubLink](https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/36e5f5743f22005960b4bedba069daf2d2d8e8e0) | Props Validation to Login.js |
+| [GithubLink](https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/6813cab136726d9ce1aa4baeb7b5ca5412a2b8d8) | Remove Unused Imports from OutdoorDirection.js |
+
+#### Security Vulnerabilities
+| PR / Commit | Description |
+|---|---|
+| [GithubLink](https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/22edc11b119eaa034110066995ec9a1b06175f36) | Remove Regex Vulnerability in OutdoorDirection.js |
+| [GithubLink](https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/c337daa9c550528302686e8de471c675ed1dce80) | Remove .env (API key) that was accidentally committed previously |
+
 ### Codecov
 
 For all implementations of features in Sprint 3, unit tests are done and CodeCov has been constantly analyzing test cases for every pull request. Unit tests are implemented upon implementing each user story. Therefore, each code file has designated test files. As shown in the dashboard, we hit an overall coverage of 97.58%, which is a huge win for the team. If you look at the trend graph, there’s a massive spike around mid-February where we finally integrated all our test cases into the PR workflow. We made it a rule that every user story had to have a matching test file before merging, and the data shows we actually stuck to it.
@@ -40,6 +97,54 @@ The sunburst chart and the file breakdown at the bottom show that we’ve basica
 
 # Sprint 4
 
+## Refactoring
+|Refactoring Type|Commit|Reasons|
+|------|----|-----|
+|Extract Component| https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/1f7c69fc6a25b3032d53d9670492d855a726ff29#diff-aba4ea778fd26cdb6a910d348851858bbffa726734e86e19e090db141e47a6f6 | App.js class was bloated by the map rendering logic. Moved Map rendering logic to a separate Map.js class |
+|Rename Variable | https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/0c50fe12dcf57d0624c522afd8d248f68eda145d | Sonarqube checks didn't pass because of a variable named "Map". Changed "Map" to "CampusMap" |
+|Extract Method | https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/4c636041ecc463dc78fff963453d97e1578b7eef | parseEventLocation had high cognitive complexity (20 vs SonarQube limit 15). Logic was moved into three helpers: lookupBuildingByNameOrCode, lookupBuildingInChunks, and lookupBuildingByAddress. This simplifies the main function and makes each step clearer. |
+| Extract Method | https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/747b34712a2099483ad06c0d680f83edf98cf69d | `CalendarPage.js` restore logic exceeded 4 levels of nesting. Extracted `getValidCalendarIds` and `fetchCalendarsIfPermitted` as module-level helpers to flatten the structure and satisfy the max-depth lint rule. |
+
+> The Extract Method refactoring above directly reduced the cognitive complexity issue flagged in Sprint 3's SonarQube report. See the [Sprint 3 Quality Measurements](#quality-measurements) section for the baseline complexity values.
+
+## Quality Measurements
+
+### SonarQube
+
+| Metric | Value |
+|---|---|
+| Lines of Code |  |
+| Total Lines |  |
+| Files |  |
+| Functions |  |
+| Statements |  |
+| Comment Lines |  |
+| Documentation (Comments %) |  |
+| Duplication Density |  |
+| Duplicated Lines |  |
+| Cyclomatic Complexity |  |
+| Cognitive Complexity |  |
+| Technical Debt |  |
+| Security Vulnerabilities |  |
+| Security Hotspots |  |
+| Bugs |  |
+| Code Smells (Convention Violations) |  |
+| Reliability Rating |  |
+| Security Rating | |
+| Maintainability Rating |  |
+
+### Addressing Technical Debt, Code Convention Violations & Security Vulnerabilities
+
+#### Technical Debt & Code Convention Violations
+| PR / Commit | Description |
+|---|---|
+|  |  |
+
+#### Security Vulnerabilities
+| PR / Commit | Description |
+|---|---|
+|  |  |
+
 ### CodeCov
 
 <img width="776" height="371" alt="image" src="https://github.com/user-attachments/assets/7654f540-08d7-4d95-b182-1819dc4d4e75" />
@@ -48,10 +153,25 @@ The sunburst chart and the file breakdown at the bottom show that we’ve basica
 
 <img width="764" height="897" alt="image" src="https://github.com/user-attachments/assets/bd530735-62d9-45ef-9474-d3a4c8eaccb1" />
 
+# Sprint 5
 
-|Refactoring Type|Commit|Reasons|
-|------|----|-----|
-|Extract Component| https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/1f7c69fc6a25b3032d53d9670492d855a726ff29#diff-aba4ea778fd26cdb6a910d348851858bbffa726734e86e19e090db141e47a6f6 | App.js class was bloated by the map rendering logic. Moved Map rendering logic to a separate Map.js class |
-|Rename Variable | https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/0c50fe12dcf57d0624c522afd8d248f68eda145d | Sonarqube checks didn't pass because of a variable named "Map". Changed "Map" to "CampusMap" |
-|Extract Method | https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/4c636041ecc463dc78fff963453d97e1578b7eef | parseEventLocation had high cognitive complexity (20 vs SonarQube limit 15). Logic was moved into three helpers: lookupBuildingByNameOrCode, lookupBuildingInChunks, and lookupBuildingByAddress. This simplifies the main function and makes each step clearer. |
-| Extract Method | https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/747b34712a2099483ad06c0d680f83edf98cf69d | `CalendarPage.js` restore logic exceeded 4 levels of nesting. Extracted `getValidCalendarIds` and `fetchCalendarsIfPermitted` as module-level helpers to flatten the structure and satisfy the max-depth lint rule. |
+
+---
+
+# Metrics Evolution Chart
+
+The table below tracks the evolution of key SonarQube metrics across all sprints. Sprints 1 and 2 had no data as the tools were not yet configured.
+
+| Metric | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 |
+|---|---|---|---|---|
+| Lines of Code | N/A | N/A | 2,554 |  |
+| Files | N/A | N/A | 15 |  |
+| Documentation (Comments %) | N/A | N/A | 6.0% |  |
+| Duplication Density | N/A | N/A | 0.0% |  |
+| Cyclomatic Complexity | N/A | N/A | 220 |  |
+| Cognitive Complexity | N/A | N/A | 116 |  |
+| Technical Debt | N/A | N/A | 2h 7min |  |
+| Security Vulnerabilities | N/A | N/A | 0 |  |
+| Code Smells | N/A | N/A | 55 |  |
+| Bugs | N/A | N/A | 0 |  |
+| Test Coverage (Codecov) | N/A | N/A | 97.58% |  |
