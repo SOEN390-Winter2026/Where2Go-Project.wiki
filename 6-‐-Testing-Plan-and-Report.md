@@ -120,7 +120,6 @@ Integration behavior – ensuring that UI components, map views, and panels work
 Features that depend on real GPS signals, device permissions, or Google Maps rendering are difficult to fully test with unit tests. These are instead validated through Maestro E2E tests, where real user-like behavior is simulated on an emulator or simulator.
 
 
-![ScreenRecording2026-02-27155335-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/61ac2101-803b-497f-b4b6-fad88b240d8c)
 
 ### User Story 1.1: View different campus maps and User Story 1.2: Distinguish campus buildings from city buildings
 ![distinguish-capus-buildings-and-campuses-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/f58f1ee6-3faa-47e1-affb-17bf24e6ea1f)
@@ -133,6 +132,9 @@ Features that depend on real GPS signals, device permissions, or Google Maps ren
 
 ### User Story 2.2: Using current location as starting point
 ![set-current-location-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/e8cdc8c3-e6ad-4bc0-aba0-4668b3e32217)
+
+### US-2.3 : Viewing standard transport and Shuttle bus
+![ScreenRecording2026-02-27155335-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/61ac2101-803b-497f-b4b6-fad88b240d8c)
 
 ### User Story 6.1: Search POI by distance range
 ![poipanel-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/afc697f2-2336-4dad-9fe8-8f6efdf7c1e4)
