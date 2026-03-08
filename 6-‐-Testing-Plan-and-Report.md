@@ -136,6 +136,16 @@ Features that depend on real GPS signals, device permissions, or Google Maps ren
 ### US-2.3 : Viewing standard transport and Shuttle bus
 ![ScreenRecording2026-02-27155335-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/61ac2101-803b-497f-b4b6-fad88b240d8c)
 
+### User Story 3.1 : Generate Directions to my next class
+![3 1maestro](https://github.com/user-attachments/assets/03833dae-369f-41c9-906a-562d150fa548)
+
+### User Story 3.2 : View upcoming events from multiple calendars
+
+### User Story 3.3 : Identify the location of my upcoming event
+
+### User Story 3.4 : Save the calendars from Google Calendar
+![3 4maestro](https://github.com/user-attachments/assets/e72e614f-d3f3-43fc-9764-71535c7d91ad)
+
 ### User Story 6.1: Search POI by distance range
 ![poipanel-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/afc697f2-2336-4dad-9fe8-8f6efdf7c1e4)
 
