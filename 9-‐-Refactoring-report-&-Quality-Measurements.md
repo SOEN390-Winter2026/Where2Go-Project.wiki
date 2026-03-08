@@ -40,6 +40,15 @@ The sunburst chart and the file breakdown at the bottom show that we’ve basica
 
 # Sprint 4
 
+### CodeCov
+
+<img width="776" height="371" alt="image" src="https://github.com/user-attachments/assets/7654f540-08d7-4d95-b182-1819dc4d4e75" />
+
+<img width="901" height="883" alt="image" src="https://github.com/user-attachments/assets/2d475b7b-50b7-4082-b721-e16d82859b95" />
+
+<img width="764" height="897" alt="image" src="https://github.com/user-attachments/assets/bd530735-62d9-45ef-9474-d3a4c8eaccb1" />
+
+
 |Refactoring Type|Commit|Reasons|
 |------|----|-----|
 |Extract Component| https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/1f7c69fc6a25b3032d53d9670492d855a726ff29#diff-aba4ea778fd26cdb6a910d348851858bbffa726734e86e19e090db141e47a6f6 | App.js class was bloated by the map rendering logic. Moved Map rendering logic to a separate Map.js class |
