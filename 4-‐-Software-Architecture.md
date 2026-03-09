@@ -61,6 +61,19 @@ Overall, this design pattern allows the application to easily switch between dif
 
 We decided to use the Facade pattern because the application relies on multiple services, such as the Google Maps API, Google Calendar API etc. where each has its own methods. By using the Facade pattern, all complex APIs are hidden behind one simple interface (facade class). This allows the application to use external services without needing to know how they work internally, therefore the code becomes easier to read and maintain, since any changes to an API only require updates to the facade class. This also reduces coupling between components, making the system easier to extend. 
 
+/root
+├── App.js                     <-- Client (uses routeServices)
+├── /services                  <-- Facades
+│   ├── routeServices.js       
+│   └── eventServices.js
+└── /strategies                
+    ├── NavigationStrategy.js  
+    ├── DefaultStrategy.js
+    ├── ShuttleStrategy.js
+    ├── TransitStrategy.js
+    └── WalkingStrategy.js
+
+
 # **EXTERNAL LIBRARIES**
 
 **Location Services Investigated libraries:**
