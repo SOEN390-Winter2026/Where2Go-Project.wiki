@@ -156,6 +156,8 @@ Test coverage dipped slightly from 97.58% to 94.6%, still a good result given th
 
 ### CodeCov
 
+Throughout Release 2, a lot of features have been implemented, which increased the number of unit tests to be done for each feature. From 73 tests in Release 1 to 373 tests in Release 2, this indicates that there were a lot of work done in the project. In additional, the coverage percentage has stayed close to a 100%, meaning that as features are being implemented, unit tests are also generated to verify each function to work.
+
 <img width="776" height="371" alt="image" src="https://github.com/user-attachments/assets/7654f540-08d7-4d95-b182-1819dc4d4e75" />
 
 <img width="901" height="883" alt="image" src="https://github.com/user-attachments/assets/2d475b7b-50b7-4082-b721-e16d82859b95" />
