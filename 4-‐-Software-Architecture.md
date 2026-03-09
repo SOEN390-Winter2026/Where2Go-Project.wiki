@@ -53,6 +53,8 @@ We decided to use Strategy pattern because the application needs to support mult
 By using a strategy pattern, each navigation method is placed in its own class. This helps keep the routing logic well organized and avoids long and complex if-else statements. Although each of these methods uses different logic, they all have the same common method/objective which is finding directions from one place to another. 
 Overall, this design pattern allows the application to easily switch between different navigation methods at runtime, making the system easier to read, understand and maintain.
 
+Related PR: https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/212
+
 <img width="1173" height="912" alt="Gemini_Generated_Image_jazlu9jazlu9jazl" src="https://github.com/user-attachments/assets/924381ea-f324-486f-90b3-e4d2caff0d32" />
 
 
