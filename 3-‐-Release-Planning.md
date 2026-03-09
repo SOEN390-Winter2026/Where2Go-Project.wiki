@@ -154,11 +154,11 @@ Start doing:
 - Generate burndown before each meeting (3x week). This is to help the team keep track of how we are currently doing. Before each meeting, the team lead will generate the current burndown chart so the team can visualize how well or how bad we are doing. This is in hopes it will help team members start and finish their tasks earlier.
 
 Stop doing:
-- STOP WRITING NEW CODE NEAR END OF SPRINTS. 3 days before an important deadline such as end of sprint or end or release, no new code should be written. We want to reserve this area for refactoring, tests writing and wrapping up PRs. This was mentioned during the previous sprint's retrospective, but it wasn't respected. It has to be changed for the next sprint.
-- Last minute work. This has to be repeated since it was not respected. Some of the work has been initiated last minute, and it was hard to merge onto main because of the time constraint. **This should be avoided at all costs for the next sprints**.
+- STOP WRITING NEW CODE NEAR END OF SPRINTS. 3 days before an important deadline such as end of sprint or end or release, no new code should be written. We want to reserve this area for refactoring, tests writing and wrapping up PRs. This was mentioned during the previous sprint's retrospective, but it wasn't respected. It has to be changed for the next sprint. 
+- Last minute work. This has to be repeated since it was not respected. Some of the work has been initiated last minute, and it was hard to merge onto main because of the time constraint. **This should be avoided at all costs for the next sprints**.  ->  Created Google Sheets doc to help the team members who need assistance with time management and overall organization.
 
 Do more of:
-- Comment on PRs. The comments on PRs have increased, but they are still not enough. We need to see more interactions on the pull requests. We also need to move every vocal conversation into a PR comment format to display what was being talked about.
+- Comment on PRs. The comments on PRs have increased, but they are still not enough. We need to see more interactions on the pull requests. We also need to move every vocal conversation into a PR comment format to display what was being talked about. -> We encourage the team to use the #prs channel only to send their PR link and link the reviewers, and keep all other discussion on the PRs themselves.
 - SCRUM BOARD UPDATED MORE OFTEN. This affects the burndown chart and if a task is completed and in main, but not displayed on the SCRUM board, then it means that the burndown chart will be problematic. We have to have an accurate chart, and that is achieved by keeping the SCRUM board updated at all times.
 - Keep better track of sprint subtasks. Initially, we had assigned sub-tasks for sprint 3 (view subtask table). We want to make sure that those are being done, so we are asking the team members to keep track of the new ones that will come out for the next sprint.
  
@@ -200,14 +200,46 @@ Goal: Have all resources ready for implementation of indoors mapping and directi
 
 ### Challenges & Adjustments 
 
+After finishing Sprint 4, the team held a retrospective to discuss what went well and what needs to change going into Sprint 5. On the positive side, communication and collaboration have been noticeably stronger this sprint. Team members have been tagging multiple reviewers on pull requests, keeping track of their own PRs, and consistently linking issues to their corresponding PRs. These habits have contributed to a smoother workflow and should be maintained.
 
+That said, a few challenges came up that need to be addressed. Attendance at meetings has occasionally been an issue, and more importantly, absent members have not always been sending updates to the team. Since our meetings include standups, missing one without any communication makes it difficult for the team to have insight on the progress of the project. Going forward, sending a Discord update when unable to attend is a firm expectation. On the technical side, the team has identified that commit history has become cluttered on some branches. As the codebase grows, this makes it harder to trace changes clearly. We have agreed to adopt a squash commit rule for branches with more than 4 commits before merging into main.
+
+Finally, documentation and wiki work has repeatedly been left to the last minute, resulting in rushed and lower-quality output. For Sprint 5, documentation tasks will be tracked more actively and treated with the same priority as development tasks, with work distributed across the sprint rather than concentrated at the end.
 
 ### Burndown
 
 <img width="695" height="349" alt="image" src="https://github.com/user-attachments/assets/97a06ea6-7f10-4050-a4a6-556a4feb3188" />
 
+- Total Story Points: 180.0
+- Completed Points (Sprint Velocity): 164.0
+- Remaining Points: 16.0
+- Progress: 91% by story points
 
 ### Retrospective 
+
+Keep doing:
+
+- Communication: The team has been communicating well throughout the sprint, whether it's asking for help, sharing updates, or letting the team know about blocks early. This should be maintained because it keeps everyone aligned and prevents issues from going unnoticed for too long.
+- PR reviews, assigning multiple people as reviewers: Tagging multiple reviewers on pull requests has been a good habit. It ensures that more than one person is familiar with the changes being made, speeds up the review process, and leads to better feedback overall. Adding additional people when someone is unavailable has also been very helpful in getting the PRs to main faster. It is efficient work.
+- Keeping track of your PR: PR owners have been doing a better job of following up on their open pull requests. This is important because an unattended PR blocks progress for everyone depending on that feature.
+- Linking your issue to your PR: Connecting the relevant GitHub issue to its corresponding pull request has been done consistently. This keeps the project board accurate and makes it easy to trace what work is being done and why. This should continue without exception.
+
+Start doing:
+
+- Squash commits when you have more than 4: When a branch accumulates more than 4 commits, it should be squashed before merging into main. This keeps the commit history clean and readable for the whole team. A long list of small or redundant commits makes it harder to understand the history of changes and should be avoided going forward.
+
+Stop doing:
+
+- Not sending an update when you cannot attend a meeting: If you are unable to attend a meeting, it is your responsibility to send a written update to the team. Our meetings include standups, and missing one without any communication leaves the team without visibility into your progress. This is not acceptable and regardless of the reason for your absence, a quick message in Discord with your task status is the minimum expectation.
+
+Do more of:
+
+- Sending your update when you miss a meeting: This is related to the point above and worth reiterating. If you cannot attend, do not wait for someone to ask you. It should be your responsibility to share your update so the team can continue their standup without gaps.
+- Keeping track of wiki and documentation tasks: Documentation has not been getting the same attention as development tasks. Wiki pages and documentation are part of the sprint workload and should be treated as such. Team members should be actively aware of what documentation tasks are assigned to them and ensure they are completed on time, just like any other task. -> For this, when we send a document in the Discord server, we request for all team members to react to the message, else the team lead will go check up with them in direct messages.
+
+Do less of:
+
+- Last minute wiki work: Documentation that is left to the last minute ends up being rushed, incomplete, or inaccurate. This has been an issue in previous sprints and needs to stop. Wiki and documentation tasks should be started early and updated progressively throughout the sprint, not all at once the night before a deadline. -> We intend to send more reminders for the team to do their tasks.
 
 
 # Sprint 5 Summary
@@ -233,6 +265,8 @@ Goal: Focus on implementing everything that is related to the indoors mapping. A
 ### Retrospective 
 
 # Sprint 6 Summary
+
+Goal: Refactoring all required code and finishing up what is left for indoor navigation if tasks have been moved from Sprint 5.
 
 ### Challenges & Adjustments 
 
