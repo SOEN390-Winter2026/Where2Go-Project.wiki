@@ -166,6 +166,9 @@ Features that depend on real GPS signals, device permissions, or Google Maps ren
 ![poidirections-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/bf2edf8d-5374-4a72-b2ae-e21b875172c4)
 
 # Usability Testing
+
+### Sprint 3
+
 ## 6.5.1 Metrics
 To evaluate the usability of our campus navigation app, we will use the following metrics:
 
@@ -204,5 +207,77 @@ The application will be distributed using Expo Go in tunnel mode, allowing parti
 
 ## 6.5.3 User Group Characteristics
 Participants will primarily consist of Concordia University students, as they represent the main target audience of the Campus Guide application. The study will include 5–7 participants with a mix of technical and non-technical backgrounds to ensure diverse usability feedback.
+
+### Sprint 4
+
+Testing Metrics, Tasks given to users and tools used have been changed from sprint 3 to sprint 4.
+
+## Metrics
+
+Task completion rate:
+Measures the percentage of participants who successfully completed a task.
+
+Task failure rate:
+Measures the percentage of participants who were unable to complete a task.
+
+Time on task:
+Measures how long participants took to complete each task.
+
+Click interactions:
+Used to observe where users interacted with the interface and how they navigated through the tasks.
+
+System Usability Scale (SUS):
+Participants answered a SUS questionnaire after completing the tasks to evaluate the overall usability of the application.
+
+## Tool
+
+Usability testing was conducted using Useberry. This platform allows task-based usability testing with session recordings, click tracking, and post-test surveys.
+Participants accessed the deployed version of the Where2Go web application and completed the assigned tasks directly in their browser. The platform recorded user interactions, completion rates, and time spent on each task.
+Some limitations were observed when interacting with some elements. These limitations affected some interactions, especially when selecting buildings for directions. Despite this, the platform still provided useful insights into user behavior.
+
+## User Group Characteristics
+The usability test involved five participants.
+Participants were students who regularly use web applications and digital tools. Since the Where2Go app is designed to help students navigate Concordia campuses, this group represents the intended users.
+
+## Test Results
+
+Open analytics: Explore the app freely
+
+Participants were asked to freely explore the app so we could observe what feels intuitive for new users. They took 1m40s on average for this. Based on the “Interactive Clicks” analytics, one key insight from this section is that without any explanation, the POI feature did not feel intuitive to users as they struggled to load them. They took 53 seconds on this feature but only clicked 16 times. The clicks were only concentrated on the “Load” button after selecting a range
+
+Task 1: Toggle Campus Switch
+
+Participants were asked to switch to the Loyola campus and open the information panel for any building.
+Users were generally able to locate the campus switch and interact with the map without difficulty. Participants naturally clicked on buildings to view their information panels, suggesting that the map interaction is intuitive.
+
+Task 2: Outdoor Directions
+
+Participants were asked to get directions from the Hall Building to JMSB.
+This task had the lowest success rate. Several users attempted the task but were unable to fully complete it. The average time spent on this task was approximately 1 minute and 47 seconds. Session recordings showed that users expected to select buildings directly on the map to generate directions automatically without opening the directions panel, but we didn’t implement it that way.
+
+Task 3: Access Calendar
+
+Participants were asked to open the calendar panel and connect to Google Calendar.
+All five participants successfully completed this task. The average completion time was about three seconds, indicating that the feature was easy to find and use.
+
+Task 4: Points of Interest Feature
+
+Participants were asked to use the POI feature to find nearby points of interest.
+Three out of five participants completed the task successfully, resulting in a 60 percent completion rate. The average time spent on the task was approximately 49.7 seconds. Some users explored the interface before understanding the workflow, suggesting that the feature could benefit from clearer visual guidance.
+
+SUS Results
+
+Participants completed the System Usability Scale questionnaire after finishing the tasks.
+The final SUS score was 69 out of 100. This corresponds to a grade of B and an adjective rating of “Okay.”
+result indicates that the Where2Go interface is average and still has room for improvement.
+
+## Analysis and Actions
+The usability test highlighted several strengths and areas for improvement.
+Users interacted comfortably with the map interface and were able to explore buildings naturally. This indicates that the map works well as the central interface element.
+The calendar feature performed very well and was easy for participants to discover. The current menu structure appears to support this feature effectively.
+The directions feature caused the most difficulty. Participants attempted to generate directions but were not always able to trigger the intended interaction. Improving the reliability of this workflow should be a priority.
+The points of interest feature worked for some users but required additional exploration for others. Improving visual feedback and making the filtering workflow clearer could help users understand the feature more quickly.
+Future improvements will focus on clarifying the POI workflow and ensuring that the directions feature works in a way that is intuitive for the users. 
+
 
 
