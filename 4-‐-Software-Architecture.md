@@ -53,6 +53,10 @@ We decided to use Strategy pattern because the application needs to support mult
 By using a strategy pattern, each navigation method is placed in its own class. This helps keep the routing logic well organized and avoids long and complex if-else statements. Although each of these methods uses different logic, they all have the same common method/objective which is finding directions from one place to another. 
 Overall, this design pattern allows the application to easily switch between different navigation methods at runtime, making the system easier to read, understand and maintain.
 
+<img width="1173" height="912" alt="Gemini_Generated_Image_jazlu9jazlu9jazl" src="https://github.com/user-attachments/assets/924381ea-f324-486f-90b3-e4d2caff0d32" />
+
+
+
 ##  **Facade Pattern**
 
 We decided to use the Facade pattern because the application relies on multiple services, such as the Google Maps API, Google Calendar API etc. where each has its own methods. By using the Facade pattern, all complex APIs are hidden behind one simple interface (facade class). This allows the application to use external services without needing to know how they work internally, therefore the code becomes easier to read and maintain, since any changes to an API only require updates to the facade class. This also reduces coupling between components, making the system easier to extend. 
