@@ -143,6 +143,9 @@ Features that depend on real GPS signals, device permissions, or Google Maps ren
 ### User Story 2.4 : Display chosen route on map overlay
 ![ScreenRecording2026-03-08212035-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/c94a0e35-0be8-4d9c-88e8-3a0e16e556f8)
 
+### User Story 2.5 : Handling unavailable routes
+![ScreenRecording2026-02-27155447-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/eeaa04e1-72bc-44ad-bbea-66e6ba4444b8)
+
 
 ### User Story 3.1 : Generate Directions to my next class
 ![3 1maestro](https://github.com/user-attachments/assets/03833dae-369f-41c9-906a-562d150fa548)
