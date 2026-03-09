@@ -124,6 +124,10 @@ Features that depend on real GPS signals, device permissions, or Google Maps ren
 ### User Story 1.1: View different campus maps and User Story 1.2: Distinguish campus buildings from city buildings
 ![distinguish-capus-buildings-and-campuses-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/f58f1ee6-3faa-47e1-affb-17bf24e6ea1f)
 
+### User Story 1.3 : Enable current location on the map
+
+![ScreenRecording2026-03-08232417-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/f7f67656-d05d-4c69-8d76-a293a2f6a640)
+
 ### User Story 1.4: View detailed building information
 ![view-building-info-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/e0e897d3-377a-4016-a371-8222c8ded300)
 
@@ -135,6 +139,10 @@ Features that depend on real GPS signals, device permissions, or Google Maps ren
 
 ### User Story 2.3 : Viewing standard transport and Shuttle bus
 ![ScreenRecording2026-02-27155335-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/61ac2101-803b-497f-b4b6-fad88b240d8c)
+
+### User Story 2.4 : Display chosen route on map overlay
+![ScreenRecording2026-03-08212035-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/c94a0e35-0be8-4d9c-88e8-3a0e16e556f8)
+
 
 ### User Story 3.1 : Generate Directions to my next class
 ![3 1maestro](https://github.com/user-attachments/assets/03833dae-369f-41c9-906a-562d150fa548)
