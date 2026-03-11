@@ -42,6 +42,8 @@ To access the complete report, click the file below:
 
 **Required More Information**
 
+[Sprint 5]
+
 
 
 
@@ -67,6 +69,8 @@ This coverage report indicates the percentage of tests that are implemented to c
 
 As Strategy and Facade design patterns have been implemented, unit tests have been organized by features, which makes it easier to navigate through the files. The team also had to do a lot of unit tests as the files for the strategies contain more methods and functions. These unit tests covered all required testings for all implementations, which is why the percentage is close to a 100%.
 
+[Sprint 5]
+
 # Acceptance Testing
 ## Release 1
 ### Sprint 2
@@ -88,11 +92,13 @@ U.S.6.2: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/158 <br>
 
 ### Sprint 4
 
-U.S.3.1: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/204
-U.S.3.2: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/205
-U.S.3.3: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/206
-U.S.3.4: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/207
-U.S.3.5: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/208
+U.S.3.1: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/204 <br>
+U.S.3.2: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/205 <br>
+U.S.3.3: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/206 <br>
+U.S.3.4: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/207 <br>
+U.S.3.5: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/208 <br>
+
+### Sprint 5
 
 # System/End-2-End Tests
 
