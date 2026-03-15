@@ -180,7 +180,7 @@ Goal: Have all resources ready for implementation of indoors mapping and directi
 | US-3.3  |  Identify the location of my upcoming event |   Moved to Sprint 5 | 26 | [US-3.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/18) |
 | US-3.4  |  Save Calendars from Google Calendars | Done | 16 | [US-3.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/19) |
 | US-3.5  |  Generate the Directions to my Next Event |   Done | 21 | [US-3.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/20) |
-| 151  |  Collect Floor Maps |   Moved to Sprint 5 | | [Issue 151](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/151) |
+| 151  |  Collect Floor Maps |   Moved to Sprint 5 | 12 | [Issue 151](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/151) |
 
 **Additional Tasks (Tracked on an Excel Sheet)**
 | Task | Responsible | Status | Description |
@@ -250,13 +250,13 @@ Goal: Focus on implementing everything that is related to the indoors mapping. A
 | :---    | :---: |  :---: | :---:  |  ---: |
 | US-3.3  |  Identify the location of my upcoming event |   Ongoing | 26 | [US-3.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/18) |
 | US-3.5  |  Generate the Directions to my Next Event |   Ongoing  | 21 | [US-3.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/20) |
-| 151  |  Collect Floor Maps |   Ongoing | | [Issue 151](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/151) |
-| US-5.1 | Locate rooms from both campuses (Loyola and SGW) | Not Started  |  | [US-5.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/21) |
-| US-5.2 | Generate the shortest path directions | Not Started |  | [US-5.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/22) |
-| US-5.3 | Display specialized directions for students with disabilities | Not Started |  | [US-5.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/23) |
-| US-5.4 | Highlight indoor points of interest | Not Started |  | [US-5.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/24) |
-| US-5.5 | Display directions between rooms in different floors | Not Started |  | [US-5.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/25) |
-| US-5.6 | Display indoor directions between buildings on the same campus | Not Started |  | [US-5.6](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/26) |
+| 151  |  Collect Floor Maps |   Ongoing | 12 | [Issue 151](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/151) |
+| US-5.1 | Locate rooms from both campuses (Loyola and SGW) | Not Started  | 11 | [US-5.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/21) |
+| US-5.2 | Generate the shortest path directions | Not Started | 20 | [US-5.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/22) |
+| US-5.3 | Display specialized directions for students with disabilities | Not Started | 13 | [US-5.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/23) |
+| US-5.4 | Highlight indoor points of interest | Not Started | 8 | [US-5.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/24) |
+| US-5.5 | Display directions between rooms in different floors | Not Started | 10 | [US-5.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/25) |
+| US-5.6 | Display indoor directions between buildings on the same campus | Not Started | 10 | [US-5.6](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/26) |
 
 ### Challenges & Adjustments 
 
