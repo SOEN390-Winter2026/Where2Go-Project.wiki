@@ -72,19 +72,26 @@ In general, for our project, we have opted to ensure the usage of high contrast 
 <img width="657" height="639" alt="Frame 23" src="https://github.com/user-attachments/assets/a6c4b3d8-111d-48b8-8b81-b481d9c8309d" />
 
 ## 5.1 Locate rooms from both campuses (Loyola and SGW) [US-5.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/21)
-<img width="657" height="639" alt="5.1" src="https://github.com/user-attachments/assets/31acd559-13bf-4be2-af0a-4411656ef954" />
+<img width="657" height="639" alt="5 1 Locate rooms from both campuses (Loyola and SGW)" src="https://github.com/user-attachments/assets/941de231-f3fd-48de-b905-3ecdad543dd9" />
+
 
 ## 5.2 Generate the shortest path directions [US-5.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/22)
-<img width="657" height="639" alt="5.2" src="https://github.com/user-attachments/assets/7402e5e6-f5bd-43ad-971d-98f99e7cdfcf" />
+<img width="657" height="639" alt="5 2 Generate the shortest path directions" src="https://github.com/user-attachments/assets/6ba454f5-8746-4133-ad76-e7b757ecc38b" />
+
+<img width="657" height="639" alt="5 2 Generate the shortest path directions-1" src="https://github.com/user-attachments/assets/31e4b437-2ab1-4ef3-9ab4-7bb3bb337b40" />
+
 
 ## 5.3 Display specialized directions for students with disabilities [US-5.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/23)
-<img width="657" height="639" alt="5.3" src="https://github.com/user-attachments/assets/23b1584e-ec9a-4407-9376-c1f977b67094" />
+<img width="657" height="639" alt="5 3 Display specialized directions for students with disabilities" src="https://github.com/user-attachments/assets/4706cd75-e500-4b37-8fdc-74358dd8b128" />
 
 ## 5.4 Highlight indoor points of interest [US-5.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/24)
-<img width="657" height="639" alt="5 4" src="https://github.com/user-attachments/assets/b5be0530-3578-4567-a8a3-13afb79ba3de" />
+<img width="657" height="639" alt="5 4 Highlight indoor points of interest" src="https://github.com/user-attachments/assets/4db63f45-476c-4d0b-a535-2f0d0bf54b91" />
+
 
 ## 5.5 Display directions between rooms in different floors [US-5.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/25)
-<img width="657" height="639" alt="5 5" src="https://github.com/user-attachments/assets/a9a94f8e-bdc2-4e85-946f-f852f7fb0159" />
+<img width="657" height="639" alt="5 5 Display directions between rooms in different floors" src="https://github.com/user-attachments/assets/5b8a0270-24f6-43d5-acb5-a5833c045d5d" />
+
+
 
 ## 6.2 Distinguish POIs from Campus Buildings [US- 6.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/30)
 <img width="657" height="639" alt="Frame 25" src="https://github.com/user-attachments/assets/5d17c05c-eef6-40bb-9fb9-e85d457d6393" />
@@ -93,4 +100,7 @@ In general, for our project, we have opted to ensure the usage of high contrast 
 <img width="657" height="639" alt="Loading" src="https://github.com/user-attachments/assets/7b9d7bc2-1064-42f8-85fe-c4bfc791e295" />
 
 <img width="657" height="639" alt="InitialQuestionnaire" src="https://github.com/user-attachments/assets/9109709c-3bf6-4328-8a62-60a519d0c1fb" />
+
+<img width="657" height="639" alt="5 1" src="https://github.com/user-attachments/assets/f9093470-037b-48aa-9212-dd16cf2ba809" />
+
 
