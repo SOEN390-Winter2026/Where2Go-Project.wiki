@@ -193,6 +193,9 @@ The table below tracks the evolution of key SonarQube metrics across all sprints
 
 <img width="1030" height="982" alt="image" src="https://github.com/user-attachments/assets/fbb84b82-ce07-4e21-91c6-3239d3f94672" />
 
+<img width="1542" height="414" alt="image" src="https://github.com/user-attachments/assets/07923135-5e68-41e9-bfbd-8985509ff4ea" />
+
+
 As reported by Codecov, the overall test coverage remains high, indicating that the unit tests exercise a large portion of the codebase. However, such a high coverage percentage may not accurately reflect real-world testing practices, as achieving near-complete coverage often requires testing trivial or low-risk code paths.
 
 Therefore, the team has decided to adjust the required coverage threshold to 80%, which is more realistic and aligns better with industry standards. This threshold ensures that:
