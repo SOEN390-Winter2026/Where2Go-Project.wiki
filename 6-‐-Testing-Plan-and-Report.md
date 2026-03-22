@@ -21,6 +21,23 @@ Features that depended on real GPS, device permissions or Google Maps rendering 
 
 ### Unit Test Results 
 
+Procedure to generate Unit Test results:
+1. Install this dependency: `npm install --save-dev jest-html-reporter`
+2. Modify package.json: 
+`{
+  "jest": {
+    "reporters": [
+      "default",
+      ["jest-html-reporter", {
+        "pageTitle": "Test Report",
+        "outputPath": "./test-report.html"
+      }]
+    ]
+  }
+}`
+3. run: `npm test`
+4. test-report.html will be generated in the same directory
+
 [Sprint 3]
 <p align="center">
   <img src="https://github.com/user-attachments/assets/fc8dabcb-0685-4c12-90c8-b5fe2d8ce127" width="900" alt="Unit test" />
