@@ -189,4 +189,7 @@ The table below tracks the evolution of key SonarQube metrics across all sprints
 
 ### CodeCov
 
+<img width="1651" height="547" alt="image" src="https://github.com/user-attachments/assets/c0040192-e450-4166-90c2-d2a3491daa95" />
+
+<img width="1030" height="982" alt="image" src="https://github.com/user-attachments/assets/fbb84b82-ce07-4e21-91c6-3239d3f94672" />
 
