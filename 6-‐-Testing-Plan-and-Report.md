@@ -40,8 +40,6 @@ To access the complete report, click the file below:
 
 [Where2Go Test Report.pdf](https://github.com/user-attachments/files/25821956/Where2Go.Test.Report.pdf)
 
-**Required More Information**
-
 [Sprint 5]
 
 
@@ -70,6 +68,11 @@ This coverage report indicates the percentage of tests that are implemented to c
 As Strategy and Facade design patterns have been implemented, unit tests have been organized by features, which makes it easier to navigate through the files. The team also had to do a lot of unit tests as the files for the strategies contain more methods and functions. These unit tests covered all required testings for all implementations, which is why the percentage is close to a 100%.
 
 [Sprint 5]
+
+<img width="1900" height="494" alt="image" src="https://github.com/user-attachments/assets/0b9efa12-c319-4291-89b8-8e391fedd660" />
+<img width="1901" height="597" alt="image" src="https://github.com/user-attachments/assets/82d4c1c3-4905-4047-be7a-4f2e35ff29ad" />
+
+The overall coverage result is very high. The tests for the Indoor Map has not yet been completed as the team has divided the tasks and put some of them for sprint 6.
 
 # Acceptance Testing
 ## Release 1
