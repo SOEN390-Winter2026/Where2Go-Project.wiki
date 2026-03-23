@@ -156,6 +156,8 @@ Throughout Release 2, a lot of features have been implemented, which increased t
 
 ### SonarQube
 
+Sprint 5 shows continued increase of code in the codebase, with lines of code increasing from 5,528 to 6,348 and files going from 37 to 43, reflecting ongoing feature development. Code quality remains good, with zero bugs and security vulnerabilities, along with no code duplication. Code smells actually decreased slightly from 82 to 80, which is a small but positive sign. It will keep improving in the next and final sprint. Technical debt grew modestly from 6h 8min to 6h 42min, which is expected given the amount of new code added. Complexity also increased (cyclomatic: 714 increased to 795, cognitive: 373 increased to 417), which is normal because of the growth of our codebase. Test coverage lowered slightly from 94.6% to 93.9%, which makes sense with the code increase along with a lowered threshold for required coverage from Codecov. Overall, the project maintains an A rating across reliability, security, and maintainability, indicating a healthy and well-managed codebase.
+
 <img width="756" height="158" alt="image" src="https://github.com/user-attachments/assets/bd1cdfb9-9e1d-4d11-804c-9d2a36738426" />
 
 <img width="766" height="290" alt="image" src="https://github.com/user-attachments/assets/8f9f913e-2099-4849-a20b-c5a2213c9997" />
