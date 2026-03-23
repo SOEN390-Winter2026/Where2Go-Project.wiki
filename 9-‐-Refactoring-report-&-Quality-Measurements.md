@@ -142,18 +142,6 @@ Test coverage dipped slightly from 97.58% to 94.6%, still a good result given th
 | Security Rating | A |
 | Maintainability Rating | A |
 
-### Addressing Technical Debt, Code Convention Violations & Security Vulnerabilities
-
-#### Technical Debt & Code Convention Violations
-| PR / Commit | Description |
-|---|---|
-|  |  |
-
-#### Security Vulnerabilities
-| PR / Commit | Description |
-|---|---|
-|  |  |
-
 ### CodeCov
 
 Throughout Release 2, a lot of features have been implemented, which increased the number of unit tests to be done for each feature. From 73 tests in Release 1 to 373 tests in Release 2, this indicates that there were a lot of work done in the project. In additional, the coverage percentage has stayed close to a 100%, meaning that as features are being implemented, unit tests are also generated to verify each function to work.
@@ -166,26 +154,39 @@ Throughout Release 2, a lot of features have been implemented, which increased t
 
 # Sprint 5
 
+### SonarQube
 
----
+<img width="756" height="158" alt="image" src="https://github.com/user-attachments/assets/bd1cdfb9-9e1d-4d11-804c-9d2a36738426" />
 
-# Metrics Evolution Chart
+<img width="766" height="290" alt="image" src="https://github.com/user-attachments/assets/8f9f913e-2099-4849-a20b-c5a2213c9997" />
 
-The table below tracks the evolution of key SonarQube metrics across all sprints. Sprints 1 and 2 had no data as the tools were not yet configured.
+<img width="766" height="293" alt="image" src="https://github.com/user-attachments/assets/835851da-5881-4c59-a9db-311a3ed80489" />
 
-| Metric | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 |
-|---|---|---|---|---|---| 
-| Lines of Code | N/A | N/A | 2,554 | 5,528 | |
-| Files | N/A | N/A | 15 | 37 | |
-| Documentation (Comments %) | N/A | N/A | 6.0% | 3.5% | |
-| Duplication Density | N/A | N/A | 0.0% | 0.0% | |
-| Cyclomatic Complexity | N/A | N/A | 220 | 714 | |
-| Cognitive Complexity | N/A | N/A | 116 | 373 | |
-| Technical Debt | N/A | N/A | 2h 7min | 6h 8min | |
-| Security Vulnerabilities | N/A | N/A | 0 | 0 | |
-| Code Smells | N/A | N/A | 55 | 82 | | 
-| Bugs | N/A | N/A | 0 | 0 | |
-| Test Coverage (Codecov) | N/A | N/A | 97.58% | 94.6% | |
+<img width="677" height="391" alt="image" src="https://github.com/user-attachments/assets/b2e870b3-6b10-4c71-87e3-3775d58837d7" />
+
+<img width="591" height="356" alt="image" src="https://github.com/user-attachments/assets/1e39b7c1-adb7-4f11-a56c-95180fb5aa0b" />
+
+| Metric | Value |
+|---|---|
+| Lines of Code | 6,348 |
+| Total Lines | 7,027 |
+| Files | 43 |
+| Functions | 315 |
+| Statements | 1,096 |
+| Comment Lines | 251 |
+| Documentation (Comments %) | 3.8% |
+| Duplication Density | 0.0% |
+| Duplicated Lines | 0 |
+| Cyclomatic Complexity | 795 |
+| Cognitive Complexity | 417 |
+| Technical Debt | 6h 42min |
+| Security Vulnerabilities | 0 |
+| Security Hotspots | 0 |
+| Bugs | 0 |
+| Code Smells (Convention Violations) | 80 |
+| Reliability Rating | A |
+| Security Rating | A |
+| Maintainability Rating | A |
 
 ### CodeCov
 
@@ -203,3 +204,29 @@ Therefore, the team has decided to adjust the required coverage threshold to 80%
 * Critical functionality is thoroughly tested
 * Edge cases are reasonably covered
 * Development efforts remain focused on meaningful tests rather than artificially inflating coverage
+
+
+# Sprint 6
+
+
+
+
+
+
+# Metrics Evolution Chart
+
+The table below tracks the evolution of key SonarQube metrics across all sprints. Sprints 1 and 2 had no data as the tools were not yet configured.
+
+| Metric | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | Sprint 6 |
+|---|---|---|---|---|---|---|
+| Lines of Code | N/A | N/A | 2,554 | 5,528 | 6,348 | |
+| Files | N/A | N/A | 15 | 37 | 43 | |
+| Documentation (Comments %) | N/A | N/A | 6.0% | 3.5% | 3.8% | |
+| Duplication Density | N/A | N/A | 0.0% | 0.0% | 0.0% | |
+| Cyclomatic Complexity | N/A | N/A | 220 | 714 | 795 | |
+| Cognitive Complexity | N/A | N/A | 116 | 373 | 417 | |
+| Technical Debt | N/A | N/A | 2h 7min | 6h 8min | 6h 42min | |
+| Security Vulnerabilities | N/A | N/A | 0 | 0 | 0 | |
+| Code Smells | N/A | N/A | 55 | 82 | 80 | |
+| Bugs | N/A | N/A | 0 | 0 | 0 | |
+| Test Coverage (Codecov) | N/A | N/A | 97.58% | 94.6% | 93.9% | |
