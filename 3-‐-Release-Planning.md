@@ -253,8 +253,8 @@ For this sprint, because we all had a lot of deadlines and midterms to do, we de
 | US-3.5  |  Generate the Directions to my Next Event | Done | 21 | [US-3.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/20) |
 | 151  |  Collect Floor Maps |   Done | 12 | [Issue 151](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/151) |
 | US-5.1 | Locate rooms from both campuses (Loyola and SGW) | Done | 11 | [US-5.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/21) |
-| US-5.2 | Generate the shortest path directions | Ongoing | 20 | [US-5.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/22) |
-| US-5.4 | Highlight indoor points of interest | Not Started | 8 | [US-5.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/24) |
+| US-5.2 | Generate the shortest path directions | Moved to Sprint 6 | 20 | [US-5.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/22) |
+| US-5.4 | Highlight indoor points of interest | Moved to Sprint 6 | 8 | [US-5.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/24) |
 
 ### Challenges & Adjustments 
 
@@ -279,6 +279,8 @@ For this final sprint, we want to finalize the indoors feature along with all re
 
 | Story ID | Title | Status | Estimate | Link |
 | :---    | :---: |  :---: | :---:  |  ---: |
+| US-5.2 | Generate the shortest path directions | Ongoing | 20 | [US-5.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/22) |
+| US-5.4 | Highlight indoor points of interest | Ongoing | 8 | [US-5.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/24) |
 | US-5.3 | Display specialized directions for students with disabilities | Not Started | 13 | [US-5.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/23) |
 | US-5.5 | Display directions between rooms in different floors | Not Started | 10 | [US-5.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/25) |
 | US-5.6 | Display indoor directions between buildings on the same campus | Not Started | 10 | [US-5.6](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/26) |
