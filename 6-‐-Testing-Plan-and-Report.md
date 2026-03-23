@@ -310,4 +310,98 @@ The points of interest feature worked for some users but required additional exp
 Future improvements will focus on clarifying the POI workflow and ensuring that the directions feature works in a way that is intuitive for the users. 
 
 
+### Sprint 5
 
+Testing metrics, tasks given to users and tools used have been updated from sprint 4 to sprint 5. The goal of this usability test was to evaluate the usability of the fully integrated web version of the Where2Go application after implementing indoor navigation, calendar mock integration, and improved UI interactions.
+
+## Metrics
+
+Task completion rate: Measures the percentage of participants who successfully completed each task.
+
+Task failure rate: Measures the percentage of participants who were unable to complete a task.
+
+Time on task: Measures how long participants took to complete each task.
+
+Click interactions: Used to observe how users navigated through the interface and which elements they interacted with.
+
+Post-test questionnaire: Participants answered usability questions after completing the tasks to evaluate the overall usability of the application.
+
+## Tool
+
+Usability testing was conducted using Maze. This platform allows live website usability testing with path-based tasks, time tracking, completion rate statistics, and post-test questionnaires. Participants accessed the deployed version of the Where2Go web application directly through the Maze testing environment and completed the assigned tasks in their browser. The platform recorded completion rates, time spent on each task, and questionnaire results.
+
+Some limitations were observed due to the fact that the application uses dynamic URL parameters to control navigation. Because Maze detects success based on URL changes, some successful interactions were not always detected as completed tasks. Despite this limitation, the test still provided useful insights into user behavior and interface clarity.
+
+## User Group Characteristics
+
+The usability test involved seven participants, five of whom completed the entire study. Participants were students who regularly use web applications and digital tools. Since the Where2Go application is designed to help Concordia students navigate campus buildings, this group represents the intended users of the system.
+
+## Test Results
+
+Task 1: Find information about a building
+
+Participants were asked to open the information panel for a building on the map.
+Four participants completed the full path successfully.
+Completion time ranged from 0.18 seconds to 64.1 seconds.
+Most users were able to click on buildings naturally, confirming that the map interaction remains intuitive.
+
+Task 2: Set departure building
+
+Participants were asked to select a building as their departure location.
+Four participants successfully completed the task.
+Completion time ranged from 8.65 seconds to 53.12 seconds.
+Users generally understood how to use the building information modal, although some took longer to locate the correct button.
+
+Task 3: Get directions between buildings
+
+Participants were asked to generate directions between two buildings.
+Only one participant successfully completed the full path.
+Completion time ranged from 0.13 seconds to 43.27 seconds.
+This task had the lowest success rate. Some users did not understand that both departure and destination must be selected before directions appear. This suggests that the workflow for directions is still not fully intuitive.
+
+Task 4: Open indoor navigation
+
+Participants were asked to open the indoor navigation view for a building.
+Three participants successfully completed the task.
+Completion time ranged from 12.78 seconds to 48.19 seconds.
+Some users were unsure where to click after opening the building information panel, indicating that the indoor navigation button could be more visible.
+
+Task 5: Check upcoming events
+
+Participants were asked to open the calendar panel and view upcoming events.
+Four participants completed the task successfully.
+Completion time ranged from 1.83 seconds to 22.22 seconds.
+Most users were able to find the calendar quickly through the menu, showing that the navigation structure is clear.
+
+Task 6: Use the POI slider
+
+Participants were asked to use the Points of Interest slider to display nearby locations.
+Four participants successfully completed the task.
+Completion time ranged from 4.68 seconds to 63.93 seconds.
+Some users needed time to understand the workflow of selecting a range and pressing the load button, but the majority were able to complete the task.
+
+## Questionnaire Results
+
+Participants answered usability questions after completing the tasks.
+
+Overall usability: average score 3.8 / 5
+Navigation clarity: average score 4.8 / 5
+Finding buildings and directions: average score 4.6 / 5
+Indoor navigation usefulness: average score 3.4 / 5
+Interface design clarity: average score 4.4 / 5
+
+Difficulty level:
+60% Neutral
+40% Very easy
+
+These results indicate that the interface is generally clear and easy to navigate, but some features such as indoor navigation and directions still require improvement.
+
+## Analysis and Actions
+
+The usability test confirmed that the main map interface is intuitive and easy to use. Participants were able to interact with buildings naturally and access most features without instructions. The calendar and POI features performed well and were easy to locate through the menu. The indoor navigation and directions workflows caused the most difficulty. Some users did not understand the required sequence of actions to generate directions or open indoor navigation. This suggests that additional visual guidance or clearer buttons may be needed. Another limitation observed during testing is that Maze sometimes failed to detect task completion due to dynamic URL parameters used by the web version of the application. This did not prevent users from completing the tasks but affected some completion statistics.
+
+Future improvements will focus on making the directions workflow more intuitive and improving the visibility of indoor navigation controls.
+
+### Test Results Screenshots or Documentation
+## Sprint 4
+## Sprint 5
