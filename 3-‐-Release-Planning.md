@@ -177,7 +177,7 @@ Goal: Have all resources ready for implementation of indoors mapping and directi
 | US-6.2  |  Get Directions to a Selected POI. |   Done | 19 | [US-6.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/31) |
 | US-3.1  |  Generate Directions to my Next Class |  Ongoing  | 16 | [US-3.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/16) |
 | US-3.2  |  View Upcoming Events From Multiple Calendars |  Done | 14 | [US-3.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/17) |
-| US-3.3  |  Identify the location of my upcoming event |   Moved to Sprint 5 | 26 | [US-3.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/18) |
+| US-3.3  |  Identify the location of my upcoming event |   Done | 26 | [US-3.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/18) |
 | US-3.4  |  Save Calendars from Google Calendars | Done | 16 | [US-3.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/19) |
 | US-3.5  |  Generate the Directions to my Next Event |   Done | 21 | [US-3.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/20) |
 | 151  |  Collect Floor Maps |   Moved to Sprint 5 | 12 | [Issue 151](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/151) |
@@ -250,11 +250,10 @@ For this sprint, because we all had a lot of deadlines and midterms to do, we de
 
 | Story ID | Title | Status | Estimate | Link |
 | :---    | :---: |  :---: | :---:  |  ---: |
-| US-3.3  |  Identify the location of my upcoming event |   Done | 26 | [US-3.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/18) |
-| US-3.5  |  Generate the Directions to my Next Event |   Done | 21 | [US-3.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/20) |
+| US-3.5  |  Generate the Directions to my Next Event | Done | 21 | [US-3.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/20) |
 | 151  |  Collect Floor Maps |   Done | 12 | [Issue 151](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/151) |
 | US-5.1 | Locate rooms from both campuses (Loyola and SGW) | Done | 11 | [US-5.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/21) |
-| US-5.2 | Generate the shortest path directions | Not Started | 20 | [US-5.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/22) |
+| US-5.2 | Generate the shortest path directions | Ongoing | 20 | [US-5.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/22) |
 | US-5.4 | Highlight indoor points of interest | Not Started | 8 | [US-5.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/24) |
 
 ### Challenges & Adjustments 
