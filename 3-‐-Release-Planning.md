@@ -246,27 +246,45 @@ Do less of:
 
 Goal: Focus on implementing everything that is related to the indoors mapping. Add the indoors POIs along with the general navigation.
 
+For this sprint, because we all had a lot of deadlines and midterms to do, we decided to keep the workload light. The tasks for the sprint are displayed below, along with their status.
+
 | Story ID | Title | Status | Estimate | Link |
 | :---    | :---: |  :---: | :---:  |  ---: |
-| US-3.3  |  Identify the location of my upcoming event |   Ongoing | 26 | [US-3.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/18) |
-| US-3.5  |  Generate the Directions to my Next Event |   Ongoing  | 21 | [US-3.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/20) |
-| 151  |  Collect Floor Maps |   Ongoing | 12 | [Issue 151](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/151) |
-| US-5.1 | Locate rooms from both campuses (Loyola and SGW) | Not Started  | 11 | [US-5.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/21) |
+| US-3.3  |  Identify the location of my upcoming event |   Done | 26 | [US-3.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/18) |
+| US-3.5  |  Generate the Directions to my Next Event |   Done | 21 | [US-3.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/20) |
+| 151  |  Collect Floor Maps |   Done | 12 | [Issue 151](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/151) |
+| US-5.1 | Locate rooms from both campuses (Loyola and SGW) | Done | 11 | [US-5.1](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/21) |
 | US-5.2 | Generate the shortest path directions | Not Started | 20 | [US-5.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/22) |
-| US-5.3 | Display specialized directions for students with disabilities | Not Started | 13 | [US-5.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/23) |
 | US-5.4 | Highlight indoor points of interest | Not Started | 8 | [US-5.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/24) |
-| US-5.5 | Display directions between rooms in different floors | Not Started | 10 | [US-5.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/25) |
-| US-5.6 | Display indoor directions between buildings on the same campus | Not Started | 10 | [US-5.6](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/26) |
 
 ### Challenges & Adjustments 
 
+One of the main challenges in this sprint was balancing all of the work we had, especially when increased during midterm season where not only did we have to study, but also submit a lot of projects and assignments due. This is why the weight of the sprint is kept light. However, it seems that because our focus was elsewhere, the pace of the sprint went by extremely slow, and the improvement seen in the previous burndown chart could not be shown again with this sprint. This is why for the next sprint, we will finish the code early, along with any refactoring needed so the end of the sprint can be spent on documentation, and on the presentation.
+
 ### Burndown
+
+<img width="695" height="349" alt="image" src="https://github.com/user-attachments/assets/ae64336d-6199-4bcf-83cd-13744271dec2" />
+
+- Total Story Points: 48.0
+- Completed Points (Sprint Velocity): 29.0
+- Remaining Points: 19.0
+- Progress: 60% by story points
 
 ### Retrospective 
 
 # Sprint 6 Summary
 
 Goal: Refactoring all required code and finishing up what is left for indoor navigation if tasks have been moved from Sprint 5.
+
+For this final sprint, we want to finalize the indoors feature along with all refactoring required.
+
+| Story ID | Title | Status | Estimate | Link |
+| :---    | :---: |  :---: | :---:  |  ---: |
+| US-5.3 | Display specialized directions for students with disabilities | Not Started | 13 | [US-5.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/23) |
+| US-5.5 | Display directions between rooms in different floors | Not Started | 10 | [US-5.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/25) |
+| US-5.6 | Display indoor directions between buildings on the same campus | Not Started | 10 | [US-5.6](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/26) |
+| #250 | SonarQube Issues | Not Started | | [SonarQube Issues Link](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/250) |
+| #176 | Refactoring Issues | Not Started | | [Refactoring Issues Link](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/176)
 
 ### Challenges & Adjustments 
 
