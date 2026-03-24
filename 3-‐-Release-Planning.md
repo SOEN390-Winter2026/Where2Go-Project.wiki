@@ -271,6 +271,30 @@ One of the main challenges in this sprint was balancing all of the work we had, 
 
 ### Retrospective 
 
+Keep Doing
+
+- Regular meetings & clarifications: Useful as they are used for check-ins which help prevent miscommunication and keep the team aligned on priorities. We will continue scheduling these meetings and encouraging open Q&A during sessions.
+
+Start Doing
+
+- Tracking the status of tasks which yours depends on: If a task before yours is blocked or delayed, it directly impacts progress. We need to lend each other more of a hand and also see if there is a possibility to start our task even earlier. 
+- Bug reporting during development: Catching bugs at the time of writing code is easier and faster than finding them later in review or production. When working on a feature, we'll make it a habit to also scan for and make formal bug reports any bugs encountered along the way.
+
+Stop Doing
+
+- Skipping status updates when absent: When someone misses a meeting without updating their progress, the team is left without knowledge of your work, and we end up planning around incomplete information. If you can't attend, post a written update beforehand.
+- Violating the 3 day rule for code: This is regarding the 3-day rule we set before, where new code should not be written in the last three days of a sprint. We'll treat the 3-day rule as a hard deadline, not a guideline.
+
+Do More Of
+
+- Detailed PR comments: Surface-level comments are not enough because we don't learn much from them, and we don't know if the review had been done properly. We will try to deepen the review comments, where we will try including things like time/space complexity of code.
+- Proactively taking over delayed tasks: When a task is taking too long and blocking progress, waiting quietly, requesting progress or blaming the task assignee results in nothing and can cause a delay for the whole team. If a task before yours is taking too long, flag it and offer to take it over.
+- Reaching out to struggling teammates: Issues left for last minute tend to snowball, affecting the whole team's velocity. We will make sure to check in with anyone who seems stuck or overwhelmed.
+
+Do Less Of
+
+- Last minute work: Rushing at the end leads to lower quality, less time for review, and added stress for everyone involved. We'll plan tasks earlier in the sprint to allow buffer time for proper review and iteration.
+
 # Sprint 6 Summary
 
 Goal: Refactoring all required code and finishing up what is left for indoor navigation if tasks have been moved from Sprint 5.
