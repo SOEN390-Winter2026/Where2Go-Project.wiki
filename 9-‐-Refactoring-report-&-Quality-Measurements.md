@@ -153,6 +153,10 @@ Throughout Release 2, a lot of features have been implemented, which increased t
 <img width="764" height="897" alt="image" src="https://github.com/user-attachments/assets/bd530735-62d9-45ef-9474-d3a4c8eaccb1" />
 
 # Sprint 5
+## Refactoring
+|Refactoring Type|Commit|Reasons|
+|------|----|-----|
+|Extract Component and Methods| https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/241 | OutdoorDirections.js class had some repeating component for building autocomplete as well as access to data file for that specific task. Refactored to locationSearch (methods) and AutocompleteDropdown (component) |
 
 ### SonarQube
 
