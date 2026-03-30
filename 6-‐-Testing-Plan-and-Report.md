@@ -197,12 +197,12 @@ Features that depend on real GPS signals, device permissions, or Google Maps ren
 
 # Usability Testing
 
-### Sprint 3
+## Sprint 3
 
-## 6.5.1 Metrics
+### 6.5.1 Metrics
 To evaluate the usability of our campus navigation app, we will use the following metrics:
 
-###  **Completion rate**
+####  **Completion rate**
 Completion rate measures the percentage of users who successfully complete a task.
 The rate can be calculated by using the following formula:
 > Completion rate = (Number of successful users / Total number of users) x 100
@@ -212,7 +212,7 @@ We want the completion rate to be as high as possible
 Example:
 "How many users successfully found a building?"
 
-### **Number of errors**
+#### **Number of errors**
 These errors are different from bugs or technical errors. This metric refers to the number of errors a user makes while performing the given tasks. 
 These errors we can be categorize into two types: 
 1. Slips - small errors that happen by accident, such as typing the wrong letter or pressing the wrong button.
@@ -224,25 +224,25 @@ Example:
 
 
 
-###  **Duration metric**
+####  **Duration metric**
 Measures how long it takes a user to complete a task. A shorter task time indicates a more efficient design. Duration metric can be calculated by using the following formula:
 > Task time = End time - Start time
 
-###  **Satisfaction metric**
+####  **Satisfaction metric**
 This metric measures how satisfied users are with their overall experience while using the product. It is usually collected using short survey. A commonly used method is the System Usability Scale (SUS), where users answer 10 simple questions and rate them from 1 to 5 point scale. 
 
-## 6.5.2 Tools/Methodology
+### 6.5.2 Tools/Methodology
 The team will conduct moderated remote usability testing sessions. Participants will be given predefined tasks to complete using the application while their interactions are observed and recorded. Testing sessions will be conducted via video conferencing tools (discord, teams, zoom, e.t.c).
 The application will be distributed using Expo Go in tunnel mode, allowing participants to access the application on their personal devices without requiring app store deployment.
 
-## 6.5.3 User Group Characteristics
+### 6.5.3 User Group Characteristics
 Participants will primarily consist of Concordia University students, as they represent the main target audience of the Campus Guide application. The study will include 5–7 participants with a mix of technical and non-technical backgrounds to ensure diverse usability feedback.
 
-### Sprint 4
+## Sprint 4
 
 Testing Metrics, Tasks given to users and tools used have been changed from sprint 3 to sprint 4.
 
-## Metrics
+### Metrics
 
 Task completion rate:
 Measures the percentage of participants who successfully completed a task.
@@ -259,17 +259,17 @@ Used to observe where users interacted with the interface and how they navigated
 System Usability Scale (SUS):
 Participants answered a SUS questionnaire after completing the tasks to evaluate the overall usability of the application.
 
-## Tool
+### Tool
 
 Usability testing was conducted using Useberry. This platform allows task-based usability testing with session recordings, click tracking, and post-test surveys.
 Participants accessed the deployed version of the Where2Go web application and completed the assigned tasks directly in their browser. The platform recorded user interactions, completion rates, and time spent on each task.
 Some limitations were observed when interacting with some elements. These limitations affected some interactions, especially when selecting buildings for directions. Despite this, the platform still provided useful insights into user behavior.
 
-## User Group Characteristics
+### User Group Characteristics
 The usability test involved five participants.
 Participants were students who regularly use web applications and digital tools. Since the Where2Go app is designed to help students navigate Concordia campuses, this group represents the intended users.
 
-## Test Results
+### Test Results
 
 Open analytics: Explore the app freely
 
@@ -301,7 +301,7 @@ Participants completed the System Usability Scale questionnaire after finishing 
 The final SUS score was 69 out of 100. This corresponds to a grade of B and an adjective rating of “Okay.”
 result indicates that the Where2Go interface is average and still has room for improvement.
 
-## Analysis and Actions
+### Analysis and Actions
 The usability test highlighted several strengths and areas for improvement.
 Users interacted comfortably with the map interface and were able to explore buildings naturally. This indicates that the map works well as the central interface element.
 The calendar feature performed very well and was easy for participants to discover. The current menu structure appears to support this feature effectively.
@@ -310,11 +310,11 @@ The points of interest feature worked for some users but required additional exp
 Future improvements will focus on clarifying the POI workflow and ensuring that the directions feature works in a way that is intuitive for the users. 
 
 
-### Sprint 5
+## Sprint 5 Iteration 1
 
 Testing metrics, tasks given to users and tools used have been updated from sprint 4 to sprint 5. The goal of this usability test was to evaluate the usability of the fully integrated web version of the Where2Go application after implementing indoor navigation, calendar mock integration, and improved UI interactions.
 
-## Metrics
+### Metrics
 
 Task completion rate: Measures the percentage of participants who successfully completed each task.
 
@@ -326,17 +326,17 @@ Click interactions: Used to observe how users navigated through the interface an
 
 Post-test questionnaire: Participants answered usability questions after completing the tasks to evaluate the overall usability of the application.
 
-## Tool
+### Tool
 
 Usability testing was conducted using Maze. This platform allows live website usability testing with path-based tasks, time tracking, completion rate statistics, and post-test questionnaires. Participants accessed the deployed version of the Where2Go web application directly through the Maze testing environment and completed the assigned tasks in their browser. The platform recorded completion rates, time spent on each task, and questionnaire results.
 
 Some limitations were observed due to the fact that the application uses dynamic URL parameters to control navigation. Because Maze detects success based on URL changes, some successful interactions were not always detected as completed tasks. Despite this limitation, the test still provided useful insights into user behavior and interface clarity.
 
-## User Group Characteristics
+### User Group Characteristics
 
 The usability test involved seven participants, five of whom completed the entire study. Participants were students who regularly use web applications and digital tools. Since the Where2Go application is designed to help Concordia students navigate campus buildings, this group represents the intended users of the system.
 
-## Test Results
+### Test Results
 
 Task 1: Find information about a building
 
@@ -380,7 +380,7 @@ Four participants successfully completed the task.
 Completion time ranged from 4.68 seconds to 63.93 seconds.
 Some users needed time to understand the workflow of selecting a range and pressing the load button, but the majority were able to complete the task.
 
-## Questionnaire Results
+### Questionnaire Results
 
 Participants answered usability questions after completing the tasks.
 
@@ -396,19 +396,110 @@ Difficulty level:
 
 These results indicate that the interface is generally clear and easy to navigate, but some features such as indoor navigation and directions still require improvement.
 
-## Analysis and Actions
+### Analysis and Actions
 
 The usability test confirmed that the main map interface is intuitive and easy to use. Participants were able to interact with buildings naturally and access most features without instructions. The calendar and POI features performed well and were easy to locate through the menu. The indoor navigation and directions workflows caused the most difficulty. Some users did not understand the required sequence of actions to generate directions or open indoor navigation. This suggests that additional visual guidance or clearer buttons may be needed. Another limitation observed during testing is that Maze sometimes failed to detect task completion due to dynamic URL parameters used by the web version of the application. This did not prevent users from completing the tasks but affected some completion statistics.
 
 Future improvements will focus on making the directions workflow more intuitive and improving the visibility of indoor navigation controls.
 
-### Test Results Screenshots and Documentation
+## Sprint 5 Iteration 2
 
-## Sprint 4 (Useberry and Maze)
+Following feedback from the initial usability testing, a second iteration was conducted with improved and more comprehensive tasks. These tasks were redesigned to better reflect real-world user scenarios by combining multiple interactions into single tasks. This allowed for a more accurate evaluation of how users interact with the application as a whole. We still used Maze as a tool and had 17 participants, 10 of which completed the whole study.
+
+### Test Results
+
+Task 1: Explore map
+
+Participants were asked to switch campuses and open a building information panel.
+Out of 17 recorded responses, 5 participants successfully completed the task.
+Completion time ranged from 0 to 163.66 seconds, with an average of approximately 38.9 seconds.
+Two extreme values (above 130 seconds) were identified as outliers and excluded from adjusted analysis. After removing these outliers, the average completion time drops to approximately 24.2 seconds, which better reflects typical user performance.
+This task evaluated users’ ability to navigate between campuses and interact with buildings on the map. Most users were not able to complete the task, indicating that the interaction is not intuitive. This was observable by looking at the screen metrics and screen recordings, most users didn’t even touch the toggle button to switch to loyola campus.
+
+Task 2: Get directions between buildings
+
+Participants were asked to navigate from Hall building to MB building and view directions.
+Out of 12 responses, 5 participants successfully completed the task, resulting in a success rate of approximately 42%.
+Completion time ranged from 0 to 147.06 seconds, with an average of approximately 42 seconds.
+This task required multiple steps, including selecting a destination and accessing directions. The relatively low success rate and high average completion time indicate that users experienced difficulty understanding the workflow.
+The large variation in completion times further suggests that some participants were unsure how to initiate directions or required multiple attempts before succeeding. This was also supported  by the screen recordings. Most users set departure and destination buildings in the respective buildings’ information panels and then abandoned the task. They did not open the “directions” page at all. This means getting directions between buildings is not very intuitive for users and justifies refactoring.
+
+https://github.com/user-attachments/assets/17a2f2f4-f547-4bf3-980b-0a1e3251a9da
+
+
+Task 3: POI slider
+
+Participants were asked to use the POI feature to display nearby locations and select one.
+Out of 11 responses, 8 participants successfully completed the task, resulting in a success rate of approximately 73%.
+Completion time ranged from 0 to 388.93 seconds, with an average of approximately 55.6 seconds.
+One extreme value (388.93 seconds) was identified as an outlier and excluded from adjusted analysis. After removing this outlier, the average completion time drops to approximately 18.6 seconds, which better reflects typical user performance.
+These results indicate that while the feature is usable, its discoverability is inconsistent. Some users were able to complete the task quickly, while others struggled to locate or understand the feature.
+
+https://github.com/user-attachments/assets/61503ae9-6283-47f7-98f2-9bde8ee5be46
+
+
+Task 4: Find your next class location
+
+Participants were asked to open the calendar and view their upcoming schedule.
+Out of 10 responses, 8 participants successfully completed the task, resulting in a success rate of 80%.
+Completion time ranged from 4.96 to 77.76 seconds, with an average of approximately 32.1 seconds.
+The high success rate indicates that most users were able to locate the calendar feature. However, the variation in completion times suggests that while some users found it immediately, others required additional time to navigate through the interface.
+
+https://github.com/user-attachments/assets/98f0bb8e-6286-4cdb-a58c-8435d7d756d7
+
+
+Task 5: Open indoor navigation
+
+Participants were asked to open indoor navigation, select a floor, and access the directions form.
+Out of 10 responses, all participants successfully completed the task, resulting in a 100% success rate.
+Completion time ranged from 4.86 to 129.48 seconds, with an average of approximately 46.9 seconds.
+Two higher values (above 100 seconds) were identified as mild outliers. After excluding these values, the adjusted average completion time is approximately 28.2 seconds.
+While all users were eventually able to complete the task, the variation in completion times suggests that the workflow is not immediately intuitive and requires multiple steps to understand.
+
+### Questionnaire Results
+
+Participants answered usability questions after completing the tasks.
+Overall usability: 4.2 / 5
+Navigation clarity: 3.7 / 5
+Finding buildings and directions: 3.9 / 5
+Indoor navigation usefulness: 3.3 / 5
+Interface design clarity: 4.2 / 5
+Difficulty level:
+
+* 60% Easy
+
+* 10% Very easy
+
+* 10% Neutral
+
+* 20% Difficult
+
+
+These results indicate that while the application is generally easy to use and visually clear, more complex workflows such as directions and indoor navigation still present challenges.
+
+### Refactoring Decisions
+
+Based on these results, the following features will be refactored:
+
+* Directions workflow: Simplify the process of setting a destination and generating directions, as users struggled with this task and required significant time to complete it.
+
+
+* POI feature discoverability: Improve visibility and clarity of the POI feature, as users were not immediately able to locate or understand it.
+
+
+* Indoor navigation flow: Reduce complexity and improve guidance within indoor navigation, as users required additional time to complete the multi-step process.
+
+
+These refactoring decisions are justified by the combination of low success rates, high completion times, and observed user hesitation, which consistently point to difficulties in multi-step workflows.
+
+
+## Test Results Screenshots and Documentation
+
+### Sprint 4 (Useberry and Maze)
 
 https://app.useberry.com/sharing-results/K7tgfgRAOoIPdY/?segmentID=30022375-da37-46d1-a394-a7ec64bf5498
 
-## Sprint 5 (Maze)
+### Sprint 5 (Maze)
 
 task 1 (find information about a building):
  
