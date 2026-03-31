@@ -189,6 +189,8 @@ Features that depend on real GPS signals, device permissions, or Google Maps ren
 ### User Story 3.4 : Save the calendars from Google Calendar
 ![3 4maestro](https://github.com/user-attachments/assets/e72e614f-d3f3-43fc-9764-71535c7d91ad)
 
+### User Story 5.4: Highlight indoor POIs
+
 ### User Story 6.1: Search POI by distance range
 ![poipanel-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/afc697f2-2336-4dad-9fe8-8f6efdf7c1e4)
 
@@ -196,6 +198,7 @@ Features that depend on real GPS signals, device permissions, or Google Maps ren
 ![poidirections-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/bf2edf8d-5374-4a72-b2ae-e21b875172c4)
 
 # Usability Testing
+![indoorpoi-ezgif com-crop](https://github.com/user-attachments/assets/7ff869ad-7ad2-4450-bfbd-a4aacc965d20)
 
 ## Sprint 3
 
