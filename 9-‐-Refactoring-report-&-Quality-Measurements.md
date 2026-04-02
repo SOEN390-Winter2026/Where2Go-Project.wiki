@@ -218,7 +218,7 @@ Therefore, the team has decided to adjust the required coverage threshold to 80%
 |------|----|-----|
 |Removed unused imports| https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/fa57f1071628a0ae4445dd56392677da92beb2d2 | There were may unused import across different files that lowered our code quality |
 |Method Extractions| https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/a5c6950adc8e8977b801c4d7eca26a91c0009ddc | in indoorAccessibleRouting.js the function buildMultiFloorGraph had too many responsibilities so we extracted helper functions : indexFloorWaypoints, buildFloorGraphsAndAliases, linkAllFloorWaypoints |
-
+|Extract Function| https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/a117d48cb53b2aa1ebafe8c8a3499e2c7b5d2f6c#diff-fed5d6ef583a901a200c15639c0db3e6d98ebf763bfc133911793de8f428fc9fR1-R82 |Inside the test file, each test case had its own inline jest.resetModules() + jest.doMock("../indoorData", ...) + require(...) block repeated. This setup logic was extracted into three reusable functions: loadGenerateAccessibleIndoorPath(indoorMaps) (handles module reset and mock registration), defaultIndoorMaps() (returns the standard two-floor SGW/H building fixture), and makeFloor(floorKey, { waypoints, rooms }) (builds a single floor data object). These three functions were then moved to a dedicated __mocks__ file so any test file can import them instead of repeating the setup inline. |
 
 
 
