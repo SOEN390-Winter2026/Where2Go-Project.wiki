@@ -217,7 +217,7 @@ Therefore, the team has decided to adjust the required coverage threshold to 80%
 |Refactoring Type|Commit|Reasons|
 |------|----|-----|
 |Removed unused imports| https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/fa57f1071628a0ae4445dd56392677da92beb2d2 | There were may unused import across different files that lowered our code quality |
-
+|Method Extractions| https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/a5c6950adc8e8977b801c4d7eca26a91c0009ddc | in indoorAccessibleRouting.js the function buildMultiFloorGraph had too many responsibilities so we extracted helper functions : indexFloorWaypoints, buildFloorGraphsAndAliases, linkAllFloorWaypoints |
 
 
 
