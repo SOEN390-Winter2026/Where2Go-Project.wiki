@@ -213,7 +213,10 @@ Therefore, the team has decided to adjust the required coverage threshold to 80%
 
 
 # Sprint 6
-
+## Refactoring
+|Refactoring Type|Commit|Reasons|
+|------|----|-----|
+|Removed unused imports| https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/fa57f1071628a0ae4445dd56392677da92beb2d2 | There were may unused import across different files that lowered our code quality |
 
 
 
