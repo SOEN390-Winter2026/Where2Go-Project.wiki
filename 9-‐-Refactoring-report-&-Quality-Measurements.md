@@ -240,3 +240,7 @@ The table below tracks the evolution of key SonarQube metrics across all sprints
 | Code Smells | N/A | N/A | 55 | 82 | 80 | |
 | Bugs | N/A | N/A | 0 | 0 | 0 | |
 | Test Coverage (Codecov) | N/A | N/A | 97.58% | 94.6% | 93.9% | |
+
+### CodeCov
+
+<img width="1528" height="500" alt="image" src="https://github.com/user-attachments/assets/5dbe4d45-5e9c-4f86-b03a-98b9320d2583" />
