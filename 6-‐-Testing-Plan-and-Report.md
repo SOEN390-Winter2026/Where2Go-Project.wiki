@@ -140,8 +140,18 @@ U.S.3.2: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/205 <br>
 U.S.3.3: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/206 <br>
 U.S.3.4: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/207 <br>
 U.S.3.5: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/208 <br>
+U.S.3.6: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/284 <br>
 
 ### Sprint 5
+
+### Sprint 6:
+
+U.S.5.1: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/243 <br>
+U.S.5.2: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/244 <br>
+U.S.5.3: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/245 <br>
+U.S.5.4: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/246 <br>
+U.S.5.5: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/247 <br>
+U.S.5.6: https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/248 <br>
 
 # System/End-2-End Tests
 
