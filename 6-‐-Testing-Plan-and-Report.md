@@ -102,6 +102,18 @@ As Strategy and Facade design patterns have been implemented, unit tests have be
 
 The overall coverage result is very high. The tests for the Indoor Map has not yet been completed as the team has divided the tasks and put some of them for sprint 6.
 
+[Sprint 6]
+
+<img width="1900" height="492" alt="image" src="https://github.com/user-attachments/assets/d9d15736-8e19-4a25-8bf0-1c74e05d623b" />
+
+Through the sprints, the test coverage has always been maintained highly, which ensures that regressions are caught early and the codebase remains resilient to change. When you maintain that level of discipline over multiple sprints, you're essentially buying "insurance" for your future self. It ensures that:
+
+- Logic remains sound: Even as you add complex features like map clustering or calendar integrations, the core "where2go" engine stays predictable.
+
+- Deployment stress is minimized: You can push updates to the App Store or Play Store with the confidence that a minor change in a helper function didn't accidentally break the login flow.
+
+- Technical debt is kept in check: It forces the team to write testable, modular code rather than "hacky" shortcuts that are impossible to verify.
+
 # Acceptance Testing
 ## Release 1
 ### Sprint 2
