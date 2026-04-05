@@ -65,6 +65,13 @@ To access the complete report, click the file below:
 
 [Where2Go Test Report.pdf] (https://github.com/user-attachments/files/26162962/Test.Report.pdf)
 
+[Sprint 6]
+
+<img width="1811" height="521" alt="image" src="https://github.com/user-attachments/assets/36da0376-a922-4320-88a6-91e771c225ab" />
+
+To access the complete report, click the file below:
+
+[Report.pdf](https://github.com/user-attachments/files/26486239/Report.pdf)
 
 # Test Code Coverage
 
