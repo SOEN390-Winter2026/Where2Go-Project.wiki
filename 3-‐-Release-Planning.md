@@ -315,4 +315,11 @@ For this final sprint, we want to finalize the indoors feature along with all re
 
 ### Burndown
 
+<img width="695" height="349" alt="image" src="https://github.com/user-attachments/assets/93ec47b0-f3db-408f-b514-e7910e2c6c6f" />
+
+- Total Story Points: 78.0
+- Completed Points (Sprint Velocity): 75.0
+- Remaining Points: 3.0
+- Progress: 96% by story points
+
 ### Retrospective 
