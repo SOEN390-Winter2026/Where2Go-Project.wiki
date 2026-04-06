@@ -27,7 +27,7 @@ No formal bug reports were filed during Release 1. The initial sprint focused on
 
 | Issue | Description | Status |
 |-------|-------------|--------|
-| [#237](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/237) | Calendar event– Every event of calendar is labelled next event | Solved |
-| [#283](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/283) | Indoor Directions bugs – Indoors directions line do not display properly | Solved |
-| [#290](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/290) | Calender bug – Fix CalendarPage button visibility and scrolling issue | Solved |
+| [#237](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/237) | Calendar event– Every event of calendar is labelled next event-Only one future event closest to the current date should have the next event label, all other events should have nothing| Solved |
+| [#283](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/283) | Indoor Directions bugs – Indoors directions line do not display properly -Json files have waypoints marked, but they are not linked and the map displays goes through walls | Solved |
+| [#290](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/290) | Calender bug – Fix CalendarPage button visibility and scrolling issue -The floating button in the CalendarPage is partially hidden at the bottom of the screen, and the events list cannot be fully scrolled. | Solved |
 
