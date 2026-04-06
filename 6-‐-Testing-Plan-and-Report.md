@@ -548,6 +548,8 @@ Based on these results, the following features will be refactored:
 
 These refactoring decisions are justified by the combination of low success rates, high completion times, and observed user hesitation, which consistently point to difficulties in multi-step workflows.
 
+Pull request: https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/282
+
 
 ## Test Results Screenshots and Documentation
 
