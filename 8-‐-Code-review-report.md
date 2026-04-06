@@ -116,7 +116,7 @@
 | # | Pull Request | Author | Reviewer(s) |
 |---|--------------|--------|-------------|
 | 1 | [#259 Visualize Indoor Maps and Switch Between Floors](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/259) | Adriana643 | afkCYa, xJennaS |
-| 2 | [#261 Define accessible route](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/261) | oceven | Adriana643, xJennaS |
+| 2 | [#261 Define accessible route](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/261) | oceven | Adriana643, Jammie-A, xJennaS |
 | 3 | [#266 Connect JSON to indoor maps & identify indoor building exits](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/266) | Adriana643 | Ellakaliza, ibti-m |
 | 4 | [#267 Implement manually add event button](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/267) | afkCYa | Adriana643, Jammie-A |
 | 5 | [#271 Generate combined building-to-building route](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/271/) | ibti-m | Adriana643, afkCYa |
