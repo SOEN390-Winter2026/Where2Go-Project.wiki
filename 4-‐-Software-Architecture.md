@@ -95,35 +95,23 @@ Each one builds a different topSection and hands it to the base. Code looks like
 
 SideLeftBar:
 
-`const topSection = (`
-
-  `<>`
-
-    `<Pressable ...>  {/* campus switch */} </Pressable>`
-
-    `<Pressable ...>  {/* live location */} </Pressable>`
-
-  `</>`
-
-`);`
-
-`return <SideLeftBarBase topSection={topSection} ... />;`
+``const topSection = (
+  <>
+    <Pressable ...>  {/* campus switch */} </Pressable>
+    <Pressable ...>  {/* live location */} </Pressable>
+  </>
+);
+return <SideLeftBarBase topSection={topSection} ... />;``
 
 IndoorSideLeftBar:
 
-`const topSection = (`
-
-  `<>`
-
-    `<Pressable ...>  {/* back */} </Pressable>`
-
-    `<Pressable ...>  {/* search */} </Pressable>`
-
-  `</>`
-
-`);`
-
-`return <SideLeftBarBase topSection={topSection} ... />;`
+``const topSection = (
+  <>
+    <Pressable ...>  {/* back */} </Pressable>
+    <Pressable ...>  {/* search */} </Pressable>
+  </>
+);
+return <SideLeftBarBase topSection={topSection} ... />;``
 
 
 # **EXTERNAL LIBRARIES**
