@@ -303,13 +303,13 @@ For this final sprint, we want to finalize the indoors feature along with all re
 
 | Story ID | Title | Status | Estimate | Link |
 | :---    | :---: |  :---: | :---:  |  ---: |
-| US-5.2 | Generate the shortest path directions | Ongoing | 20 | [US-5.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/22) |
-| US-5.4 | Highlight indoor points of interest | Ongoing | 8 | [US-5.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/24) |
-| US-5.3 | Display specialized directions for students with disabilities | Not Started | 13 | [US-5.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/23) |
-| US-5.5 | Display directions between rooms in different floors | Not Started | 10 | [US-5.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/25) |
-| US-5.6 | Display indoor directions between buildings on the same campus | Not Started | 10 | [US-5.6](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/26) |
-| #250 | SonarQube Issues | Not Started | | [SonarQube Issues Link](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/250) |
-| #176 | Refactoring Issues | Not Started | | [Refactoring Issues Link](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/176)
+| US-5.2 | Generate the shortest path directions | Done | 20 | [US-5.2](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/22) |
+| US-5.4 | Highlight indoor points of interest | Done | 8 | [US-5.4](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/24) |
+| US-5.3 | Display specialized directions for students with disabilities | Done | 13 | [US-5.3](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/23) |
+| US-5.5 | Display directions between rooms in different floors | Done | 10 | [US-5.5](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/25) |
+| US-5.6 | Display indoor directions between buildings on the same campus | Done | 10 | [US-5.6](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/26) |
+| #250 | SonarQube Issues | Done | | [SonarQube Issues Link](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/250) |
+| #176 | Refactoring Issues | Done | | [Refactoring Issues Link](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/176)
 
 ### Challenges & Adjustments 
 During this sprint, one of the main challenges was maintaining consistent progress while working on more complex features and integrations. This sprint required more focus on implementation, debugging, and making sure everything worked properly together. Some tasks also took longer than expected because of unexpected technical issues, which slightly delayed progress at certain points in the sprint. Compared to the previous sprint, the team improved planning and task distribution by breaking down features into smaller, more manageable tasks. We also prioritized completing core functionalities earlier in the sprint to avoid last-minute pressure. As seen in the burndown chart, progress became more steady, and remaining work decreased toward the end. 
