@@ -132,7 +132,7 @@ Issues discussed:
 Resolution:
 - Renamed the images
 - Added useMemo to lower rendering to only happen when data changes
-- Created a refactoring task for all the styles
+- Created a refactoring task for all the styles [#260](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/260)
 
 ### [#261 Define accessible route](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/261)
 Issues discussed:
@@ -144,12 +144,12 @@ Resolution:
 - Replaced sorting with min heap (time complexity of O(logn)
 - Improvement in the search function into a direct lookup
 - Mocks refactored into another file
-- Added more paths to hit differnet errors
+- Added more paths to hit different errors
 
 ### [#266 Connect JSON to indoor maps & identify indoor building exits](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/266)
 Issues discussed:
 - Confusion over similar naming of function and what code does
-- Potential fetching error 
+- Potential fetching error are uncaught
 
 Resolution:
 - Moved the function into utils and combined with if statement to trigger different behaviour
@@ -158,7 +158,7 @@ Resolution:
 ### [#267 Implement manually add event button](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/267)
 **Issues discussed:**
 - Input entering issues for time
-- Keyboard covers interactable content (dropdown list_
+- Keyboard covers interactable content (dropdown list)
 - Input formatting issue for date
 
 **Resolution:**
@@ -175,7 +175,7 @@ Resolution:
 **Resolution:**
 - PR description updated/changed
 - Deleted unused folder code
-- Created resolving sonarqube issue
+- Created resolving sonarqube issue [#286](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/286)
 - Refactored the mocks & patterns into reusable component
 
 ### [#280 Display Accessibility routes](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/280)
