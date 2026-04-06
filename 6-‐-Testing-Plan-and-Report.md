@@ -440,6 +440,10 @@ Following feedback from the initial usability testing, a second iteration was co
 
 ### Test Results
 
+_**Success rate measurement**_
+
+ The success rate was measure by determining how many reached the final path (desired path for every task). This can be shown in the screenshots of the final page heatmaps below where we see the number of participants that reached that page in the top left corner of the image.
+
 Task 1: Explore map
 
 Participants were asked to switch campuses and open a building information panel.
@@ -448,6 +452,9 @@ Completion time ranged from 0 to 163.66 seconds, with an average of approximatel
 Two extreme values (above 130 seconds) were identified as outliers and excluded from adjusted analysis. After removing these outliers, the average completion time drops to approximately 24.2 seconds, which better reflects typical user performance.
 This task evaluated users’ ability to navigate between campuses and interact with buildings on the map. Most users were not able to complete the task, indicating that the interaction is not intuitive. This was observable by looking at the screen metrics and screen recordings, most users didn’t even touch the toggle button to switch to loyola campus.
 
+<img width="1920" height="1128" alt="Screenshot 2026-04-05 225122" src="https://github.com/user-attachments/assets/03a455fe-8fda-4c23-83e6-157f147440fd" />
+
+
 Task 2: Get directions between buildings
 
 Participants were asked to navigate from Hall building to MB building and view directions.
@@ -455,6 +462,8 @@ Out of 12 responses, 5 participants successfully completed the task, resulting i
 Completion time ranged from 0 to 147.06 seconds, with an average of approximately 42 seconds.
 This task required multiple steps, including selecting a destination and accessing directions. The relatively low success rate and high average completion time indicate that users experienced difficulty understanding the workflow.
 The large variation in completion times further suggests that some participants were unsure how to initiate directions or required multiple attempts before succeeding. This was also supported  by the screen recordings. Most users set departure and destination buildings in the respective buildings’ information panels and then abandoned the task. They did not open the “directions” page at all. This means getting directions between buildings is not very intuitive for users and justifies refactoring.
+
+<img width="1920" height="1128" alt="Screenshot 2026-04-05 234405" src="https://github.com/user-attachments/assets/a210fcea-c166-4871-9a28-a564c138499b" />
 
 https://github.com/user-attachments/assets/17a2f2f4-f547-4bf3-980b-0a1e3251a9da
 
@@ -467,6 +476,8 @@ Completion time ranged from 0 to 388.93 seconds, with an average of approximatel
 One extreme value (388.93 seconds) was identified as an outlier and excluded from adjusted analysis. After removing this outlier, the average completion time drops to approximately 18.6 seconds, which better reflects typical user performance.
 These results indicate that while the feature is usable, its discoverability is inconsistent. Some users were able to complete the task quickly, while others struggled to locate or understand the feature.
 
+<img width="1920" height="1128" alt="Screenshot 2026-04-05 234501" src="https://github.com/user-attachments/assets/ef6f69a3-aac3-46bc-b1c5-a4e9e0094ba1" />
+
 https://github.com/user-attachments/assets/61503ae9-6283-47f7-98f2-9bde8ee5be46
 
 
@@ -477,16 +488,24 @@ Out of 10 responses, 8 participants successfully completed the task, resulting i
 Completion time ranged from 4.96 to 77.76 seconds, with an average of approximately 32.1 seconds.
 The high success rate indicates that most users were able to locate the calendar feature. However, the variation in completion times suggests that while some users found it immediately, others required additional time to navigate through the interface.
 
+<img width="1920" height="1128" alt="Screenshot 2026-04-05 234533" src="https://github.com/user-attachments/assets/c1fe5431-37c8-469a-937b-d3144db6d8d7" />
+
 https://github.com/user-attachments/assets/98f0bb8e-6286-4cdb-a58c-8435d7d756d7
 
 
 Task 5: Open indoor navigation
 
 Participants were asked to open indoor navigation, select a floor, and access the directions form.
-Out of 10 responses, all participants successfully completed the task, resulting in a 100% success rate.
+Out of 10 responses, 8 participants successfully completed the task, resulting in a 80% success rate.
 Completion time ranged from 4.86 to 129.48 seconds, with an average of approximately 46.9 seconds.
 Two higher values (above 100 seconds) were identified as mild outliers. After excluding these values, the adjusted average completion time is approximately 28.2 seconds.
 While all users were eventually able to complete the task, the variation in completion times suggests that the workflow is not immediately intuitive and requires multiple steps to understand.
+
+<img width="1920" height="1128" alt="Screenshot 2026-04-05 234559" src="https://github.com/user-attachments/assets/56363ad8-a3b3-43d1-9ac7-3aaca5ecbe2b" />
+
+https://github.com/user-attachments/assets/f2618b43-32b6-40b7-bf5a-505393bf67c1
+
+
 
 ### Questionnaire Results
 
