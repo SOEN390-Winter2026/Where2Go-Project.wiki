@@ -121,3 +121,68 @@
 | 4 | [#267 Implement manually add event button](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/267) | afkCYa | Adriana643, Jammie-A |
 | 5 | [#271 Generate combined building-to-building route](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/271/) | ibti-m | Adriana643, afkCYa |
 | 6 | [#280 Display Accessibility routes](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/280) | Jammie-A | oceven, xidxnx |
+
+
+### [#259 Visualize Indoor Maps and Switch Between Floors](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/259)
+Issues discussed:
+- PNG to png renaming
+- Floor selection has high time complexity from repeatedly reloading data every render
+- Styles bloat the page
+
+Resolution:
+- Renamed the images
+- Added useMemo to lower rendering to only happen when data changes
+- Created a refactoring task for all the styles
+
+### [#261 Define accessible route](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/261)
+Issues discussed:
+- Sorting routes nodes time complexity is O(nlogn)
+- Mocks repeat a lot with minor changes
+- Unclear error messages
+
+Resolution:
+- Replaced sorting with min heap (time complexity of O(logn)
+- Improvement in the search function into a direct lookup
+- Mocks refactored into another file
+- Added more paths to hit differnet errors
+
+### [#266 Connect JSON to indoor maps & identify indoor building exits](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/266)
+Issues discussed:
+- Confusion over similar naming of function and what code does
+- Potential fetching error 
+
+Resolution:
+- Moved the function into utils and combined with if statement to trigger different behaviour
+- Added check for malformatted data by throwing HTTP error codes
+
+### [#267 Implement manually add event button](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/267)
+**Issues discussed:**
+- Input entering issues for time
+- Keyboard covers interactable content (dropdown list_
+- Input formatting issue for date
+
+**Resolution:**
+- Function to autoformat time
+- Made the dropdown be pushed up when keyboard is active
+
+### [#271 Generate combined building-to-building route](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/271/)
+**Issues discussed:**
+- Confusion about what the PR is about
+- Unused folder was updated
+- Sonarqube issue (high cognitive complexity)
+- Repeated code mock/code patterns
+
+**Resolution:**
+- PR description updated/changed
+- Deleted unused folder code
+- Created resolving sonarqube issue
+- Refactored the mocks & patterns into reusable component
+
+### [#280 Display Accessibility routes](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/280)
+**Issues discussed:**
+- Readability issue for conditionals
+- Sonarqube issue (extract component for maintanability)
+
+**Resolution:**
+- Created smaller helper functions to make logic clearer
+- Sonarqube issue addressed
