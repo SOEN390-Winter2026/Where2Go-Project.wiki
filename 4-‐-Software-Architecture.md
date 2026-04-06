@@ -77,6 +77,38 @@ Related PR: https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/214
     ├── TransitStrategy.js<br>
     └── WalkingStrategy.js<br>
 
+##  **Template Method Pattern**
+
+The Template Method pattern defines a skeleton algorithm in a base component, deferring certain steps to subclasses. Because React doesn't have classical inheritance for components, the pattern is adapted using prop injection instead of method overriding. The topSection prop plays the role of the overridden abstract method where it's required (enforced by isRequired), and each "subclass" component is solely responsible for defining it. The base component never needs to know what's inside it, it just renders it in the right place within the fixed skeleton. Here's how it has been implemented:
+
+Template: SideLeftBarBase
+
+[ topSection ] <-- abstract / variable slot
+[ disability btn ] <-- concrete / always present
+[ POI btn ] <-- concrete / always present
+
+Subclasses: SideLeftBar & IndoorSideLeftBar
+
+Each one builds a different topSection and hands it to the base. Code looks like this for the following:
+
+SideLeftBar:
+`const topSection = (`
+  `<>`
+    `<Pressable ...>  {/* campus switch */} </Pressable>`
+    `<Pressable ...>  {/* live location */} </Pressable>`
+  `</>`
+`);`
+`return <SideLeftBarBase topSection={topSection} ... />;`
+
+IndoorSideLeftBar:
+`const topSection = (`
+  `<>`
+    `<Pressable ...>  {/* back */} </Pressable>`
+    `<Pressable ...>  {/* search */} </Pressable>`
+  `</>`
+`);`
+`return <SideLeftBarBase topSection={topSection} ... />;`
+
 
 # **EXTERNAL LIBRARIES**
 
