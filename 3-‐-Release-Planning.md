@@ -324,3 +324,21 @@ During this sprint, one of the main challenges was maintaining consistent progre
 - Progress: 96% by story points
 
 ### Retrospective 
+
+This retrospective covers an overview of the entire project, discussing where our strengths lie and where we need to improve for future projects of similar or bigger scale.
+
+Keep doing:
+- Weekly Meetings: Throughout the project, we had 3 meetings (Sundays, Mondays & Wednesdays). These meetings were very helpful for keeping each other updated and discussing different issues we had. The number of meetings was good as it allowed us to keep track of everything that needed to be done. For future projects, meetings like this should be planned and attended on the regular.
+- Coworking with others for better work: Coworking has really helped us work better together. Doing small calls or group sessions has proved to aid each other in finishing the tasks we had on our to-do lists. It was good that we did this for this project, but for future projects, we will keep note to attend these meetings more frequently.
+
+Start doing:
+- Prioritization of things: It feels like this project has had its prioritizations lying in the wrong components. We focused on parts that didn't matter as much as others. For future projects, we will try to keep in hand a list of most important tasks to finish, sorted by priorities. This would have been helpful in finishing important tasks first.
+
+Do more of:
+- Team communication and frequent updates: Updates had died down overall towards the end of the project. It was difficult to get updates from teammates who weren't attending. It would be amazing to do more communication and keep it consistent, and it will be an improvement we will all be keeping in mind for future projects, may it be regarding meetings or blockages in projects.
+
+Stop doing:
+- Last minute work (use to do lists, calendars): We all struggled overall with last minute work. This is something that can be easily fixed with to-do lists, frequent calendar usage or coworking. We have all made it a goal to improve our workflow to avoid last minute work for future projects, especially for the upcoming capstone project.
+
+
+
