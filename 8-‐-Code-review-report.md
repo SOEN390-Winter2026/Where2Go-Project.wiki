@@ -113,6 +113,6 @@
 
 # Release 3
 
-| # | Pull Request | Reviewer(s) |
-|---|--------------|-------------|
-|  |  |  |
+| # | Pull Request | Author | Reviewer(s) |
+|---|--------------|--------|-------------|
+| 4 | [#280 Display Accessibility routes](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/280) | Jammie-A | oceven, xidxnx |
