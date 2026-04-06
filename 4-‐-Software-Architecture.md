@@ -84,7 +84,9 @@ The Template Method pattern defines a skeleton algorithm in a base component, de
 Template: SideLeftBarBase
 
 [ topSection ] <-- abstract / variable slot
+
 [ disability btn ] <-- concrete / always present
+
 [ POI btn ] <-- concrete / always present
 
 Subclasses: SideLeftBar & IndoorSideLeftBar
@@ -92,21 +94,35 @@ Subclasses: SideLeftBar & IndoorSideLeftBar
 Each one builds a different topSection and hands it to the base. Code looks like this for the following:
 
 SideLeftBar:
+
 `const topSection = (`
+
   `<>`
+
     `<Pressable ...>  {/* campus switch */} </Pressable>`
+
     `<Pressable ...>  {/* live location */} </Pressable>`
+
   `</>`
+
 `);`
+
 `return <SideLeftBarBase topSection={topSection} ... />;`
 
 IndoorSideLeftBar:
+
 `const topSection = (`
+
   `<>`
+
     `<Pressable ...>  {/* back */} </Pressable>`
+
     `<Pressable ...>  {/* search */} </Pressable>`
+
   `</>`
+
 `);`
+
 `return <SideLeftBarBase topSection={topSection} ... />;`
 
 
