@@ -454,6 +454,7 @@ This task evaluated users’ ability to navigate between campuses and interact w
 
 <img width="1920" height="1128" alt="Screenshot 2026-04-05 225122" src="https://github.com/user-attachments/assets/03a455fe-8fda-4c23-83e6-157f147440fd" />
 
+screen recording link: https://youtu.be/kjtWVXBO9UU
 
 Task 2: Get directions between buildings
 
