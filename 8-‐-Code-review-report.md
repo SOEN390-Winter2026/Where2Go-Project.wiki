@@ -115,4 +115,9 @@
 
 | # | Pull Request | Author | Reviewer(s) |
 |---|--------------|--------|-------------|
-| 4 | [#280 Display Accessibility routes](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/280) | Jammie-A | oceven, xidxnx |
+| 1 | [#259 Visualize Indoor Maps and Switch Between Floors](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/259) | Adriana643 | afkCYa, xJennaS |
+| 2 | [#261 Define accessible route]() |  |  |
+| 3 | [#266]() |  |  |
+| 4 | [#267]() |  |  |
+| 5 | [#271]() |  |  |
+| 6 | [#280 Display Accessibility routes](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/280) | Jammie-A | oceven, xidxnx |
