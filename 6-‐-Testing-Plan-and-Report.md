@@ -451,7 +451,7 @@ _**Success rate measurement**_
 Task 1: Explore map
 
 Participants were asked to switch campuses and open a building information panel.
-Out of 17 recorded responses, 5 participants successfully completed the task.
+Out of 17 recorded responses, 8 participants successfully completed the task.
 Completion time ranged from 0 to 163.66 seconds, with an average of approximately 38.9 seconds.
 Two extreme values (above 130 seconds) were identified as outliers and excluded from adjusted analysis. After removing these outliers, the average completion time drops to approximately 24.2 seconds, which better reflects typical user performance.
 This task evaluated users’ ability to navigate between campuses and interact with buildings on the map. Most users were not able to complete the task, indicating that the interaction is not intuitive. This was observable by looking at the screen metrics and screen recordings, most users didn’t even touch the toggle button to switch to loyola campus.
@@ -537,16 +537,16 @@ These results indicate that while the application is generally easy to use and v
 
 Based on these results, the following features will be refactored:
 
-* Directions workflow: Simplify the process of setting a destination and generating directions, as users struggled with this task and required significant time to complete it.
+* Directions workflow (task 2): Simplify the process of setting a destination and generating directions, as users struggled with this task and required significant time to complete it.
 
 
-* POI feature discoverability: Improve visibility and clarity of the POI feature, as users were not immediately able to locate or understand it.
+* POI feature discoverability (task 3): Improve visibility and clarity of the POI feature, as users were not immediately able to locate or understand it.
 
 
-* Indoor navigation flow: Reduce complexity and improve guidance within indoor navigation, as users required additional time to complete the multi-step process.
+* Indoor navigation flow (task 5): Reduce complexity and improve guidance within indoor navigation, as users required additional time to complete the multi-step process.
 
 
-These refactoring decisions are justified by the combination of low success rates, high completion times, and observed user hesitation, which consistently point to difficulties in multi-step workflows.
+These refactoring decisions are justified by the combination of low success rates, high completion times, and observed user hesitation (screen recordings), which consistently point to difficulties in multi-step workflows.
 
 Pull request: https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/282
 
