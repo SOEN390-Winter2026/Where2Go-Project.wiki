@@ -222,6 +222,19 @@ Therefore, the team has decided to adjust the required coverage threshold to 80%
 |Extract Function| https://github.com/SOEN390-Winter2026/Where2Go-Project/commit/a117d48cb53b2aa1ebafe8c8a3499e2c7b5d2f6c#diff-fed5d6ef583a901a200c15639c0db3e6d98ebf763bfc133911793de8f428fc9fR1-R82 |Inside the test file, each test case had its own inline jest.resetModules() + jest.doMock("../indoorData", ...) + require(...) block repeated. This setup logic was extracted into three reusable functions: loadGenerateAccessibleIndoorPath(indoorMaps) (handles module reset and mock registration), defaultIndoorMaps() (returns the standard two-floor SGW/H building fixture), and makeFloor(floorKey, { waypoints, rooms }) (builds a single floor data object). These three functions were then moved to a dedicated __mocks__ file so any test file can import them instead of repeating the setup inline. |
 |Extract Component |https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/281/changes/0e59e87edda790ec4caed319c602158ae1c428cf| IndoorSideLeftBar.js and SideLeftBar.js duplicated shared structure, state, and JSX. Extracted SideLeftBarBase as a shared base using the Template pattern. The template contains all the parts the side bars share in common|
 
+### SonarQube
+
+<img width="571" height="337" alt="image" src="https://github.com/user-attachments/assets/37ece5e3-c5fb-47fd-b68f-3c6ac142f19e" />
+
+<img width="749" height="427" alt="image" src="https://github.com/user-attachments/assets/0ea6c1fa-b393-41c6-84cb-31eea082c896" />
+
+<img width="389" height="281" alt="image" src="https://github.com/user-attachments/assets/76a249fa-5cbf-418e-bf88-e6693d402f57" />
+
+
+### CodeCov
+
+<img width="1528" height="500" alt="image" src="https://github.com/user-attachments/assets/5dbe4d45-5e9c-4f86-b03a-98b9320d2583" />
+
 
 # Metrics Evolution Chart
 
@@ -229,18 +242,15 @@ The table below tracks the evolution of key SonarQube metrics across all sprints
 
 | Metric | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | Sprint 6 |
 |---|---|---|---|---|---|---|
-| Lines of Code | N/A | N/A | 2,554 | 5,528 | 6,348 | |
-| Files | N/A | N/A | 15 | 37 | 43 | |
-| Documentation (Comments %) | N/A | N/A | 6.0% | 3.5% | 3.8% | |
-| Duplication Density | N/A | N/A | 0.0% | 0.0% | 0.0% | |
-| Cyclomatic Complexity | N/A | N/A | 220 | 714 | 795 | |
-| Cognitive Complexity | N/A | N/A | 116 | 373 | 417 | |
-| Technical Debt | N/A | N/A | 2h 7min | 6h 8min | 6h 42min | |
-| Security Vulnerabilities | N/A | N/A | 0 | 0 | 0 | |
-| Code Smells | N/A | N/A | 55 | 82 | 80 | |
-| Bugs | N/A | N/A | 0 | 0 | 0 | |
-| Test Coverage (Codecov) | N/A | N/A | 97.58% | 94.6% | 93.9% | |
+| Lines of Code | N/A | N/A | 2,554 | 5,528 | 6,348 | 10,776 |
+| Files | N/A | N/A | 15 | 37 | 43 | 65 |
+| Documentation (Comments %) | N/A | N/A | 6.0% | 3.5% | 3.8% | 3.5% |
+| Duplication Density | N/A | N/A | 0.0% | 0.0% | 0.0% | 0.4% |
+| Cyclomatic Complexity | N/A | N/A | 220 | 714 | 795 | 1,969 |
+| Cognitive Complexity | N/A | N/A | 116 | 373 | 417 | 1,151 |
+| Technical Debt | N/A | N/A | 2h 7min | 6h 8min | 6h 42min | 0 |
+| Security Vulnerabilities | N/A | N/A | 0 | 0 | 0 | 0 |
+| Code Smells | N/A | N/A | 55 | 82 | 80 | 0 |
+| Bugs | N/A | N/A | 0 | 0 | 0 | 0 |
+| Test Coverage (Codecov) | N/A | N/A | 97.58% | 94.6% | 93.9% | 95.0% |
 
-### CodeCov
-
-<img width="1528" height="500" alt="image" src="https://github.com/user-attachments/assets/5dbe4d45-5e9c-4f86-b03a-98b9320d2583" />
