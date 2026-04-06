@@ -125,12 +125,12 @@
 
 ### [#259 Visualize Indoor Maps and Switch Between Floors](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/259)
 Issues discussed:
-- PNG to png renaming
+- PNG vs png extension issues
 - Floor selection has high time complexity from repeatedly reloading data every render
 - Styles bloat the page
 
 Resolution:
-- Renamed the images
+- Renamed the images extension
 - Added useMemo to lower rendering to only happen when data changes
 - Created a refactoring task for all the styles [#260](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/260)
 
@@ -152,7 +152,7 @@ Issues discussed:
 - Potential fetching error are uncaught
 
 Resolution:
-- Moved the function into utils and combined with if statement to trigger different behaviour
+- Moved the function into utils and combined functions with conditional statements to trigger different behaviours
 - Added check for malformatted data by throwing HTTP error codes
 
 ### [#267 Implement manually add event button](https://github.com/SOEN390-Winter2026/Where2Go-Project/pull/267)
