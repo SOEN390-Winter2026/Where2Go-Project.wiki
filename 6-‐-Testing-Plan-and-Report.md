@@ -218,6 +218,10 @@ Features that depend on real GPS signals, device permissions, or Google Maps ren
 ### User Story 3.4 : Save the calendars from Google Calendar
 ![3 4maestro](https://github.com/user-attachments/assets/e72e614f-d3f3-43fc-9764-71535c7d91ad)
 
+### User Story 5.1 : Locate rooms from both campuses (Loyola and SGW)
+![poi5-1-ezgif com-crop](https://github.com/user-attachments/assets/ab4f1807-add1-41a2-9901-3e69a7881cc0)
+
+
 ### User Story 5.4: Highlight indoor POIs
 ![indoorpoi-ezgif com-crop](https://github.com/user-attachments/assets/7ff869ad-7ad2-4450-bfbd-a4aacc965d20)
 
