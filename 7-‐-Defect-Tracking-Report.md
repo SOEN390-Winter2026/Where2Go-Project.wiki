@@ -23,3 +23,11 @@ No formal bug reports were filed during Release 1. The initial sprint focused on
 | [#195](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/195) | Calendar event date mismatch – Events in the Calendar page appear one day after their actual date | Solved |
 
 # Release 3
+### Bug Summary
+
+| Issue | Description | Status |
+|-------|-------------|--------|
+| [#237](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/237) | Calendar event– Every event of calendar is labelled next event | Solved |
+| [#283](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/283) | Indoor Directions bugs – Indoors directions line do not display properly | Solved |
+| [#290](https://github.com/SOEN390-Winter2026/Where2Go-Project/issues/290) | Calender bug – Fix CalendarPage button visibility and scrolling issue | Solved |
+
